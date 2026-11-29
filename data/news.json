@@ -1,74 +1,67 @@
 {
-  "updated_at": "2026-11-28T13:30:59Z",
-  "date_label": "Saturday, Nov 28, 2026",
+  "updated_at": "2026-11-29T13:30:58Z",
+  "date_label": "Sunday, Nov 29, 2026",
   "crypto_headlines": [
     {
-      "title": "WLFI plunges over 50% and USD1 depegs",
-      "summary": "World Liberty Financial's WLFI token fell more than 50% in minutes overnight, and its USD1 stablecoin slipped below the dollar.",
-      "source": "@KobeissiLetter",
-      "url": "https://x.com/KobeissiLetter/status/2126651808328396947"
-    },
-    {
-      "title": "Justin Sun accuses World Liberty Financial of fraud",
-      "summary": "The Tron founder called for exchanges to delist WLFI and USD1.",
-      "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2126582764484899327"
-    },
-    {
-      "title": "Regulators shut down United Fidelity Bank",
-      "summary": "The roughly $6B bank is the biggest US bank failure since April 2024.",
-      "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2126553822302794050"
-    },
-    {
-      "title": "Bitcoin ETFs sold $1.64B this week",
-      "summary": "BlackRock and other spot ETFs saw $1.64B worth of BTC sold over the week.",
+      "title": "US stocks move to 23-hour trading",
+      "summary": "US stock markets will trade 23 hours a day, five days a week, starting next week (Dec 6).",
       "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2126546852959093033"
+      "url": "https://x.com/AshCrypto/status/2126732017912221776"
     },
     {
-      "title": "Whales added 121,117 BTC in Q4",
-      "summary": "Large holders added about $7.3B in BTC this quarter despite the drawdown.",
-      "source": "@cryptorover",
-      "url": "https://x.com/cryptorover/status/2126631465656181151"
+      "title": "Bitcoin Fear & Greed Index hits 10",
+      "summary": "The index fell to 10, deep in extreme fear territory.",
+      "source": "@WatcherGuru",
+      "url": "https://x.com/WatcherGuru/status/2126724155274125427"
+    },
+    {
+      "title": "Ethereum ETFs log a 9th straight week of outflows",
+      "summary": "BlackRock and other spot ETH ETFs sold $286.8M of ETH this week.",
+      "source": "@AshCrypto",
+      "url": "https://x.com/AshCrypto/status/2126892544286212396"
+    },
+    {
+      "title": "Strategy's MSTR leaves MSCI indexes on Nov 30",
+      "summary": "The removal was already flagged in Strategy's Q3 SEC filing.",
+      "source": "@AshCrypto",
+      "url": "https://x.com/AshCrypto/status/2127024392060416083"
+    },
+    {
+      "title": "About 12,000 BTC moved to Kraken",
+      "summary": "Two transfers of 7,004 BTC (~$415M) and 5,024 BTC (~$298M) went from unknown wallets to Kraken.",
+      "source": "@whale_alert",
+      "url": "https://x.com/whale_alert/status/2126832112443519183"
     }
   ],
   "doginal_news": [
     {
+      "tag": "DDLTCG",
+      "title": "Giga rare Atlas Full Art up for auction",
+      "summary": "A community auction for a giga rare Atlas Full Art card plus holo Chico and Goji cards has two days left.",
+      "source": "@Ducksonx",
+      "url": "https://x.com/Ducksonx/status/2126809030484181361"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Full art and holo binder listed",
+      "summary": "A holder listed a binder of every full art and holo Legends TCG card.",
+      "source": "@HawaiiSol",
+      "url": "https://x.com/HawaiiSol/status/2126848869283909793"
+    },
+    {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 is 10 days away",
-      "summary": "Doginal Dogs is counting down to what it calls its best event to date.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2126330216503193885"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Which Legends card makes the trip to Miami?",
-      "summary": "Boo asked holders which single Legends TCG card they would bring to DDMIAMI.",
-      "source": "@BooMetaX",
-      "url": "https://x.com/BooMetaX/status/2126376685029244958"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Legends TCG battle: Boo vs Anthem",
-      "summary": "The latest community battle video.",
-      "source": "@MetalXMeta",
-      "url": "https://x.com/MetalXMeta/status/2126478163869946043"
+      "title": "What should the pack bring to DDMIAMI?",
+      "summary": "Community members are trading ideas for DDMIAMI 2026: art wall, live Space or card battles.",
+      "source": "@Saltymetax",
+      "url": "https://x.com/Saltymetax/status/2126855864761872756"
     },
     {
       "tag": "Pyth",
-      "title": "More markets on Pyth Pro",
-      "summary": "This week: expanded Chinese equities, more US ETFs, a new diesel Pyth Index, and Brent, WTI and gasoil futures.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2126395716092244299"
-    },
-    {
-      "tag": "Pyth",
-      "title": "PIRB on Pyth Pro's China equities",
-      "summary": "PIRB highlighted 40+ Chinese equities added to Pyth Pro in one day.",
-      "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2126388882912735468"
+      "title": "Pyth on stage at Binance Blockchain Week",
+      "summary": "Pyth Network and Douro Labs' @abwrld_ joined BNB Chain, WalletConnect and Babylon Labs on a panel about the infrastructure DeFi needs to scale.",
+      "source": "@binance",
+      "url": "https://x.com/binance/status/2126947392775708749"
     }
   ],
-  "notes": "DDMIAMI countdown is on. @DDLTCG had no original posts in the last 24 hours."
+  "notes": "No new original posts from @doginaldogs or @DDLTCG in the last 24 hours; today's items come from the community."
 }
