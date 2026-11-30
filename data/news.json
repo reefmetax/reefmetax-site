@@ -1,67 +1,81 @@
 {
-  "updated_at": "2026-11-29T13:30:58Z",
-  "date_label": "Sunday, Nov 29, 2026",
+  "updated_at": "2026-11-30T13:27:19Z",
+  "date_label": "Monday, Nov 30, 2026",
   "crypto_headlines": [
     {
-      "title": "US stocks move to 23-hour trading",
-      "summary": "US stock markets will trade 23 hours a day, five days a week, starting next week (Dec 6).",
-      "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2126732017912221776"
-    },
-    {
-      "title": "Bitcoin Fear & Greed Index hits 10",
-      "summary": "The index fell to 10, deep in extreme fear territory.",
+      "title": "Strategy buys 1,195 more Bitcoin",
+      "summary": "Michael Saylor's Strategy added 1,195 BTC worth about $71 million.",
       "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2126724155274125427"
+      "url": "https://x.com/WatcherGuru/status/2127386623583432869"
     },
     {
-      "title": "Ethereum ETFs log a 9th straight week of outflows",
-      "summary": "BlackRock and other spot ETH ETFs sold $286.8M of ETH this week.",
+      "title": "Binance to launch 24/7 tokenized Hong Kong stocks",
+      "summary": "Binance will offer round-the-clock trading of tokenized Hong Kong stocks and ETFs using USDC starting December 1.",
+      "source": "@WatcherGuru",
+      "url": "https://x.com/WatcherGuru/status/2127345666401968528"
+    },
+    {
+      "title": "WLFI down more than 63% in a week",
+      "summary": "The Trump family's World Liberty Financial token kept sliding, down over 63% over the past week.",
+      "source": "@WatcherGuru",
+      "url": "https://x.com/WatcherGuru/status/2127088614660358630"
+    },
+    {
+      "title": "Bitcoin nears a 50/200-week death cross",
+      "summary": "The 50-week moving average is closing in on the 200-week, a cross that has only happened once before (February 2023).",
+      "source": "@cryptorover",
+      "url": "https://x.com/cryptorover/status/2127338094458556679"
+    },
+    {
+      "title": "Whale opens $50M ETH long",
+      "summary": "A whale with about $4M in past profits opened a $50 million ETH long position.",
       "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2126892544286212396"
-    },
-    {
-      "title": "Strategy's MSTR leaves MSCI indexes on Nov 30",
-      "summary": "The removal was already flagged in Strategy's Q3 SEC filing.",
-      "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2127024392060416083"
-    },
-    {
-      "title": "About 12,000 BTC moved to Kraken",
-      "summary": "Two transfers of 7,004 BTC (~$415M) and 5,024 BTC (~$298M) went from unknown wallets to Kraken.",
-      "source": "@whale_alert",
-      "url": "https://x.com/whale_alert/status/2126832112443519183"
+      "url": "https://x.com/AshCrypto/status/2127309216138629392"
     }
   ],
   "doginal_news": [
     {
-      "tag": "DDLTCG",
-      "title": "Giga rare Atlas Full Art up for auction",
-      "summary": "A community auction for a giga rare Atlas Full Art card plus holo Chico and Goji cards has two days left.",
-      "source": "@Ducksonx",
-      "url": "https://x.com/Ducksonx/status/2126809030484181361"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Full art and holo binder listed",
-      "summary": "A holder listed a binder of every full art and holo Legends TCG card.",
-      "source": "@HawaiiSol",
-      "url": "https://x.com/HawaiiSol/status/2126848869283909793"
+      "tag": "Doginal Dogs",
+      "title": "7 days until DDMIAMI",
+      "summary": "The pack is counting down to DDMIAMI 2026, one week out.",
+      "source": "@ROSEMETAX",
+      "url": "https://x.com/ROSEMETAX/status/2127374148036956657"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "What should the pack bring to DDMIAMI?",
-      "summary": "Community members are trading ideas for DDMIAMI 2026: art wall, live Space or card battles.",
-      "source": "@Saltymetax",
-      "url": "https://x.com/Saltymetax/status/2126855864761872756"
+      "title": "Shield & Friends goes DDMIAMI",
+      "summary": "Shield & Friends hosted a DDMIAMI community Space on X with @devinteerfilms.",
+      "source": "@Shieldmetax",
+      "url": "https://x.com/Shieldmetax/status/2127115584274067860"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "Creation Station printing for DDMIAMI",
+      "summary": "Community merch and prints are being made ahead of the event.",
+      "source": "@MetalXMeta",
+      "url": "https://x.com/MetalXMeta/status/2127080110159204830"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "A song for Rise of the Pack",
+      "summary": "Vocals are being mixed for a Legends TCG Rise of the Pack song.",
+      "source": "@MotionMetaX",
+      "url": "https://x.com/MotionMetaX/status/2127110330069266919"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Masterset page 28",
+      "summary": "A collector shared page 28 of the Legends TCG masterset, featuring the card inspired by @FlameMetaX.",
+      "source": "@homeMetaX",
+      "url": "https://x.com/homeMetaX/status/2127171991484391697"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth on stage at Binance Blockchain Week",
-      "summary": "Pyth Network and Douro Labs' @abwrld_ joined BNB Chain, WalletConnect and Babylon Labs on a panel about the infrastructure DeFi needs to scale.",
-      "source": "@binance",
-      "url": "https://x.com/binance/status/2126947392775708749"
+      "title": "Pyth lays out 23-hour US stock trading",
+      "summary": "From December 6, five US exchanges trade 23 hours a day, five days a week; Pyth posted the full session schedule and a blog on what changes.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2127352435635294509"
     }
   ],
-  "notes": "No new original posts from @doginaldogs or @DDLTCG in the last 24 hours; today's items come from the community."
+  "notes": "@doginaldogs had no original posts in the last 24 hours; items above are from the community."
 }
