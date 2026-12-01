@@ -1,81 +1,74 @@
 {
-  "updated_at": "2026-11-30T13:27:19Z",
-  "date_label": "Monday, Nov 30, 2026",
+  "updated_at": "2026-12-01T13:28:51Z",
+  "date_label": "Tuesday, Dec 1, 2026",
   "crypto_headlines": [
     {
-      "title": "Strategy buys 1,195 more Bitcoin",
-      "summary": "Michael Saylor's Strategy added 1,195 BTC worth about $71 million.",
-      "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2127386623583432869"
-    },
-    {
-      "title": "Binance to launch 24/7 tokenized Hong Kong stocks",
-      "summary": "Binance will offer round-the-clock trading of tokenized Hong Kong stocks and ETFs using USDC starting December 1.",
-      "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2127345666401968528"
-    },
-    {
-      "title": "WLFI down more than 63% in a week",
-      "summary": "The Trump family's World Liberty Financial token kept sliding, down over 63% over the past week.",
-      "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2127088614660358630"
-    },
-    {
-      "title": "Bitcoin nears a 50/200-week death cross",
-      "summary": "The 50-week moving average is closing in on the 200-week, a cross that has only happened once before (February 2023).",
-      "source": "@cryptorover",
-      "url": "https://x.com/cryptorover/status/2127338094458556679"
-    },
-    {
-      "title": "Whale opens $50M ETH long",
-      "summary": "A whale with about $4M in past profits opened a $50 million ETH long position.",
+      "title": "Bitcoin back above $61,000",
+      "summary": "BTC rose $3,500 in 24 hours, liquidating $232 million in shorts.",
       "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2127309216138629392"
+      "url": "https://x.com/AshCrypto/status/2127704867695427787"
+    },
+    {
+      "title": "Record $6.2B Bitcoin ETF outflow in November",
+      "summary": "BlackRock and other spot ETFs sold $6.20 billion of BTC in November, the largest monthly outflow on record.",
+      "source": "@AshCrypto",
+      "url": "https://x.com/AshCrypto/status/2127641003721191596"
+    },
+    {
+      "title": "Bitcoin's worst month since June 2022",
+      "summary": "BTC closed November down 23.12%, its second-worst November ever after 2018.",
+      "source": "@cryptorover",
+      "url": "https://x.com/cryptorover/status/2127621931914657972"
+    },
+    {
+      "title": "Sberbank runs first crypto trades on Moscow Exchange",
+      "summary": "Russia's largest bank conducted pilot cryptocurrency trades; Putin separately said Russia is developing a national cryptocurrency.",
+      "source": "@WatcherGuru",
+      "url": "https://x.com/WatcherGuru/status/2127653819987206628"
+    },
+    {
+      "title": "WisdomTree gets UK FCA crypto approval",
+      "summary": "WisdomTree can now offer crypto services to UK retail investors, joining Robinhood, Coinbase, BlackRock and Fidelity on the register.",
+      "source": "@CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2127713439308980625"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "7 days until DDMIAMI",
-      "summary": "The pack is counting down to DDMIAMI 2026, one week out.",
+      "title": "6 days until DDMIAMI",
+      "summary": "The countdown to DDMIAMI 2026 is down to six days.",
       "source": "@ROSEMETAX",
-      "url": "https://x.com/ROSEMETAX/status/2127374148036956657"
+      "url": "https://x.com/ROSEMETAX/status/2127740761202459031"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "Shield & Friends goes DDMIAMI",
-      "summary": "Shield & Friends hosted a DDMIAMI community Space on X with @devinteerfilms.",
-      "source": "@Shieldmetax",
-      "url": "https://x.com/Shieldmetax/status/2127115584274067860"
+      "title": "A new Starter Dog joins the pack",
+      "summary": "A new member was onboarded with a Starter Dog on the YOU UP? Space, paying it forward.",
+      "source": "@beatdropbri",
+      "url": "https://x.com/beatdropbri/status/2127630114695557289"
     },
     {
-      "tag": "Doginal Dogs",
-      "title": "Creation Station printing for DDMIAMI",
-      "summary": "Community merch and prints are being made ahead of the event.",
+      "tag": "DDLTCG",
+      "title": "DDL tournament quarterfinals streamed live",
+      "summary": "Legends TCG tournament quarterfinals (Boo vs Jag) went live last night.",
       "source": "@MetalXMeta",
-      "url": "https://x.com/MetalXMeta/status/2127080110159204830"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "A song for Rise of the Pack",
-      "summary": "Vocals are being mixed for a Legends TCG Rise of the Pack song.",
-      "source": "@MotionMetaX",
-      "url": "https://x.com/MotionMetaX/status/2127110330069266919"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Masterset page 28",
-      "summary": "A collector shared page 28 of the Legends TCG masterset, featuring the card inspired by @FlameMetaX.",
-      "source": "@homeMetaX",
-      "url": "https://x.com/homeMetaX/status/2127171991484391697"
+      "url": "https://x.com/MetalXMeta/status/2127574790844092463"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth lays out 23-hour US stock trading",
-      "summary": "From December 6, five US exchanges trade 23 hours a day, five days a week; Pyth posted the full session schedule and a blog on what changes.",
+      "title": "42 mainland China equities live on Pyth Pro",
+      "summary": "China joins Hong Kong, Japan, Korea, Taiwan and India, bringing Pyth's Asian equity coverage to 219.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2127352435635294509"
+      "url": "https://x.com/PythNetwork/status/2127417532009070766"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Covering the missing 8-9pm hour",
+      "summary": "With 23-hour US stock trading from Dec 6, Pyth notes more than a fifth of August overnight ATS volume traded in the 8-9pm ET gap.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2127733052130332836"
     }
   ],
-  "notes": "@doginaldogs had no original posts in the last 24 hours; items above are from the community."
+  "notes": "@doginaldogs and @DDLTCG had no original posts in the last 24 hours; items above are from the community."
 }
