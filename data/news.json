@@ -1,74 +1,87 @@
 {
-  "updated_at": "2026-12-01T13:28:51Z",
-  "date_label": "Tuesday, Dec 1, 2026",
+  "updated_at": "2026-12-02T13:31:44Z",
+  "date_label": "Wednesday, Dec 2, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin back above $61,000",
-      "summary": "BTC rose $3,500 in 24 hours, liquidating $232 million in shorts.",
-      "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2127704867695427787"
+      "title": "Bitcoin ETFs post 10th straight day of outflows",
+      "summary": "Spot BTC ETFs saw $314.4 million in net outflows on Dec 1. ETH ETFs lost $498.71K while SOL ETFs took in $1.53 million.",
+      "source": "@Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128071827025002902"
     },
     {
-      "title": "Record $6.2B Bitcoin ETF outflow in November",
-      "summary": "BlackRock and other spot ETFs sold $6.20 billion of BTC in November, the largest monthly outflow on record.",
-      "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2127641003721191596"
-    },
-    {
-      "title": "Bitcoin's worst month since June 2022",
-      "summary": "BTC closed November down 23.12%, its second-worst November ever after 2018.",
-      "source": "@cryptorover",
-      "url": "https://x.com/cryptorover/status/2127621931914657972"
-    },
-    {
-      "title": "Sberbank runs first crypto trades on Moscow Exchange",
-      "summary": "Russia's largest bank conducted pilot cryptocurrency trades; Putin separately said Russia is developing a national cryptocurrency.",
+      "title": "Warren Buffett dies at 96",
+      "summary": "Berkshire Hathaway announced the passing of its chairman emeritus. The 1 BTC and 1.93M TRX Justin Sun gifted him in 2020 remain unmoved, per Arkham.",
       "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2127653819987206628"
+      "url": "https://x.com/WatcherGuru/status/2127901847658561777"
     },
     {
-      "title": "WisdomTree gets UK FCA crypto approval",
-      "summary": "WisdomTree can now offer crypto services to UK retail investors, joining Robinhood, Coinbase, BlackRock and Fidelity on the register.",
+      "title": "December Fed cut odds hit 95%",
+      "summary": "Odds of a 25 bps rate cut at the December Fed meeting reached 95%, an all-time high.",
+      "source": "@AshCrypto",
+      "url": "https://x.com/AshCrypto/status/2128041042633175446"
+    },
+    {
+      "title": "OCC to investigate USD1 depeg",
+      "summary": "The OCC will look into World Liberty's USD1 falling to $0.94 last weekend; USD1 supply is down 38% in a month to $2.42B.",
       "source": "@CoinDesk",
-      "url": "https://x.com/CoinDesk/status/2127713439308980625"
+      "url": "https://x.com/CoinDesk/status/2128111894518956445"
+    },
+    {
+      "title": "XRP Ledger lending protocol pulled before launch",
+      "summary": "Formal verification found issues validators want fixed first; support dropped from 30 validators to 19 in hours.",
+      "source": "@CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2128082427700707814"
+    },
+    {
+      "title": "South Korea tightens crypto transfer reporting",
+      "summary": "From Dec 3, crypto firms must report cross-border and self-custody wallet transfers to the Bank of Korea.",
+      "source": "@Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128107057681138108"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "6 days until DDMIAMI",
-      "summary": "The countdown to DDMIAMI 2026 is down to six days.",
-      "source": "@ROSEMETAX",
-      "url": "https://x.com/ROSEMETAX/status/2127740761202459031"
+      "title": "Santa is checking which Dogs were naughty or nice",
+      "summary": "The official account kicked off December with a holiday post.",
+      "source": "@doginaldogs",
+      "url": "https://x.com/doginaldogs/status/2127841523878563852"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "A new Starter Dog joins the pack",
-      "summary": "A new member was onboarded with a Starter Dog on the YOU UP? Space, paying it forward.",
-      "source": "@beatdropbri",
-      "url": "https://x.com/beatdropbri/status/2127630114695557289"
+      "title": "\"Doginal Dogs are timeless\"",
+      "summary": "Holders across the pack shared their Dogs with the same line overnight.",
+      "source": "@web3smb",
+      "url": "https://x.com/web3smb/status/2127899810833301779"
     },
     {
       "tag": "DDLTCG",
-      "title": "DDL tournament quarterfinals streamed live",
-      "summary": "Legends TCG tournament quarterfinals (Boo vs Jag) went live last night.",
-      "source": "@MetalXMeta",
-      "url": "https://x.com/MetalXMeta/status/2127574790844092463"
+      "title": "DD Miami Dec 7-9 includes a Legends TCG championship",
+      "summary": "The plan: a rooftop kickoff, a yacht party and a Legends TCG championship, the day after Art Basel closes.",
+      "source": "@poxmetax",
+      "url": "https://x.com/poxmetax/status/2127845632983589014"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Decks are ready for the DDMIAMI tournament",
+      "summary": "Players are packing up for Miami with tournament decks ready.",
+      "source": "@JagOBX",
+      "url": "https://x.com/JagOBX/status/2127904951879999581"
     },
     {
       "tag": "Pyth",
-      "title": "42 mainland China equities live on Pyth Pro",
-      "summary": "China joins Hong Kong, Japan, Korea, Taiwan and India, bringing Pyth's Asian equity coverage to 219.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2127417532009070766"
+      "title": "Pyth priced $1.2T of $1.34T RWA perp volume in November",
+      "summary": "That is 86.2% of on-chain RWA perp volume for the month.",
+      "source": "@Genia_XBT",
+      "url": "https://x.com/Genia_XBT/status/2127829046449111193"
     },
     {
       "tag": "Pyth",
-      "title": "Covering the missing 8-9pm hour",
-      "summary": "With 23-hour US stock trading from Dec 6, Pyth notes more than a fifth of August overnight ATS volume traded in the 8-9pm ET gap.",
+      "title": "Pyth heads to the CFTC's 24/7 trading roundtable",
+      "summary": "@mdomcahill joins exchanges and market makers at the CFTC's Dec 15 roundtable. Pyth also teased a Dec 2 announcement: \"Give us a day.\"",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2127733052130332836"
+      "url": "https://x.com/PythNetwork/status/2127822203727253894"
     }
   ],
-  "notes": "@doginaldogs and @DDLTCG had no original posts in the last 24 hours; items above are from the community."
+  "notes": "@DDLTCG had no original posts in the last 24 hours; Legends items above are from the community."
 }
