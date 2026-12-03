@@ -1,87 +1,73 @@
 {
-  "updated_at": "2026-12-02T13:31:44Z",
-  "date_label": "Wednesday, Dec 2, 2026",
+  "updated_at": "2026-12-03T13:34:00Z",
+  "date_label": "Thursday, Dec 3, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin ETFs post 10th straight day of outflows",
-      "summary": "Spot BTC ETFs saw $314.4 million in net outflows on Dec 1. ETH ETFs lost $498.71K while SOL ETFs took in $1.53 million.",
-      "source": "@Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128071827025002902"
-    },
-    {
-      "title": "Warren Buffett dies at 96",
-      "summary": "Berkshire Hathaway announced the passing of its chairman emeritus. The 1 BTC and 1.93M TRX Justin Sun gifted him in 2020 remain unmoved, per Arkham.",
+      "title": "Bitcoin falls under $51,000",
+      "summary": "BTC dropped below $51,000 and ETH below $1,500, with $760M in leveraged positions liquidated in 4 hours. Bitcoin Magazine logged a low of $50,947.",
       "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2127901847658561777"
+      "url": "https://x.com/WatcherGuru/status/2128474504502583676"
     },
     {
-      "title": "December Fed cut odds hit 95%",
-      "summary": "Odds of a 25 bps rate cut at the December Fed meeting reached 95%, an all-time high.",
-      "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2128041042633175446"
-    },
-    {
-      "title": "OCC to investigate USD1 depeg",
-      "summary": "The OCC will look into World Liberty's USD1 falling to $0.94 last weekend; USD1 supply is down 38% in a month to $2.42B.",
-      "source": "@CoinDesk",
-      "url": "https://x.com/CoinDesk/status/2128111894518956445"
-    },
-    {
-      "title": "XRP Ledger lending protocol pulled before launch",
-      "summary": "Formal verification found issues validators want fixed first; support dropped from 30 validators to 19 in hours.",
-      "source": "@CoinDesk",
-      "url": "https://x.com/CoinDesk/status/2128082427700707814"
-    },
-    {
-      "title": "South Korea tightens crypto transfer reporting",
-      "summary": "From Dec 3, crypto firms must report cross-border and self-custody wallet transfers to the Bank of Korea.",
+      "title": "$2.2B in crypto liquidations in 24 hours",
+      "summary": "Bitcoin accounted for $1.3B. The largest single liquidation was a $42.1M BTC-USD position on Hyperliquid.",
       "source": "@Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128107057681138108"
+      "url": "https://x.com/Cointelegraph/status/2128465673718206910"
+    },
+    {
+      "title": "NSA calls for an immediate move to post-quantum cryptography",
+      "summary": "The NSA says frontier AI labs disclosed discoveries affecting some encryption in use today, but sees no immediate, widespread threat.",
+      "source": "@Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128182066952954322"
+    },
+    {
+      "title": "Big Tech backs a faster post-quantum shift",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement supporting the US guidance.",
+      "source": "@Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128333255703224486"
+    },
+    {
+      "title": "2009-era bitcoin moves after 17 years",
+      "summary": "650 BTC mined in 2009 moved to a new address after the post-quantum statements.",
+      "source": "@AshCrypto",
+      "url": "https://x.com/AshCrypto/status/2128435551464485283"
+    },
+    {
+      "title": "Spot Bitcoin ETFs snap outflow streak",
+      "summary": "ETFs bought $190.2M of bitcoin on Dec 2, the first daily inflow since November 16.",
+      "source": "@AshCrypto",
+      "url": "https://x.com/AshCrypto/status/2128356517325984173"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "Santa is checking which Dogs were naughty or nice",
-      "summary": "The official account kicked off December with a holiday post.",
+      "title": "DDMIAMI is 5 days away",
+      "summary": "The official account shared the event schedule for anyone packing for DDMIAMI 2026.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2127841523878563852"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "\"Doginal Dogs are timeless\"",
-      "summary": "Holders across the pack shared their Dogs with the same line overnight.",
-      "source": "@web3smb",
-      "url": "https://x.com/web3smb/status/2127899810833301779"
+      "url": "https://x.com/doginaldogs/status/2128142161346740263"
     },
     {
       "tag": "DDLTCG",
-      "title": "DD Miami Dec 7-9 includes a Legends TCG championship",
-      "summary": "The plan: a rooftop kickoff, a yacht party and a Legends TCG championship, the day after Art Basel closes.",
-      "source": "@poxmetax",
-      "url": "https://x.com/poxmetax/status/2127845632983589014"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Decks are ready for the DDMIAMI tournament",
-      "summary": "Players are packing up for Miami with tournament decks ready.",
-      "source": "@JagOBX",
-      "url": "https://x.com/JagOBX/status/2127904951879999581"
+      "title": "First graded Legends TCG cards back from AGS",
+      "summary": "A collector got his first batch of graded DDLTCG cards back from AGS Grading, opened at DDNYC.",
+      "source": "@VW_Meta",
+      "url": "https://x.com/VW_Meta/status/2128180722699575399"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth priced $1.2T of $1.34T RWA perp volume in November",
-      "summary": "That is 86.2% of on-chain RWA perp volume for the month.",
-      "source": "@Genia_XBT",
-      "url": "https://x.com/Genia_XBT/status/2127829046449111193"
-    },
-    {
-      "tag": "Pyth",
-      "title": "Pyth heads to the CFTC's 24/7 trading roundtable",
-      "summary": "@mdomcahill joins exchanges and market makers at the CFTC's Dec 15 roundtable. Pyth also teased a Dec 2 announcement: \"Give us a day.\"",
+      "title": "Pyth for Individuals launches",
+      "summary": "Plus, Premium and Elite plans are live on the Pyth Terminal, each with MCP, starting at $25/month.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2127822203727253894"
+      "url": "https://x.com/PythNetwork/status/2128129798400520355"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Pyth on overnight US stock trading",
+      "summary": "From December 6, US stocks trade overnight on five exchanges and several ATSs without the regular-hours Order Protection Rule. Pyth explains how confidence intervals help.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2128459424604024903"
     }
   ],
-  "notes": "@DDLTCG had no original posts in the last 24 hours; Legends items above are from the community."
+  "notes": ""
 }
