@@ -1,73 +1,80 @@
 {
-  "updated_at": "2026-12-03T13:34:00Z",
-  "date_label": "Thursday, Dec 3, 2026",
+  "updated_at": "2026-12-04T13:35:24Z",
+  "date_label": "Friday, Dec 4, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin falls under $51,000",
-      "summary": "BTC dropped below $51,000 and ETH below $1,500, with $760M in leveraged positions liquidated in 4 hours. Bitcoin Magazine logged a low of $50,947.",
-      "source": "@WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2128474504502583676"
+      "title": "BTC ETFs see largest daily outflow in over 6 months",
+      "summary": "US spot BTC ETFs had net outflows of $715.61M on Dec 3; ETH spot ETFs saw -$155.25M.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128742498080031116"
     },
     {
-      "title": "$2.2B in crypto liquidations in 24 hours",
-      "summary": "Bitcoin accounted for $1.3B. The largest single liquidation was a $42.1M BTC-USD position on Hyperliquid.",
-      "source": "@Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128465673718206910"
+      "title": "$2.8B liquidated in 24 hours",
+      "summary": "Over $2.8B in crypto positions were liquidated in 24 hours, $2.19B of it longs, one of the top 10 liquidation events on record.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128668000161063412"
     },
     {
-      "title": "NSA calls for an immediate move to post-quantum cryptography",
-      "summary": "The NSA says frontier AI labs disclosed discoveries affecting some encryption in use today, but sees no immediate, widespread threat.",
-      "source": "@Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128182066952954322"
+      "title": "Bitcoin Fear & Greed Index falls to 6",
+      "summary": "The index dropped to 6, extreme fear.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2128641145131688417"
     },
     {
-      "title": "Big Tech backs a faster post-quantum shift",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement supporting the US guidance.",
-      "source": "@Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128333255703224486"
+      "title": "Metaplanet may sell up to 15% of its BTC",
+      "summary": "The second-largest Bitcoin treasury firm revised its strategy to allow selling 15% of its holdings and dropped its 100,000 BTC target.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2128694130708766971"
     },
     {
-      "title": "2009-era bitcoin moves after 17 years",
-      "summary": "650 BTC mined in 2009 moved to a new address after the post-quantum statements.",
-      "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2128435551464485283"
+      "title": "Bitcoin devs make post-quantum security top priority",
+      "summary": "Nine Bitcoin developers, including Pieter Wuille, plan proposals by end of January 2027 and say they know of no concrete attacks.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128614040217768334"
     },
     {
-      "title": "Spot Bitcoin ETFs snap outflow streak",
-      "summary": "ETFs bought $190.2M of bitcoin on Dec 2, the first daily inflow since November 16.",
-      "source": "@AshCrypto",
-      "url": "https://x.com/AshCrypto/status/2128356517325984173"
+      "title": "New law makes BTC miners pay full grid power costs",
+      "summary": "President Trump signed a law making Bitcoin miners and AI data centers pay the full cost of their grid power, per the White House.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2128606500440494143"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI is 5 days away",
-      "summary": "The official account shared the event schedule for anyone packing for DDMIAMI 2026.",
+      "title": "DDMIAMI 2026 is days away",
+      "summary": "The community that never quits is taking over Vice City.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2128142161346740263"
+      "url": "https://x.com/doginaldogs/status/2128504548566180168"
     },
     {
       "tag": "DDLTCG",
-      "title": "First graded Legends TCG cards back from AGS",
-      "summary": "A collector got his first batch of graded DDLTCG cards back from AGS Grading, opened at DDNYC.",
-      "source": "@VW_Meta",
-      "url": "https://x.com/VW_Meta/status/2128180722699575399"
+      "title": "Collector lists Legends cards for trade at DDMIAMI",
+      "summary": "Looking for Toot, Atlas, Shield, Volt, Penny and more; has Boogie, Shiboshi and Bender to trade.",
+      "source": "@Huba2222",
+      "url": "https://x.com/Huba2222/status/2128632710646403275"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth for Individuals launches",
-      "summary": "Plus, Premium and Elite plans are live on the Pyth Terminal, each with MCP, starting at $25/month.",
+      "title": "RWA perps hit their first $1 trillion month",
+      "summary": "$1.39T in November, up 48%, with $1.2T priced by Pyth.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2128129798400520355"
+      "url": "https://x.com/PythNetwork/status/2128513086839480357"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth on overnight US stock trading",
-      "summary": "From December 6, US stocks trade overnight on five exchanges and several ATSs without the regular-hours Order Protection Rule. Pyth explains how confidence intervals help.",
+      "title": "LayerZero ATLAS launches with Pyth data",
+      "summary": "Pyth market data is on LayerZero ATLAS from day one.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2128459424604024903"
+      "url": "https://x.com/PythNetwork/status/2128483895930655120"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Rysk HYPE Accumulator runs on Pyth feeds",
+      "summary": "The HYPE Accumulator by Rysk Finance uses Pyth price feeds.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2128540140989567039"
     }
   ],
-  "notes": ""
+  "notes": "DDMIAMI 2026 is coming up next week. No new posts from @DDLTCG in the last day."
 }
