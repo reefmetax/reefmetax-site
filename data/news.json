@@ -1,80 +1,87 @@
 {
-  "updated_at": "2026-12-04T13:35:24Z",
-  "date_label": "Friday, Dec 4, 2026",
+  "updated_at": "2026-12-05T13:32:13Z",
+  "date_label": "Saturday, Dec 5, 2026",
   "crypto_headlines": [
     {
-      "title": "BTC ETFs see largest daily outflow in over 6 months",
-      "summary": "US spot BTC ETFs had net outflows of $715.61M on Dec 3; ETH spot ETFs saw -$155.25M.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128742498080031116"
-    },
-    {
-      "title": "$2.8B liquidated in 24 hours",
-      "summary": "Over $2.8B in crypto positions were liquidated in 24 hours, $2.19B of it longs, one of the top 10 liquidation events on record.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128668000161063412"
-    },
-    {
-      "title": "Bitcoin Fear & Greed Index falls to 6",
-      "summary": "The index dropped to 6, extreme fear.",
+      "title": "Bitcoin crashes under $42,000",
+      "summary": "$1.9B was liquidated from the crypto market in 30 minutes as BTC fell under $42,000 on Friday evening.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2128641145131688417"
+      "url": "https://x.com/WatcherGuru/status/2128990513831494106"
     },
     {
-      "title": "Metaplanet may sell up to 15% of its BTC",
-      "summary": "The second-largest Bitcoin treasury firm revised its strategy to allow selling 15% of its holdings and dropped its 100,000 BTC target.",
+      "title": "$3.65B liquidated in 24 hours",
+      "summary": "The 5th largest single-day liquidation event in crypto history.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2128694130708766971"
+      "url": "https://x.com/WatcherGuru/status/2129004266320736319"
     },
     {
-      "title": "Bitcoin devs make post-quantum security top priority",
-      "summary": "Nine Bitcoin developers, including Pieter Wuille, plan proposals by end of January 2027 and say they know of no concrete attacks.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128614040217768334"
+      "title": "BTC ETFs bleed $536M on Dec 4",
+      "summary": "US spot BTC ETFs had $536M in net outflows, led by BlackRock's IBIT at $528M (SoSoValue); ETH ETFs extended their outflow streak to 15 days.",
+      "source": "Wu Blockchain",
+      "url": "https://x.com/WuBlockchain/status/2129083559373570439"
     },
     {
-      "title": "New law makes BTC miners pay full grid power costs",
-      "summary": "President Trump signed a law making Bitcoin miners and AI data centers pay the full cost of their grid power, per the White House.",
+      "title": "Bitcoin Security Consortium: no practical attack shown",
+      "summary": "BlackRock, Coinbase, Fidelity Digital Assets, Strategy and Galaxy called for responsible disclosure of recent cryptographic findings; no practical attack on BTC has been demonstrated.",
+      "source": "CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2128882764309045666"
+    },
+    {
+      "title": "Strategy sits on $26.8B unrealized loss",
+      "summary": "Strategy's 852,500 BTC are $26.8B underwater; BitMine is down $11.8B on its 6.09M ETH.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2128606500440494143"
+      "url": "https://x.com/Cointelegraph/status/2129116153175785968"
+    },
+    {
+      "title": "Trump Media moves 575.5 BTC",
+      "summary": "Trump Media moved 575.5 BTC in two hours as Bitcoin fell below $48K, with 150 BTC sent to a Binance deposit address.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2129002953973403872"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
       "title": "DDMIAMI 2026 is days away",
-      "summary": "The community that never quits is taking over Vice City.",
+      "summary": "Time to finish packing and run those last-minute errands.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2128504548566180168"
+      "url": "https://x.com/doginaldogs/status/2128866928576057846"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "DDMIAMI schedule",
+      "summary": "Dec 7 Welcome Party at the Arlo Hotel; Dec 8 the Doginal Dogs Legends card championship, then Dogs at Sea on Biscayne Bay.",
+      "source": "@ScarlettMetaX",
+      "url": "https://x.com/ScarlettMetaX/status/2128841986887057892"
     },
     {
       "tag": "DDLTCG",
-      "title": "Collector lists Legends cards for trade at DDMIAMI",
-      "summary": "Looking for Toot, Atlas, Shield, Volt, Penny and more; has Boogie, Shiboshi and Bender to trade.",
-      "source": "@Huba2222",
-      "url": "https://x.com/Huba2222/status/2128632710646403275"
+      "title": "First perfect Legendary in AGS grading",
+      "summary": "@nosheks' first @DDLTCG submission to AGS came back with a Legendary Mento graded 10 in every category.",
+      "source": "@Andmetax",
+      "url": "https://x.com/Andmetax/status/2129044226625220974"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Mama Bark graded AGS Mint+ 9.5",
+      "summary": "A Rise of the Pack Mama Bark card came back graded Mint+ 9.5.",
+      "source": "@Saltymetax",
+      "url": "https://x.com/Saltymetax/status/2128958913953304652"
     },
     {
       "tag": "Pyth",
-      "title": "RWA perps hit their first $1 trillion month",
-      "summary": "$1.39T in November, up 48%, with $1.2T priced by Pyth.",
+      "title": "Pyth adds US corporate actions",
+      "summary": "Pyth now delivers corporate actions (dividends, splits, ticker changes and more) for more than 7,500 US securities through one API.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2128513086839480357"
+      "url": "https://x.com/PythNetwork/status/2128866921340711400"
     },
     {
       "tag": "Pyth",
-      "title": "LayerZero ATLAS launches with Pyth data",
-      "summary": "Pyth market data is on LayerZero ATLAS from day one.",
+      "title": "New markets on Pyth Pro",
+      "summary": "US ETFs across regular and extended hours, Hong Kong equities, a new energy Pyth Index, more commodity futures and FX.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2128483895930655120"
-    },
-    {
-      "tag": "Pyth",
-      "title": "Rysk HYPE Accumulator runs on Pyth feeds",
-      "summary": "The HYPE Accumulator by Rysk Finance uses Pyth price feeds.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2128540140989567039"
+      "url": "https://x.com/PythNetwork/status/2128989480870646128"
     }
   ],
-  "notes": "DDMIAMI 2026 is coming up next week. No new posts from @DDLTCG in the last day."
+  "notes": "DDMIAMI 2026 starts Monday, Dec 7. No new posts from @DDLTCG in the last day."
 }
