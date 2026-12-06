@@ -1,87 +1,66 @@
 {
-  "updated_at": "2026-12-05T13:32:13Z",
-  "date_label": "Saturday, Dec 5, 2026",
+  "updated_at": "2026-12-06T13:27:59Z",
+  "date_label": "Sunday, Dec 6, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin crashes under $42,000",
-      "summary": "$1.9B was liquidated from the crypto market in 30 minutes as BTC fell under $42,000 on Friday evening.",
+      "title": "Bitcoin bounces back to $47,000",
+      "summary": "$115M in shorts were liquidated in 15 minutes as BTC surged to $47,000 on Sunday morning.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2128990513831494106"
+      "url": "https://x.com/WatcherGuru/status/2129557918202900964"
     },
     {
-      "title": "$3.65B liquidated in 24 hours",
-      "summary": "The 5th largest single-day liquidation event in crypto history.",
+      "title": "Quantum-resistant BTC transaction sent",
+      "summary": "Yale and NYU researchers signed a quantum-resistant Bitcoin transaction in 20 seconds on a normal laptop, with no changes to Bitcoin needed.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2129477066760314955"
+    },
+    {
+      "title": "$9B liquidated this week",
+      "summary": "Over $9B was liquidated from the crypto market this week: $6.9B in longs and $2.2B in shorts.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129004266320736319"
+      "url": "https://x.com/WatcherGuru/status/2129328758624788941"
     },
     {
-      "title": "BTC ETFs bleed $536M on Dec 4",
-      "summary": "US spot BTC ETFs had $536M in net outflows, led by BlackRock's IBIT at $528M (SoSoValue); ETH ETFs extended their outflow streak to 15 days.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2129083559373570439"
+      "title": "Spot BTC ETFs: $1.25B out in 48 hours",
+      "summary": "Spot Bitcoin ETFs recorded over $1.25B in net outflows over the past 48 hours.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2129286269956133106"
     },
     {
-      "title": "Bitcoin Security Consortium: no practical attack shown",
-      "summary": "BlackRock, Coinbase, Fidelity Digital Assets, Strategy and Galaxy called for responsible disclosure of recent cryptographic findings; no practical attack on BTC has been demonstrated.",
-      "source": "CoinDesk",
-      "url": "https://x.com/CoinDesk/status/2128882764309045666"
+      "title": "Satoshi wallet report was fake",
+      "summary": "Reports that Satoshi moved 50 BTC were false; about 6,550 BTC mined in 2009-2010 moved from dormant addresses in recent days.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2129228795286536306"
     },
     {
-      "title": "Strategy sits on $26.8B unrealized loss",
-      "summary": "Strategy's 852,500 BTC are $26.8B underwater; BitMine is down $11.8B on its 6.09M ETH.",
+      "title": "More ETH leaving staking than entering",
+      "summary": "The ETH staking exit queue is larger than the entry queue for the first time since December 2025.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129116153175785968"
-    },
-    {
-      "title": "Trump Media moves 575.5 BTC",
-      "summary": "Trump Media moved 575.5 BTC in two hours as Bitcoin fell below $48K, with 150 BTC sent to a Binance deposit address.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129002953973403872"
+      "url": "https://x.com/Cointelegraph/status/2129388083086811555"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 is days away",
-      "summary": "Time to finish packing and run those last-minute errands.",
+      "title": "DDMIAMI 2026 starts tomorrow",
+      "summary": "@doginaldogs: DDMIAMI 2026 runs Dec 7-9 in Miami, and the pack is traveling in.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2128866928576057846"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "DDMIAMI schedule",
-      "summary": "Dec 7 Welcome Party at the Arlo Hotel; Dec 8 the Doginal Dogs Legends card championship, then Dogs at Sea on Biscayne Bay.",
-      "source": "@ScarlettMetaX",
-      "url": "https://x.com/ScarlettMetaX/status/2128841986887057892"
+      "url": "https://x.com/doginaldogs/status/2129229310556790831"
     },
     {
       "tag": "DDLTCG",
-      "title": "First perfect Legendary in AGS grading",
-      "summary": "@nosheks' first @DDLTCG submission to AGS came back with a Legendary Mento graded 10 in every category.",
-      "source": "@Andmetax",
-      "url": "https://x.com/Andmetax/status/2129044226625220974"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Mama Bark graded AGS Mint+ 9.5",
-      "summary": "A Rise of the Pack Mama Bark card came back graded Mint+ 9.5.",
-      "source": "@Saltymetax",
-      "url": "https://x.com/Saltymetax/status/2128958913953304652"
+      "title": "DDLTCG is \"quantum proof\"",
+      "summary": "The pack's joke of the day: no seed phrase, no private key, just a card in a binder.",
+      "source": "@BooMetaX",
+      "url": "https://x.com/BooMetaX/status/2129332664515887415"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth adds US corporate actions",
-      "summary": "Pyth now delivers corporate actions (dividends, splits, ticker changes and more) for more than 7,500 US securities through one API.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2128866921340711400"
-    },
-    {
-      "tag": "Pyth",
-      "title": "New markets on Pyth Pro",
-      "summary": "US ETFs across regular and extended hours, Hong Kong equities, a new energy Pyth Index, more commodity futures and FX.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2128989480870646128"
+      "title": "Pyth hits record $1.21M November revenue",
+      "summary": "$946K came from Pyth Pro subscriptions; the DAO's $735K share funds $PYTH buybacks of about $35K a day through Dec 24.",
+      "source": "@punkquidity",
+      "url": "https://x.com/punkquidity/status/2129247325696499723"
     }
   ],
-  "notes": "DDMIAMI 2026 starts Monday, Dec 7. No new posts from @DDLTCG in the last day."
+  "notes": "DDMIAMI 2026 kicks off Dec 7 with the Welcome Party at the Arlo Hotel."
 }
