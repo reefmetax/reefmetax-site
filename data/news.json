@@ -1,66 +1,73 @@
 {
-  "updated_at": "2026-12-06T13:27:59Z",
-  "date_label": "Sunday, Dec 6, 2026",
+  "updated_at": "2026-12-07T13:29:49Z",
+  "date_label": "Monday, Dec 7, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin bounces back to $47,000",
-      "summary": "$115M in shorts were liquidated in 15 minutes as BTC surged to $47,000 on Sunday morning.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129557918202900964"
-    },
-    {
-      "title": "Quantum-resistant BTC transaction sent",
-      "summary": "Yale and NYU researchers signed a quantum-resistant Bitcoin transaction in 20 seconds on a normal laptop, with no changes to Bitcoin needed.",
+      "title": "Strategy buys 500 more BTC",
+      "summary": "Michael Saylor's Strategy bought 500 BTC over the past week, bringing its total holdings to 853,000 BTC.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129477066760314955"
+      "url": "https://x.com/Cointelegraph/status/2129924641766646043"
     },
     {
-      "title": "$9B liquidated this week",
-      "summary": "Over $9B was liquidated from the crypto market this week: $6.9B in longs and $2.2B in shorts.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129328758624788941"
-    },
-    {
-      "title": "Spot BTC ETFs: $1.25B out in 48 hours",
-      "summary": "Spot Bitcoin ETFs recorded over $1.25B in net outflows over the past 48 hours.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129286269956133106"
-    },
-    {
-      "title": "Satoshi wallet report was fake",
-      "summary": "Reports that Satoshi moved 50 BTC were false; about 6,550 BTC mined in 2009-2010 moved from dormant addresses in recent days.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129228795286536306"
-    },
-    {
-      "title": "More ETH leaving staking than entering",
-      "summary": "The ETH staking exit queue is larger than the entry queue for the first time since December 2025.",
+      "title": "Spot ETFs: only XRP saw inflows last week",
+      "summary": "Weekly net flows: BTC -$1.80B, ETH -$364.61M, SOL -$5.42M, XRP +$2.83M.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129388083086811555"
+      "url": "https://x.com/Cointelegraph/status/2129856178796499373"
+    },
+    {
+      "title": "Dormant BTC wallets wake up in record numbers",
+      "summary": "43,079 BTC ($2B) moved from dormant wallets since Dec 3, but only 9.7% has hit exchanges, according to Kairos Research.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2129848704525902098"
+    },
+    {
+      "title": "12M+ BTC underwater on Saturday",
+      "summary": "Bitcoin holders had more than 12 million BTC underwater on Saturday, the most since 2019, per Glassnode.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2129803331333714378"
+    },
+    {
+      "title": "Nasdaq and NYSE Arca go 23/5",
+      "summary": "US stock exchanges Nasdaq and NYSE Arca officially began trading 23 hours a day, 5 days a week.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2129757791589982450"
+    },
+    {
+      "title": "UK plans wider use of digital assets",
+      "summary": "The UK announced plans to expand the use of digital assets across its financial markets.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2129892995654893869"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 starts tomorrow",
-      "summary": "@doginaldogs: DDMIAMI 2026 runs Dec 7-9 in Miami, and the pack is traveling in.",
+      "title": "DDMIAMI 2026 kicks off today",
+      "summary": "DDMIAMI runs Dec 7 to 9 in Miami, and the pack has arrived for day one.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2129229310556790831"
+      "url": "https://x.com/doginaldogs/status/2129591703871107384"
     },
     {
-      "tag": "DDLTCG",
-      "title": "DDLTCG is \"quantum proof\"",
-      "summary": "The pack's joke of the day: no seed phrase, no private key, just a card in a binder.",
-      "source": "@BooMetaX",
-      "url": "https://x.com/BooMetaX/status/2129332664515887415"
+      "tag": "Doginal Dogs",
+      "title": "Doginal Dogs stickers hit Wynwood",
+      "summary": "Community members are spreading Doginal Dogs stickers around Wynwood ahead of DDMIAMI.",
+      "source": "@CryptoGrannyNo5",
+      "url": "https://x.com/CryptoGrannyNo5/status/2129900233656013103"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth hits record $1.21M November revenue",
-      "summary": "$946K came from Pyth Pro subscriptions; the DAO's $735K share funds $PYTH buybacks of about $35K a day through Dec 24.",
-      "source": "@punkquidity",
-      "url": "https://x.com/punkquidity/status/2129247325696499723"
+      "title": "RWA perps had a record November",
+      "summary": "First-ever month above $1T in RWA perps volume, 53% of it outside regular market hours, and Pyth priced 84% of it.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2129908798072537101"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Pyth November Report out today",
+      "summary": "@thePIRB says the Pyth November Report is coming out today.",
+      "source": "@thePIRB",
+      "url": "https://x.com/thePIRB/status/2129901789071675881"
     }
   ],
-  "notes": "DDMIAMI 2026 kicks off Dec 7 with the Welcome Party at the Arlo Hotel."
+  "notes": "No new @DDLTCG announcements in the last 24 hours."
 }
