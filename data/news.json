@@ -1,73 +1,80 @@
 {
-  "updated_at": "2026-12-07T13:29:49Z",
-  "date_label": "Monday, Dec 7, 2026",
+  "updated_at": "2026-12-08T13:29:34Z",
+  "date_label": "Tuesday, Dec 8, 2026",
   "crypto_headlines": [
     {
-      "title": "Strategy buys 500 more BTC",
-      "summary": "Michael Saylor's Strategy bought 500 BTC over the past week, bringing its total holdings to 853,000 BTC.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129924641766646043"
-    },
-    {
-      "title": "Spot ETFs: only XRP saw inflows last week",
-      "summary": "Weekly net flows: BTC -$1.80B, ETH -$364.61M, SOL -$5.42M, XRP +$2.83M.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129856178796499373"
-    },
-    {
-      "title": "Dormant BTC wallets wake up in record numbers",
-      "summary": "43,079 BTC ($2B) moved from dormant wallets since Dec 3, but only 9.7% has hit exchanges, according to Kairos Research.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129848704525902098"
-    },
-    {
-      "title": "12M+ BTC underwater on Saturday",
-      "summary": "Bitcoin holders had more than 12 million BTC underwater on Saturday, the most since 2019, per Glassnode.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2129803331333714378"
-    },
-    {
-      "title": "Nasdaq and NYSE Arca go 23/5",
-      "summary": "US stock exchanges Nasdaq and NYSE Arca officially began trading 23 hours a day, 5 days a week.",
+      "title": "CZ says he's been buying BTC almost daily",
+      "summary": "Binance founder CZ says he has bought Bitcoin almost every day for the past month: \"No selling. No leverage, spot only.\"",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129757791589982450"
+      "url": "https://x.com/WatcherGuru/status/2129995708807754039"
     },
     {
-      "title": "UK plans wider use of digital assets",
-      "summary": "The UK announced plans to expand the use of digital assets across its financial markets.",
+      "title": "Spot BTC ETFs back to inflows",
+      "summary": "US spot Bitcoin ETFs took in $214M net on Dec 7, the most since Oct 21. FBTC led with +$340.4M while IBIT saw -$119.6M (Farside).",
+      "source": "The Morning Minute",
+      "url": "https://x.com/Tyler_Did_It/status/2130286012127461692"
+    },
+    {
+      "title": "AI models find weakness in elliptic curve crypto",
+      "summary": "Per the NYT, Anthropic and OpenAI models found a weakness in elliptic curve cryptography, which secures Bitcoin and banking, alarming the NSA.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130105168691650984"
+    },
+    {
+      "title": "Bitcoin devs propose a move off secp256k1",
+      "summary": "A proposed new output type would use hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130097590167327006"
+    },
+    {
+      "title": "Musk and Armstrong: Bitcoin will be fine",
+      "summary": "Elon Musk called immediate-vulnerability claims \"not accurate,\" and Brian Armstrong said BTC \"will be quantum/AI ready before it's needed.\"",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129892995654893869"
+      "url": "https://x.com/WatcherGuru/status/2130061008098218440"
+    },
+    {
+      "title": "Ionic Digital sells all 2,991 BTC",
+      "summary": "The miner sold its remaining 2,991 BTC for $175M and plans to exit mining for data centers.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130203293859127469"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 kicks off today",
-      "summary": "DDMIAMI runs Dec 7 to 9 in Miami, and the pack has arrived for day one.",
+      "title": "DDMIAMI 2026 Swag Drop and Welcome Party recap",
+      "summary": "Day one wrapped with the Higher Ground welcome party and a kick-off on the Mia Hotel rooftop.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2129591703871107384"
+      "url": "https://x.com/doginaldogs/status/2130021772674077048"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "Doginal Dogs stickers hit Wynwood",
-      "summary": "Community members are spreading Doginal Dogs stickers around Wynwood ahead of DDMIAMI.",
-      "source": "@CryptoGrannyNo5",
-      "url": "https://x.com/CryptoGrannyNo5/status/2129900233656013103"
+      "title": "The pack rolls deep at DDMIAMI",
+      "summary": "Bark shared the crowd from DDMIAMI as day two gets underway.",
+      "source": "@barkmeta",
+      "url": "https://x.com/barkmeta/status/2130184395638350118"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "First official DDLTCG tournament down to the final four",
+      "summary": "The first official Legends TCG tournament ran at the DDMIAMI Collectors Club, and the final four is set.",
+      "source": "@ScadMeta",
+      "url": "https://x.com/ScadMeta/status/2130153403573576065"
     },
     {
       "tag": "Pyth",
-      "title": "RWA perps had a record November",
-      "summary": "First-ever month above $1T in RWA perps volume, 53% of it outside regular market hours, and Pyth priced 84% of it.",
+      "title": "Pyth closes November at $14.38M ARR",
+      "summary": "Up 25.2% since the end of September, with 65 new accounts and over half a million Terminal page views.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2129908798072537101"
+      "url": "https://x.com/PythNetwork/status/2129955979819151485"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth November Report out today",
-      "summary": "@thePIRB says the Pyth November Report is coming out today.",
-      "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2129901789071675881"
+      "title": "How Pyth landed its first publishers",
+      "summary": "Mike Cahill tells how Pyth got some of the world's biggest trading firms to share market data. Full episode out this week.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2129991965622018105"
     }
   ],
-  "notes": "No new @DDLTCG announcements in the last 24 hours."
+  "notes": "No new posts from @DDLTCG itself in the last 24 hours."
 }
