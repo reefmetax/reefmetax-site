@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-08T13:29:34Z",
-  "date_label": "Tuesday, Dec 8, 2026",
+  "updated_at": "2026-12-09T13:33:44Z",
+  "date_label": "Wednesday, Dec 9, 2026",
   "crypto_headlines": [
     {
-      "title": "CZ says he's been buying BTC almost daily",
-      "summary": "Binance founder CZ says he has bought Bitcoin almost every day for the past month: \"No selling. No leverage, spot only.\"",
+      "title": "GameStop sells all of its Bitcoin",
+      "summary": "GameStop's latest filing shows it sold about 3,858 BTC for $328.7M in Q3 and now holds zero Bitcoin.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130441612497178793"
+    },
+    {
+      "title": "Spot BTC ETFs add $418M",
+      "summary": "BTC spot ETFs saw $418.13M in net inflows on Dec 8, while ETH (-$10.4M), SOL (-$12.22M) and XRP (-$17.62M) ETFs saw outflows.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130568953755779244"
+    },
+    {
+      "title": "Google Quantum AI models a 21-second key attack",
+      "summary": "Researchers estimate a fleet of up to 37 advanced quantum computers working in parallel could recover crypto private keys in 21 seconds. No such machines exist today.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130644684792091024"
+    },
+    {
+      "title": "Ethereum Foundation enters \"war mode\" on post-quantum",
+      "summary": "The Ethereum Foundation backs a Q1 2027 mainnet launch for the Hegotá upgrade to make Ethereum post-quantum secure.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130528008964284747"
+    },
+    {
+      "title": "Arthur Hayes: BTC likely bottomed at $41,000",
+      "summary": "Hayes expects fears of AI cracking encryption to push the Fed to print more money.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2130494797110444465"
+    },
+    {
+      "title": "97% odds of a Fed hike today",
+      "summary": "Markets priced a 97% chance of a 25 basis point hike at the Dec 9 FOMC meeting.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2129995708807754039"
-    },
-    {
-      "title": "Spot BTC ETFs back to inflows",
-      "summary": "US spot Bitcoin ETFs took in $214M net on Dec 7, the most since Oct 21. FBTC led with +$340.4M while IBIT saw -$119.6M (Farside).",
-      "source": "The Morning Minute",
-      "url": "https://x.com/Tyler_Did_It/status/2130286012127461692"
-    },
-    {
-      "title": "AI models find weakness in elliptic curve crypto",
-      "summary": "Per the NYT, Anthropic and OpenAI models found a weakness in elliptic curve cryptography, which secures Bitcoin and banking, alarming the NSA.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2130105168691650984"
-    },
-    {
-      "title": "Bitcoin devs propose a move off secp256k1",
-      "summary": "A proposed new output type would use hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2130097590167327006"
-    },
-    {
-      "title": "Musk and Armstrong: Bitcoin will be fine",
-      "summary": "Elon Musk called immediate-vulnerability claims \"not accurate,\" and Brian Armstrong said BTC \"will be quantum/AI ready before it's needed.\"",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2130061008098218440"
-    },
-    {
-      "title": "Ionic Digital sells all 2,991 BTC",
-      "summary": "The miner sold its remaining 2,991 BTC for $175M and plans to exit mining for data centers.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2130203293859127469"
+      "url": "https://x.com/WatcherGuru/status/2130332172288495932"
     }
   ],
   "doginal_news": [
     {
-      "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 Swag Drop and Welcome Party recap",
-      "summary": "Day one wrapped with the Higher Ground welcome party and a kick-off on the Mia Hotel rooftop.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2130021772674077048"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "The pack rolls deep at DDMIAMI",
-      "summary": "Bark shared the crowd from DDMIAMI as day two gets underway.",
-      "source": "@barkmeta",
-      "url": "https://x.com/barkmeta/status/2130184395638350118"
-    },
-    {
       "tag": "DDLTCG",
-      "title": "First official DDLTCG tournament down to the final four",
-      "summary": "The first official Legends TCG tournament ran at the DDMIAMI Collectors Club, and the final four is set.",
-      "source": "@ScadMeta",
-      "url": "https://x.com/ScadMeta/status/2130153403573576065"
+      "title": "CornKry wins the first official DDLTCG championship",
+      "summary": "@CornKry took first at DDMIAMI, with @JagOBX second and @Hofers third.",
+      "source": "@KushMetaX",
+      "url": "https://x.com/KushMetaX/status/2130400937449533887"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "DDMIAMI day 2: Rip & Sip, then Dogs at Sea",
+      "summary": "Fans watched the DDLTCG finalists play at Rip & Sip, then the pack boarded The Vessel for the Dogs at Sea boat party.",
+      "source": "@doginaldogs",
+      "url": "https://x.com/doginaldogs/status/2130422181435756992"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "The Great Reset Space from Miami",
+      "summary": "Bark called the pack in for The Great Reset Space during DDMIAMI.",
+      "source": "@barkmeta",
+      "url": "https://x.com/barkmeta/status/2130426792129306897"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth closes November at $14.38M ARR",
-      "summary": "Up 25.2% since the end of September, with 65 new accounts and over half a million Terminal page views.",
+      "title": "Exotic picks Pyth for equities and private markets",
+      "summary": "@exoticdotxyz selected Pyth to bring global equities and private markets onchain.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2129955979819151485"
+      "url": "https://x.com/PythNetwork/status/2130354581830013026"
     },
     {
       "tag": "Pyth",
-      "title": "How Pyth landed its first publishers",
-      "summary": "Mike Cahill tells how Pyth got some of the world's biggest trading firms to share market data. Full episode out this week.",
+      "title": "218 US stocks and ETFs priced 24/5",
+      "summary": "Pyth prices 218 US stocks and ETFs across pre-market, regular, after-hours and overnight sessions.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2129991965622018105"
+      "url": "https://x.com/PythNetwork/status/2130368999997182073"
     }
   ],
   "notes": "No new posts from @DDLTCG itself in the last 24 hours."
