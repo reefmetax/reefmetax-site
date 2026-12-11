@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-10T13:35:15Z",
-  "date_label": "Thursday, Dec 10, 2026",
+  "updated_at": "2026-12-11T13:27:09Z",
+  "date_label": "Friday, Dec 11, 2026",
   "crypto_headlines": [
     {
-      "title": "Fed raises rates and signals more hikes",
-      "summary": "The Fed raised rates by a quarter point in its last decision of the year, and policymakers see two more hikes in 2027.",
-      "source": "Reuters",
-      "url": "https://x.com/Reuters/status/2130838660010406000"
+      "title": "FDIC sets framework for bank-issued stablecoins",
+      "summary": "The FDIC established a regulatory framework for US banks to issue stablecoins through subsidiaries under the GENIUS Act.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2131088127662112922"
     },
     {
-      "title": "US inflation holds at 3.7%",
-      "summary": "US inflation came in at 3.7%, in line with expectations.",
+      "title": "Ledger urges some Taproot users to move funds",
+      "summary": "Ledger urged Bitcoin Taproot users who sent BTC with Bitcoin app versions older than 2.6.0 to move their funds. Recovery phrases and other address types are unaffected.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131019056606220656"
+      "url": "https://x.com/Cointelegraph/status/2131335463730327932"
     },
     {
-      "title": "Coinbase targets quantum-resistant Bitcoin storage",
-      "summary": "Coinbase expects 100% of the Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027.",
+      "title": "About 1,200 BTC could be at risk from the Taproot flaw",
+      "summary": "Galaxy Research says the flaw can expose keys for heavily reused Taproot addresses on older Bitcoin app versions.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131015032561431014"
+      "url": "https://x.com/Cointelegraph/status/2131290573810139169"
     },
     {
-      "title": "BTC and ETH spot ETFs post inflows",
-      "summary": "Cointelegraph's latest ETF flow tally: BTC +$177.11M, ETH +$6.14M, SOL -$9.39M.",
+      "title": "ETH and SOL ETFs in, BTC ETFs out",
+      "summary": "Cointelegraph's latest spot ETF tally: BTC -$41.05M, ETH +$19.04M, SOL +$6.80M.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2130996198563541334"
+      "url": "https://x.com/Cointelegraph/status/2131305669986848845"
     },
     {
-      "title": "EU reaches deal on the digital euro",
-      "summary": "EU lawmakers reached a political deal to create the digital euro. Basic use will be free, it will work offline, and shops must keep accepting cash.",
+      "title": "22 crypto firms back post-quantum transition",
+      "summary": "A joint statement commits to network upgrades, secure wallet migration, user protection and open collaboration on post-quantum cryptography.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2130981665975456203"
+      "url": "https://x.com/Cointelegraph/status/2131124428251496628"
     },
     {
-      "title": "Hong Kong passes crypto tax exemption",
-      "summary": "The bill grants crypto tax exemptions to eligible private funds and family offices, retroactive to April 1, 2025.",
+      "title": "Retail dip-buying fades after the Fed hike",
+      "summary": "Santiment says retail interest in buying the dip faded after the rate hike, which it calls a historically positive signal for a recovery.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2130966003357983171"
+      "url": "https://x.com/Cointelegraph/status/2131245266237829630"
     }
   ],
   "doginal_news": [
     {
-      "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 Dogs at Sea recap",
-      "summary": "@doginaldogs posted the Dogs at Sea recap and thanked everyone who came.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2130721336943116457"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "Hangover Hangout closes out DDMIAMI",
-      "summary": "Coffee, pastries and stories on the 3rd floor to wrap up DDMIAMI 2026.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2130663774994440578"
+      "tag": "DDLTCG",
+      "title": "DDMIAMI Legends tournament results",
+      "summary": "@JagOBX posted the official results: Type took 1st, 2nd and 4th, and Regardless took 3rd. @Rollmeta congratulated @CornKry on winning.",
+      "source": "@JagOBX",
+      "url": "https://x.com/JagOBX/status/2131107963129700787"
     },
     {
       "tag": "DDLTCG",
-      "title": "A Boogie card graded AGS 10",
-      "summary": "@Huba2222 shared a Boogie DDLTCG card that came back AGS 10.",
-      "source": "@Huba2222",
-      "url": "https://x.com/Huba2222/status/2130795556142203115"
+      "title": "Bark gets the only Gem Mint 10 Bark card",
+      "summary": "@Andmetax gifted @barkmeta a perfect 10 Bark card; 17 Bark cards have been graded by AGS and only one is a Gem Mint 10.",
+      "source": "@Andmetax",
+      "url": "https://x.com/Andmetax/status/2131186828589826239"
     },
     {
       "tag": "DDLTCG",
-      "title": "Graded Victorious Gary",
-      "summary": "@zackmetax showed off a graded Victorious Gary card.",
-      "source": "@zackmetax",
-      "url": "https://x.com/zackmetax/status/2130830021392474556"
+      "title": "Free Legends bracket tonight",
+      "summary": "@KushMetaX is hosting a free single-elimination Doginal Dogs Legends TCG bracket on Fri Dec 11 at 8:00 PM ET.",
+      "source": "@KushMetaX",
+      "url": "https://x.com/KushMetaX/status/2131213460747030671"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "Doginal Dogs stencils from DDMIAMI",
+      "summary": "@orderup shouted out Metal for the DDMIAMI stencils and said they will be listed on his site.",
+      "source": "@orderup",
+      "url": "https://x.com/orderup/status/2131106054368817573"
     },
     {
       "tag": "Pyth",
-      "title": "Dollar index perps live on Arbitrum",
-      "summary": "Dollar index perps are now live on Arbitrum, powered by Pyth.",
+      "title": "Record $1.39T in RWA perps volume",
+      "summary": "RWA perps volume hit a record $1.39T in November, with 86% of it priced by Pyth.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2130977848739459519"
+      "url": "https://x.com/PythNetwork/status/2131343238300655786"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth joins Solana's Post-Quantum Working Group",
-      "summary": "Pyth is joining the group to help secure the infrastructure that makes market data verifiable.",
+      "title": "US Treasury yield perps live on Hyperliquid",
+      "summary": "@tradeparagon lists 2Y, 10Y and 30Y US Treasury yield perps trading 24/7 on Hyperliquid, using Pyth data as the rates source.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2130669015131439479"
+      "url": "https://x.com/PythNetwork/status/2131071454028382451"
     }
   ],
-  "notes": "DDMIAMI 2026 wrapped up Dec 9. @DDLTCG had no new posts in the last 24 hours."
+  "notes": "@doginaldogs and @DDLTCG had no new original announcements in the last 24 hours; items above are from the community."
 }
