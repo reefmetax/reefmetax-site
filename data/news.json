@@ -1,87 +1,87 @@
 {
-  "updated_at": "2026-12-11T13:27:09Z",
-  "date_label": "Friday, Dec 11, 2026",
+  "updated_at": "2026-12-12T13:33:12Z",
+  "date_label": "Saturday, Dec 12, 2026",
   "crypto_headlines": [
     {
-      "title": "FDIC sets framework for bank-issued stablecoins",
-      "summary": "The FDIC established a regulatory framework for US banks to issue stablecoins through subsidiaries under the GENIUS Act.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2131088127662112922"
+      "title": "BTC ETFs see $197M in net outflows",
+      "summary": "Spot Bitcoin ETFs recorded $197M in net outflows on Dec 11, led by Fidelity's FBTC at $121M. Spot Ethereum ETFs saw $3M in outflows.",
+      "source": "Wu Blockchain",
+      "url": "https://x.com/WuBlockchain/status/2131642949830094973"
     },
     {
-      "title": "Ledger urges some Taproot users to move funds",
-      "summary": "Ledger urged Bitcoin Taproot users who sent BTC with Bitcoin app versions older than 2.6.0 to move their funds. Recovery phrases and other address types are unaffected.",
+      "title": "Retail is buying the dip at the fastest pace since late 2022",
+      "summary": "Per Glassnode, wallets holding under 1 BTC added 17K BTC (over $800M) in two weeks, the fastest pace since the FTX bottom.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131335463730327932"
+      "url": "https://x.com/Cointelegraph/status/2131607738350260362"
     },
     {
-      "title": "About 1,200 BTC could be at risk from the Taproot flaw",
-      "summary": "Galaxy Research says the flaw can expose keys for heavily reused Taproot addresses on older Bitcoin app versions.",
+      "title": "Goldman Sachs pulls its Bitcoin Premium Income ETF",
+      "summary": "Goldman asked the SEC to withdraw the proposed fund a day before it could go live.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131290573810139169"
+      "url": "https://x.com/Cointelegraph/status/2131592619968889134"
     },
     {
-      "title": "ETH and SOL ETFs in, BTC ETFs out",
-      "summary": "Cointelegraph's latest spot ETF tally: BTC -$41.05M, ETH +$19.04M, SOL +$6.80M.",
+      "title": "Ledger finds the key flaw in seven more apps",
+      "summary": "Ledger says the Taproot randomness issue also affects its Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps. Taproot users on Bitcoin app versions older than 2.6.0 should move funds.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131305669986848845"
+      "url": "https://x.com/Cointelegraph/status/2131616720338948532"
     },
     {
-      "title": "22 crypto firms back post-quantum transition",
-      "summary": "A joint statement commits to network upgrades, secure wallet migration, user protection and open collaboration on post-quantum cryptography.",
+      "title": "Exchanges see 28K BTC in net outflows since the Dec 5 low",
+      "summary": "The outflows reverse the largest exchange inflows since July 2022.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131124428251496628"
+      "url": "https://x.com/Cointelegraph/status/2131441643077140661"
     },
     {
-      "title": "Retail dip-buying fades after the Fed hike",
-      "summary": "Santiment says retail interest in buying the dip faded after the rate hike, which it calls a historically positive signal for a recovery.",
+      "title": "Miner revenue hits a record low",
+      "summary": "Glassnode data shows daily Bitcoin miner revenue fell to a record low of $21 per PH/s.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131245266237829630"
+      "url": "https://x.com/Cointelegraph/status/2131471772692144591"
     }
   ],
   "doginal_news": [
     {
       "tag": "DDLTCG",
-      "title": "DDMIAMI Legends tournament results",
-      "summary": "@JagOBX posted the official results: Type took 1st, 2nd and 4th, and Regardless took 3rd. @Rollmeta congratulated @CornKry on winning.",
-      "source": "@JagOBX",
-      "url": "https://x.com/JagOBX/status/2131107963129700787"
+      "title": "First DDL TCG Champion crowned in Miami",
+      "summary": "The inaugural DDL TCG Championship was held at Collectors Club in Wynwood during DDMIAMI, and @CornKry won the trophy as the first official champion.",
+      "source": "@DDLTCG",
+      "url": "https://x.com/DDLTCG/status/2131471199494426959"
     },
     {
       "tag": "DDLTCG",
-      "title": "Bark gets the only Gem Mint 10 Bark card",
-      "summary": "@Andmetax gifted @barkmeta a perfect 10 Bark card; 17 Bark cards have been graded by AGS and only one is a Gem Mint 10.",
-      "source": "@Andmetax",
-      "url": "https://x.com/Andmetax/status/2131186828589826239"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Free Legends bracket tonight",
-      "summary": "@KushMetaX is hosting a free single-elimination Doginal Dogs Legends TCG bracket on Fri Dec 11 at 8:00 PM ET.",
-      "source": "@KushMetaX",
-      "url": "https://x.com/KushMetaX/status/2131213460747030671"
+      "title": "DDLTCG thanks the tournament hosts",
+      "summary": "Shoutouts to @homeMetaX for hosting the tournament and @Ammondn for moderating.",
+      "source": "@DDLTCG",
+      "url": "https://x.com/DDLTCG/status/2131487686724608230"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "Doginal Dogs stencils from DDMIAMI",
-      "summary": "@orderup shouted out Metal for the DDMIAMI stencils and said they will be listed on his site.",
-      "source": "@orderup",
-      "url": "https://x.com/orderup/status/2131106054368817573"
+      "title": "DDMIAMI Day 1 photos",
+      "summary": "@NebMeta shared photos from Day 1 of DDMIAMI.",
+      "source": "@NebMeta",
+      "url": "https://x.com/NebMeta/status/2131526254872735793"
     },
     {
       "tag": "Pyth",
-      "title": "Record $1.39T in RWA perps volume",
-      "summary": "RWA perps volume hit a record $1.39T in November, with 86% of it priced by Pyth.",
+      "title": "Pyth Pro adds more global market coverage",
+      "summary": "New feeds include 26 Hong Kong equities, Taiwan equities and US ETFs, cocoa futures, 24/7 crypto and redemption rates, tokenized US equities and expanded Pyth Indices.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2131343238300655786"
+      "url": "https://x.com/PythNetwork/status/2131494562619347216"
     },
     {
       "tag": "Pyth",
-      "title": "US Treasury yield perps live on Hyperliquid",
-      "summary": "@tradeparagon lists 2Y, 10Y and 30Y US Treasury yield perps trading 24/7 on Hyperliquid, using Pyth data as the rates source.",
+      "title": "Mike Cahill on When Shift Happens",
+      "summary": "Pyth's @mdomcahill discussed how Pyth is reshaping the $50 billion financial data industry.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2131071454028382451"
+      "url": "https://x.com/PythNetwork/status/2131481959419273679"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Pyth Reserve's 2026 wrap",
+      "summary": "@thePIRB says the reserve's PYTH holdings went from 4.6M in February to 70M in December, with $443K USDC queued for more.",
+      "source": "@thePIRB",
+      "url": "https://x.com/thePIRB/status/2131548364537733428"
     }
   ],
-  "notes": "@doginaldogs and @DDLTCG had no new original announcements in the last 24 hours; items above are from the community."
+  "notes": "@doginaldogs had no new original posts in the last 24 hours; items above come from @DDLTCG and the community."
 }
