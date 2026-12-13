@@ -1,87 +1,67 @@
 {
-  "updated_at": "2026-12-12T13:33:12Z",
-  "date_label": "Saturday, Dec 12, 2026",
+  "updated_at": "2026-12-13T13:31:24Z",
+  "date_label": "Sunday, Dec 13, 2026",
   "crypto_headlines": [
     {
-      "title": "BTC ETFs see $197M in net outflows",
-      "summary": "Spot Bitcoin ETFs recorded $197M in net outflows on Dec 11, led by Fidelity's FBTC at $121M. Spot Ethereum ETFs saw $3M in outflows.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2131642949830094973"
+      "title": "$30B+ in BTC left quantum-exposed addresses in a week",
+      "summary": "Per Chainalysis, over $30B in BTC moved out of quantum-exposed addresses in about a week after the NSA warning, across 610,000+ transactions. Only 3% of the tracked dormant coins went straight to exchanges.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2131909730717053353"
     },
     {
-      "title": "Retail is buying the dip at the fastest pace since late 2022",
-      "summary": "Per Glassnode, wallets holding under 1 BTC added 17K BTC (over $800M) in two weeks, the fastest pace since the FTX bottom.",
+      "title": "ETH reserves on Binance up 34% in a month",
+      "summary": "Per Darkfost, ETH holders are sending coins to Binance faster than during the FTX collapse, pushing its reserves to 3.82M ETH.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131607738350260362"
+      "url": "https://x.com/Cointelegraph/status/2132045101169795175"
     },
     {
-      "title": "Goldman Sachs pulls its Bitcoin Premium Income ETF",
-      "summary": "Goldman asked the SEC to withdraw the proposed fund a day before it could go live.",
+      "title": "Trump Media sends another 150 BTC to Binance",
+      "summary": "That brings its total to 450 BTC ($21.4M) sent to Binance in 8 days.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131592619968889134"
+      "url": "https://x.com/Cointelegraph/status/2131970124336763088"
     },
     {
-      "title": "Ledger finds the key flaw in seven more apps",
-      "summary": "Ledger says the Taproot randomness issue also affects its Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi and Solar apps. Taproot users on Bitcoin app versions older than 2.6.0 should move funds.",
+      "title": "Big Kaspa wallet emptied, message blames a Ledger signing bug",
+      "summary": "One of Kaspa's biggest wallets was drained, and the on-chain message left behind blames a Ledger signing bug.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131616720338948532"
+      "url": "https://x.com/Cointelegraph/status/2131955016768295025"
     },
     {
-      "title": "Exchanges see 28K BTC in net outflows since the Dec 5 low",
-      "summary": "The outflows reverse the largest exchange inflows since July 2022.",
+      "title": "Robinhood completes its first weekend trade",
+      "summary": "Vlad Tenev says 24/7 trading is coming soon, with no date yet.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131441643077140661"
-    },
-    {
-      "title": "Miner revenue hits a record low",
-      "summary": "Glassnode data shows daily Bitcoin miner revenue fell to a record low of $21 per PH/s.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131471772692144591"
+      "url": "https://x.com/Cointelegraph/status/2131894616139985387"
     }
   ],
   "doginal_news": [
     {
-      "tag": "DDLTCG",
-      "title": "First DDL TCG Champion crowned in Miami",
-      "summary": "The inaugural DDL TCG Championship was held at Collectors Club in Wynwood during DDMIAMI, and @CornKry won the trophy as the first official champion.",
-      "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2131471199494426959"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "DDLTCG thanks the tournament hosts",
-      "summary": "Shoutouts to @homeMetaX for hosting the tournament and @Ammondn for moderating.",
-      "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2131487686724608230"
+      "tag": "Doginal Dogs",
+      "title": "Lurn's #3557 joins the top sales of all time",
+      "summary": "@lurnmeta said Doginal Dog #3557 is now among the collection's top sales of all time.",
+      "source": "@lurnmeta",
+      "url": "https://x.com/lurnmeta/status/2131928432330309806"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI Day 1 photos",
-      "summary": "@NebMeta shared photos from Day 1 of DDMIAMI.",
-      "source": "@NebMeta",
-      "url": "https://x.com/NebMeta/status/2131526254872735793"
+      "title": "Santa Gary came through",
+      "summary": "@nosheks posted a Santa Gary Doginal Dog, reposted by @doginaldogs.",
+      "source": "@nosheks",
+      "url": "https://x.com/nosheks/status/2131924758791176637"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "First look at Salty Rogue Hard Water",
+      "summary": "After the community vote picked The Anchor, @Saltymetax showed the first can: Cucumber Lime, sugar free, with electrolytes. The first run is in the works.",
+      "source": "@Saltymetax",
+      "url": "https://x.com/Saltymetax/status/2131937551267025279"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth Pro adds more global market coverage",
-      "summary": "New feeds include 26 Hong Kong equities, Taiwan equities and US ETFs, cocoa futures, 24/7 crypto and redemption rates, tokenized US equities and expanded Pyth Indices.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2131494562619347216"
-    },
-    {
-      "tag": "Pyth",
-      "title": "Mike Cahill on When Shift Happens",
-      "summary": "Pyth's @mdomcahill discussed how Pyth is reshaping the $50 billion financial data industry.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2131481959419273679"
-    },
-    {
-      "tag": "Pyth",
-      "title": "Pyth Reserve's 2026 wrap",
-      "summary": "@thePIRB says the reserve's PYTH holdings went from 4.6M in February to 70M in December, with $443K USDC queued for more.",
-      "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2131548364537733428"
+      "title": "Mike Cahill on how Pyth got trading firms to share data",
+      "summary": "On the @KevinWSHPod podcast, Douro Labs CEO @mdomcahill explained how Pyth convinced the biggest trading firms, starting with Jump, to share data that had never been commercialized.",
+      "source": "@KevinWSHPod",
+      "url": "https://x.com/KevinWSHPod/status/2132098010435993761"
     }
   ],
-  "notes": "@doginaldogs had no new original posts in the last 24 hours; items above come from @DDLTCG and the community."
+  "notes": "No new posts from @DDLTCG in the last 24 hours."
 }
