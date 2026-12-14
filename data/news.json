@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-13T13:31:24Z",
-  "date_label": "Sunday, Dec 13, 2026",
+  "updated_at": "2026-12-14T13:39:50Z",
+  "date_label": "Monday, Dec 14, 2026",
   "crypto_headlines": [
     {
-      "title": "$30B+ in BTC left quantum-exposed addresses in a week",
-      "summary": "Per Chainalysis, over $30B in BTC moved out of quantum-exposed addresses in about a week after the NSA warning, across 610,000+ transactions. Only 3% of the tracked dormant coins went straight to exchanges.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131909730717053353"
+      "title": "Strategy buys another 500 BTC",
+      "summary": "Michael Saylor's Strategy bought 500 BTC worth $23.4 million over the past week.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2132459857488069088"
     },
     {
-      "title": "ETH reserves on Binance up 34% in a month",
-      "summary": "Per Darkfost, ETH holders are sending coins to Binance faster than during the FTX collapse, pushing its reserves to 3.82M ETH.",
+      "title": "BTC on track for its worst December in 13 years",
+      "summary": "BTC is down over 20% this month, with rate hikes expected in the eurozone, UK and Japan this week.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2132045101169795175"
+      "url": "https://x.com/Cointelegraph/status/2132415831434834146"
     },
     {
-      "title": "Trump Media sends another 150 BTC to Binance",
-      "summary": "That brings its total to 450 BTC ($21.4M) sent to Binance in 8 days.",
+      "title": "Nearly $1B in 2009–2010 BTC moved to quantum-safer addresses",
+      "summary": "Per CryptoQuant CEO Ki Young Ju, the dormant coins moved to quantum-safer addresses this past week, not to exchanges.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131970124336763088"
+      "url": "https://x.com/Cointelegraph/status/2132317412020117554"
     },
     {
-      "title": "Big Kaspa wallet emptied, message blames a Ledger signing bug",
-      "summary": "One of Kaspa's biggest wallets was drained, and the on-chain message left behind blames a Ledger signing bug.",
+      "title": "Unpatched \"Hotd0g\" iPhone exploit flagged for crypto wallets",
+      "summary": "Researcher lostfnm says the public exploit lets malicious apps bypass the iOS sandbox, affects iOS 15.0 through 27.3 RC, and is unpatched. Wallets storing data outside Apple's Keychain could be exposed.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131955016768295025"
+      "url": "https://x.com/Cointelegraph/status/2132442581329936724"
     },
     {
-      "title": "Robinhood completes its first weekend trade",
-      "summary": "Vlad Tenev says 24/7 trading is coming soon, with no date yet.",
+      "title": "Bitwise plans 10 crypto ETPs on Italy's stock exchange",
+      "summary": "The retail listings are planned for Jan. 11, pending approval.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2131894616139985387"
+      "url": "https://x.com/Cointelegraph/status/2132423130937212984"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "Lurn's #3557 joins the top sales of all time",
-      "summary": "@lurnmeta said Doginal Dog #3557 is now among the collection's top sales of all time.",
-      "source": "@lurnmeta",
-      "url": "https://x.com/lurnmeta/status/2131928432330309806"
+      "title": "DDMIAMI 2026 look-back thread",
+      "summary": "@doginaldogs recapped the week: the Higher Ground welcome party, the Mia Hotel rooftop kickoff, Rip & Sip at @CollectorsClubX, and Dogs at Sea.",
+      "source": "@doginaldogs",
+      "url": "https://x.com/doginaldogs/status/2132167306360803720"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "Santa Gary came through",
-      "summary": "@nosheks posted a Santa Gary Doginal Dog, reposted by @doginaldogs.",
-      "source": "@nosheks",
-      "url": "https://x.com/nosheks/status/2131924758791176637"
+      "title": "Hofer's 5 undervalued Doginal Dogs",
+      "summary": "@Hofers shared five dogs to watch during the fire sales, starting with a Snapback near floor at 55,000 DOGE ($2,650).",
+      "source": "@Hofers",
+      "url": "https://x.com/Hofers/status/2132244903941804128"
     },
     {
-      "tag": "Doginal Dogs",
-      "title": "First look at Salty Rogue Hard Water",
-      "summary": "After the community vote picked The Anchor, @Saltymetax showed the first can: Cucumber Lime, sugar free, with electrolytes. The first run is in the works.",
-      "source": "@Saltymetax",
-      "url": "https://x.com/Saltymetax/status/2131937551267025279"
+      "tag": "DDLTCG",
+      "title": "Toot and Boogie full arts pulled from DDLTCG boxes",
+      "summary": "@CryptoVibesCEO opened 4 of 5 boxes and listed the full arts pulled, including Toot, Boogie, Bark, Shield and Gigatron.",
+      "source": "@CryptoVibesCEO",
+      "url": "https://x.com/CryptoVibesCEO/status/2132239802988675564"
     },
     {
       "tag": "Pyth",
-      "title": "Mike Cahill on how Pyth got trading firms to share data",
-      "summary": "On the @KevinWSHPod podcast, Douro Labs CEO @mdomcahill explained how Pyth convinced the biggest trading firms, starting with Jump, to share data that had never been commercialized.",
-      "source": "@KevinWSHPod",
-      "url": "https://x.com/KevinWSHPod/status/2132098010435993761"
+      "title": "Pyth prices added to Monad's monte trading framework",
+      "summary": "@realpepito added Pyth prices to monte: live gold, FX, stocks, indices and crypto, plus history for backtesting.",
+      "source": "@realpepito",
+      "url": "https://x.com/realpepito/status/2132453580799987938"
     }
   ],
-  "notes": "No new posts from @DDLTCG in the last 24 hours."
+  "notes": "No new original posts from @DDLTCG or @thePIRB in the last 24 hours."
 }
