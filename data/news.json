@@ -1,67 +1,74 @@
 {
-  "updated_at": "2026-12-14T13:39:50Z",
-  "date_label": "Monday, Dec 14, 2026",
+  "updated_at": "2026-12-15T13:28:22Z",
+  "date_label": "Tuesday, Dec 15, 2026",
   "crypto_headlines": [
     {
-      "title": "Strategy buys another 500 BTC",
-      "summary": "Michael Saylor's Strategy bought 500 BTC worth $23.4 million over the past week.",
+      "title": "BTC falls under $44,000 as $745M is liquidated",
+      "summary": "Bitcoin dipped below $44,000 overnight, with $745 million liquidated across the crypto market in 24 hours.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2132459857488069088"
+      "url": "https://x.com/WatcherGuru/status/2132728133535273366"
     },
     {
-      "title": "BTC on track for its worst December in 13 years",
-      "summary": "BTC is down over 20% this month, with rate hikes expected in the eurozone, UK and Japan this week.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2132415831434834146"
+      "title": "Circle plans quantum-resistant USDC keys by March 2027",
+      "summary": "Circle says it will make USDC and its core product keys resistant to quantum computing attacks by March 2027.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2132797113486729316"
     },
     {
-      "title": "Nearly $1B in 2009–2010 BTC moved to quantum-safer addresses",
-      "summary": "Per CryptoQuant CEO Ki Young Ju, the dormant coins moved to quantum-safer addresses this past week, not to exchanges.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2132317412020117554"
+      "title": "OCC opens GENIUS Act stablecoin issuer applications",
+      "summary": "The US OCC is taking applications from stablecoin issuers, including non-bank companies, ahead of the January 18 deadline.",
+      "source": "CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2132773415232975359"
     },
     {
-      "title": "Unpatched \"Hotd0g\" iPhone exploit flagged for crypto wallets",
-      "summary": "Researcher lostfnm says the public exploit lets malicious apps bypass the iOS sandbox, affects iOS 15.0 through 27.3 RC, and is unpatched. Wallets storing data outside Apple's Keychain could be exposed.",
+      "title": "Ledger confirms a now-patched private key flaw",
+      "summary": "Ledger confirmed a security flaw, now patched, that could expose private keys, affecting Bitcoin Taproot and other apps.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2132442581329936724"
+      "url": "https://x.com/Cointelegraph/status/2132815510932713807"
     },
     {
-      "title": "Bitwise plans 10 crypto ETPs on Italy's stock exchange",
-      "summary": "The retail listings are planned for Jan. 11, pending approval.",
+      "title": "ETH whale liquidated for 5,205 ETH today",
+      "summary": "The whale has been liquidated for over 62,193 ETH this year and still has 23,212 ETH in collateral.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2132423130937212984"
+      "url": "https://x.com/Cointelegraph/status/2132762762623238515"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 look-back thread",
-      "summary": "@doginaldogs recapped the week: the Higher Ground welcome party, the Mia Hotel rooftop kickoff, Rip & Sip at @CollectorsClubX, and Dogs at Sea.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2132167306360803720"
+      "title": "Exploit victim made whole by the community",
+      "summary": "Mavmetax lost #33 and #5227 in October's marketplace exploit; barkmeta, Shieldmetax and GodsBurnt replaced them with #1422 and #189.",
+      "source": "@Mavmetax",
+      "url": "https://x.com/Mavmetax/status/2132600417892642889"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "Hofer's 5 undervalued Doginal Dogs",
-      "summary": "@Hofers shared five dogs to watch during the fire sales, starting with a Snapback near floor at 55,000 DOGE ($2,650).",
-      "source": "@Hofers",
-      "url": "https://x.com/Hofers/status/2132244903941804128"
+      "title": "CoinMarketCap features Doginal Dogs and Do Only Good",
+      "summary": "CoinMarketCap covered the Do Only Good Foundation and Doginal Dogs bringing holiday gifts to a South Florida autism school during DDMIAMI.",
+      "source": "@NebMeta",
+      "url": "https://x.com/NebMeta/status/2132638973163946163"
     },
     {
       "tag": "DDLTCG",
-      "title": "Toot and Boogie full arts pulled from DDLTCG boxes",
-      "summary": "@CryptoVibesCEO opened 4 of 5 boxes and listed the full arts pulled, including Toot, Boogie, Bark, Shield and Gigatron.",
-      "source": "@CryptoVibesCEO",
-      "url": "https://x.com/CryptoVibesCEO/status/2132239802988675564"
+      "title": "BuilderDogs Legends Report #8: DD Miami edition",
+      "summary": "Covers the first DDL champion CornKry, the record $1,600 sale of the 1/1 Olujo Gary to HighEndGarrett, and a 3-day Miami recap.",
+      "source": "@BooMetaX",
+      "url": "https://x.com/BooMetaX/status/2132688824790557122"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth prices added to Monad's monte trading framework",
-      "summary": "@realpepito added Pyth prices to monte: live gold, FX, stocks, indices and crypto, plus history for backtesting.",
-      "source": "@realpepito",
-      "url": "https://x.com/realpepito/status/2132453580799987938"
+      "title": "Pyth CEO at the CFTC's 24/7 Trading Roundtable",
+      "summary": "Mike Cahill joins exchanges, market makers and financial institutions at the CFTC roundtable on infrastructure for always-on derivatives markets.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2132615090767859903"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Mike Cahill on Pyth's token buyback structure",
+      "summary": "For every $1 Pyth earns, 60 cents goes to an on-chain program that buys PYTH off the market, Cahill explains in an interview clip.",
+      "source": "@JoanCreatess",
+      "url": "https://x.com/JoanCreatess/status/2132647108448571883"
     }
   ],
-  "notes": "No new original posts from @DDLTCG or @thePIRB in the last 24 hours."
+  "notes": ""
 }
