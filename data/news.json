@@ -1,73 +1,73 @@
 {
-  "updated_at": "2026-12-15T13:28:22Z",
-  "date_label": "Tuesday, Dec 15, 2026",
+  "updated_at": "2026-12-16T13:37:48Z",
+  "date_label": "Wednesday, Dec 16, 2026",
   "crypto_headlines": [
     {
-      "title": "BTC falls under $44,000 as $745M is liquidated",
-      "summary": "Bitcoin dipped below $44,000 overnight, with $745 million liquidated across the crypto market in 24 hours.",
+      "title": "Nasdaq turns negative for 2026",
+      "summary": "The Nasdaq wiped out all of its 2026 gains and is now down for the year.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2132728133535273366"
+      "url": "https://x.com/WatcherGuru/status/2132953539722788921"
     },
     {
-      "title": "Circle plans quantum-resistant USDC keys by March 2027",
-      "summary": "Circle says it will make USDC and its core product keys resistant to quantum computing attacks by March 2027.",
+      "title": "Dormant 2011 wallet moves 1,000 BTC",
+      "summary": "A Bitcoin wallet untouched since 2011 moved 1,000 BTC, worth $45.8 million.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2132797113486729316"
+      "url": "https://x.com/WatcherGuru/status/2132859764975468679"
     },
     {
-      "title": "OCC opens GENIUS Act stablecoin issuer applications",
-      "summary": "The US OCC is taking applications from stablecoin issuers, including non-bank companies, ahead of the January 18 deadline.",
+      "title": "Goldman Sachs raises US recession odds",
+      "summary": "Goldman Sachs raised its odds of a US recession and warned the Federal Reserve could crash the economy.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2132837084021092541"
+    },
+    {
+      "title": "Roman Storm ruling set for January 8",
+      "summary": "A US federal court will rule on January 8 on the Tornado Cash co-founder's bid to overturn his conviction.",
       "source": "CoinDesk",
-      "url": "https://x.com/CoinDesk/status/2132773415232975359"
+      "url": "https://x.com/CoinDesk/status/2133156892797227285"
     },
     {
-      "title": "Ledger confirms a now-patched private key flaw",
-      "summary": "Ledger confirmed a security flaw, now patched, that could expose private keys, affecting Bitcoin Taproot and other apps.",
+      "title": "Zcash nodes must upgrade to Zebra 8.0.0",
+      "summary": "Older Zcash node versions face shutdown ahead of the NU8 upgrade.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2132815510932713807"
-    },
-    {
-      "title": "ETH whale liquidated for 5,205 ETH today",
-      "summary": "The whale has been liquidated for over 62,193 ETH this year and still has 23,212 ETH in collateral.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2132762762623238515"
+      "url": "https://x.com/Cointelegraph/status/2133170670456406022"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "Exploit victim made whole by the community",
-      "summary": "Mavmetax lost #33 and #5227 in October's marketplace exploit; barkmeta, Shieldmetax and GodsBurnt replaced them with #1422 and #189.",
-      "source": "@Mavmetax",
-      "url": "https://x.com/Mavmetax/status/2132600417892642889"
+      "title": "Doginal Dogs lead the top 5 NFT collections for the month",
+      "summary": "CoinHours says Doginal Dogs had the best month of the top 5 NFT collections by market cap, up 4.4%.",
+      "source": "@CoinHours",
+      "url": "https://x.com/CoinHours/status/2133064666817699934"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "CoinMarketCap features Doginal Dogs and Do Only Good",
-      "summary": "CoinMarketCap covered the Do Only Good Foundation and Doginal Dogs bringing holiday gifts to a South Florida autism school during DDMIAMI.",
-      "source": "@NebMeta",
-      "url": "https://x.com/NebMeta/status/2132638973163946163"
+      "title": "\"The Doginal Dogs never give up\"",
+      "summary": "Doginal Dogs: \"We'll shine bright and lead the way through the stormy weather.\"",
+      "source": "@doginaldogs",
+      "url": "https://x.com/doginaldogs/status/2133193659931603343"
     },
     {
       "tag": "DDLTCG",
-      "title": "BuilderDogs Legends Report #8: DD Miami edition",
-      "summary": "Covers the first DDL champion CornKry, the record $1,600 sale of the 1/1 Olujo Gary to HighEndGarrett, and a 3-day Miami recap.",
-      "source": "@BooMetaX",
-      "url": "https://x.com/BooMetaX/status/2132688824790557122"
+      "title": "First in-person DDLTCG championship at Collectors Club",
+      "summary": "The Pack went to Collectors Club in Wynwood during DDMiami for Rip & Sip packs and the first in-person DDLTCG championship.",
+      "source": "@NebMeta",
+      "url": "https://x.com/NebMeta/status/2132907527012811057"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth CEO at the CFTC's 24/7 Trading Roundtable",
-      "summary": "Mike Cahill joins exchanges, market makers and financial institutions at the CFTC roundtable on infrastructure for always-on derivatives markets.",
+      "title": "Pyth Pro adds 11 Taiwanese equities",
+      "summary": "Real-time prices for 11 Taiwanese stocks including TSMC, Foxconn and MediaTek, in the new Taiwan Equities Package.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2132615090767859903"
+      "url": "https://x.com/PythNetwork/status/2132885794654236732"
     },
     {
       "tag": "Pyth",
-      "title": "Mike Cahill on Pyth's token buyback structure",
-      "summary": "For every $1 Pyth earns, 60 cents goes to an on-chain program that buys PYTH off the market, Cahill explains in an interview clip.",
-      "source": "@JoanCreatess",
-      "url": "https://x.com/JoanCreatess/status/2132647108448571883"
+      "title": "Mike Cahill on When Shift Happens",
+      "summary": "The Douro Labs CEO talks about how Pyth is changing the business behind market price data.",
+      "source": "@KevinWSHPod",
+      "url": "https://x.com/KevinWSHPod/status/2133155208045985962"
     }
   ],
   "notes": ""
