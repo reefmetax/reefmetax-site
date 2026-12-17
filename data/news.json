@@ -1,73 +1,79 @@
 {
-  "updated_at": "2026-12-16T13:37:48Z",
-  "date_label": "Wednesday, Dec 16, 2026",
+  "updated_at": "2026-12-17T13:36:32Z",
+  "date_label": "Thursday, Dec 17, 2026",
   "crypto_headlines": [
     {
-      "title": "Nasdaq turns negative for 2026",
-      "summary": "The Nasdaq wiped out all of its 2026 gains and is now down for the year.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2132953539722788921"
-    },
-    {
-      "title": "Dormant 2011 wallet moves 1,000 BTC",
-      "summary": "A Bitcoin wallet untouched since 2011 moved 1,000 BTC, worth $45.8 million.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2132859764975468679"
-    },
-    {
-      "title": "Goldman Sachs raises US recession odds",
-      "summary": "Goldman Sachs raised its odds of a US recession and warned the Federal Reserve could crash the economy.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2132837084021092541"
-    },
-    {
-      "title": "Roman Storm ruling set for January 8",
-      "summary": "A US federal court will rule on January 8 on the Tornado Cash co-founder's bid to overturn his conviction.",
+      "title": "EF researcher flags new elliptic curve attack",
+      "summary": "Ethereum Foundation researcher Justin Drake says the EF found an unpublished attack on elliptic curve cryptography that is \"much more devastating\" than what has been disclosed.",
       "source": "CoinDesk",
-      "url": "https://x.com/CoinDesk/status/2133156892797227285"
+      "url": "https://x.com/CoinDesk/status/2133508801290506701"
     },
     {
-      "title": "Zcash nodes must upgrade to Zebra 8.0.0",
-      "summary": "Older Zcash node versions face shutdown ahead of the NU8 upgrade.",
+      "title": "Bitcoin's $40K buy wall is its largest in four months",
+      "summary": "Large buyers are stacking bids as the price drops, per Glassnode.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2133170670456406022"
+      "url": "https://x.com/Cointelegraph/status/2133457287196885061"
+    },
+    {
+      "title": "Tether has acquired 111,561 BTC",
+      "summary": "Tether bought the BTC across 21 purchases through Bitfinex since September 2022, per Arkham.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2133494984632402090"
+    },
+    {
+      "title": "Coinbase tokenizes 11 BlackRock iShares ETFs on Base",
+      "summary": "Crypto-native investors get 24/7 access to international equities, US Treasuries and commodities.",
+      "source": "CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2133200499063017806"
+    },
+    {
+      "title": "Netherlands approves tax on unrealized crypto gains",
+      "summary": "From 2029, BTC held in personal wallets faces a rate of up to 38.5% on yearly price increases.",
+      "source": "CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2133240837441978835"
+    },
+    {
+      "title": "Vitalik eyes quantum and AI-safe \"Ethereum 3.0\"",
+      "summary": "Buterin says privacy improvements could come within six months.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2133529875273089111"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "Doginal Dogs lead the top 5 NFT collections for the month",
-      "summary": "CoinHours says Doginal Dogs had the best month of the top 5 NFT collections by market cap, up 4.4%.",
-      "source": "@CoinHours",
-      "url": "https://x.com/CoinHours/status/2133064666817699934"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "\"The Doginal Dogs never give up\"",
-      "summary": "Doginal Dogs: \"We'll shine bright and lead the way through the stormy weather.\"",
+      "title": "DDMIAMI 2026 Welcome Party throwback",
+      "summary": "Doginal Dogs: over a week since welcoming the Pack to Miami, and the Welcome Party is \"still on our minds.\"",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2133193659931603343"
+      "url": "https://x.com/doginaldogs/status/2133244875319513133"
     },
     {
       "tag": "DDLTCG",
-      "title": "First in-person DDLTCG championship at Collectors Club",
-      "summary": "The Pack went to Collectors Club in Wynwood during DDMiami for Rip & Sip packs and the first in-person DDLTCG championship.",
-      "source": "@NebMeta",
-      "url": "https://x.com/NebMeta/status/2132907527012811057"
+      "title": "Miami semi-finalists share their favorite cards",
+      "summary": "DDLTCG asked the top 4 about favorite cards and moments: Icy for champion @CornKry, Mama Bark for @JagOBX, Gigatron for @Hofers and Atlas for @ScadMeta.",
+      "source": "@DDLTCG",
+      "url": "https://x.com/DDLTCG/status/2133361293390479683"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth Pro adds 11 Taiwanese equities",
-      "summary": "Real-time prices for 11 Taiwanese stocks including TSMC, Foxconn and MediaTek, in the new Taiwan Equities Package.",
+      "title": "Pyth Connect: Q4 and 2026 Year in Review on January 26",
+      "summary": "Pyth's year-in-review stream is set for January 26 at 2:00 PM UTC.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2132885794654236732"
+      "url": "https://x.com/PythNetwork/status/2133243549210788282"
     },
     {
       "tag": "Pyth",
-      "title": "Mike Cahill on When Shift Happens",
-      "summary": "The Douro Labs CEO talks about how Pyth is changing the business behind market price data.",
-      "source": "@KevinWSHPod",
-      "url": "https://x.com/KevinWSHPod/status/2133155208045985962"
+      "title": "Mike Cahill at the CFTC's 24/7 Trading Roundtable",
+      "summary": "The Douro Labs CEO explained why existing CFTC rules and IOSCO benchmark standards work as guardrails for round-the-clock derivatives settlement prices.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2133219870011445647"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Coinbase's stock perps use Pyth prices",
+      "summary": "@realpepito points out Pyth is the market data provider for the 57 stock perps Coinbase launched for US customers last week.",
+      "source": "@realpepito",
+      "url": "https://x.com/realpepito/status/2133540214857695408"
     }
   ],
   "notes": ""
