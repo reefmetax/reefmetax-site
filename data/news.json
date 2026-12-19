@@ -1,86 +1,79 @@
 {
-  "updated_at": "2026-12-18T13:35:52Z",
-  "date_label": "Friday, Dec 18, 2026",
+  "updated_at": "2026-12-19T13:36:30Z",
+  "date_label": "Saturday, Dec 19, 2026",
   "crypto_headlines": [
     {
-      "title": "Bank of Japan hikes rates to 1.5%, a 31-year high",
-      "summary": "The BOJ lifted rates to around 1.5%, pointing to strong AI investment demand as one driver of the move.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2133763262252494854"
+      "title": "Bitcoin climbs back above $47,000",
+      "summary": "Bitcoin pushed past $47,000 in early Saturday trading, squeezing short-positioned traders.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2134100957273170403"
     },
     {
-      "title": "Bitcoin ETFs post $89.35M outflow while Ether ETFs add $49.29M",
-      "summary": "US spot Bitcoin ETFs saw net outflows on Dec. 17 while spot Ether ETFs recorded net inflows.",
+      "title": "SEC rescinds 21-year-old Rule 611 trade-through ban",
+      "summary": "The SEC scrapped Rule 611 and Rule 610(e) for US equities, a move market participants say clears a barrier for modern and tokenized venues.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2133869376780538197"
+      "url": "https://x.com/Cointelegraph/status/2134144364603482465"
     },
     {
-      "title": "Crypto thefts top $10B in 2026, per Chainalysis",
-      "summary": "Total 2026 thefts are more than twice 2025's $4.34B total, with the Binance exploit making up 65%.",
+      "title": "Ethereum locks post-quantum migration EIPs into Hegota",
+      "summary": "Developers locked EIP-7851 and EIP-8151 into the Hegota upgrade so wallets can retire quantum-vulnerable keys while keeping the same address.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2133796982510563504"
+      "url": "https://x.com/Cointelegraph/status/2134235464924045498"
     },
     {
-      "title": "Ethereum on track for its worst Q4 on record",
-      "summary": "ETH is down 46.7% so far in Q4 2026.",
+      "title": "SEC-registered tokenized money market funds top $3B",
+      "summary": "Tokenized money market funds registered with the SEC crossed $3B for the first time, up 20.4% in a month, with BlackRock, JPMorgan, and Fidelity involved.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2133857301618712611"
+      "url": "https://x.com/Cointelegraph/status/2134189607054917782"
     },
     {
-      "title": "Solana treasury firm Forward Industries reports $548M net loss",
-      "summary": "The world's largest Solana treasury firm posted a preliminary $548M net loss for fiscal 2026.",
+      "title": "Texas votes 5-0 to raise grid fees on Bitcoin miners and AI data centers",
+      "summary": "Large power users in Texas will now pay fees on at least 85% of contracted peak demand even when consuming less.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2133876247524524308"
+      "url": "https://x.com/Cointelegraph/status/2134265127557833164"
     },
     {
-      "title": "Carrefour completes first international transfer in USDC",
-      "summary": "The retailer sent USDC from its French headquarters to a subsidiary in Asia, per Les Echos.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2133804559491322365"
+      "title": "Binance confirms CITA Lab link in $6.3B crypto theft",
+      "summary": "According to Bloomberg, Binance confirmed CITA Lab ran the fake recruitment effort that tricked an employee into installing malware in the $6.3B theft.",
+      "source": "Wu Blockchain",
+      "url": "https://x.com/WuBlockchain/status/2134086124452876781"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "DDMIAMI 2026 Kick-Off Party rooftop recap",
-      "summary": "Doginal Dogs looked back at the rooftop night at the Mia, calling the DDMIAMI 2026 Kick-Off Party \"a night to remember.\"",
+      "title": "Dogs at Sea takeover on the Miami River",
+      "summary": "Doginal Dogs thanked @TheVesselMiami for partnering on the DDMIAMI Dogs at Sea event on the Miami River.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2133577969268375902"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "Winter beanie + Cartier Frames pickup in the community",
-      "summary": "@lil_defi picked up a beanie and Cartier Frames Doginal Dog from @rafmeta.",
-      "source": "@lil_defi",
-      "url": "https://x.com/lil_defi/status/2133715904634798245"
+      "url": "https://x.com/doginaldogs/status/2134030954008072549"
     },
     {
       "tag": "DDLTCG",
-      "title": "New spell and creature teased for the next DDLTCG set",
-      "summary": "@BooMetaX noted Bark said @emeta777's E Meta Blog #71 inspired a new spell and creature for the next set, asking the community to name both.",
-      "source": "@BooMetaX",
-      "url": "https://x.com/BooMetaX/status/2133652859677806776"
+      "title": "Inaugural DDLTCG Rip & Sip tournament recap",
+      "summary": "Doginal Dogs highlighted the first-ever @DDLTCG tournament at @CollectorsClubX during DDMIAMI, where @CornKry took the crown.",
+      "source": "@doginaldogs",
+      "url": "https://x.com/doginaldogs/status/2133940354688729326"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth joins Base's Post-Quantum Working Group",
-      "summary": "Pyth Network announced it is joining Base's Post-Quantum Working Group so verifiable market data stays verifiable in a quantum era.",
+      "title": "Pyth and Douro Labs cheer SEC repeal of Rule 611",
+      "summary": "Douro Labs CEO @mdomcahill said repealing Rule 611 clears a roadblock for tokenized equity venues onshore, with @PythNetwork calling it the future of US equity markets.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2133848669166190716"
+      "url": "https://x.com/PythNetwork/status/2134217204434669861"
     },
     {
       "tag": "Pyth",
-      "title": "Global MPC and Pyth talk RWA infrastructure",
-      "summary": "@MPC_RWA_Global announced an RWA session with @realpepito from Pyth Network and @quentinho_mpc on reliable data and verification.",
-      "source": "@MPC_RWA_Global",
-      "url": "https://x.com/MPC_RWA_Global/status/2133803533799727553"
-    },
-    {
-      "tag": "Pyth",
-      "title": "24/7 pricing when premarket news hits",
-      "summary": "@thePIRB pointed to Moderna's 40% premarket jump on cancer news as an example of why prices have to be ready at any moment.",
+      "title": "Pyth Indices power 24/7 gold and silver RWA perps",
+      "summary": "@thePIRB highlighted that $XAU averages $4.16B and $XAG averages $1.65B in daily RWA perp volume, with Pyth Network pricing 85% of the top five assets by volume.",
       "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2133619622481936432"
+      "url": "https://x.com/thePIRB/status/2133957448738222127"
+    },
+    {
+      "tag": "Pyth",
+      "title": "Global MPC posts AMA recap with Pyth Network",
+      "summary": "Global MPC published a recap of its RWA infrastructure AMA with Pyth Head of Marketing @realpepito on reliable data and verification.",
+      "source": "@MPC_RWA_Global",
+      "url": "https://x.com/MPC_RWA_Global/status/2134189492730741012"
     }
   ],
   "notes": ""
