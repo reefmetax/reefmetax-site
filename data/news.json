@@ -1,80 +1,87 @@
 {
-  "updated_at": "2026-12-19T13:36:30Z",
-  "date_label": "Saturday, Dec 19, 2026",
+  "updated_at": "2026-12-20T13:30:42Z",
+  "date_label": "Sunday, Dec 20, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin climbs back above $47,000",
-      "summary": "Bitcoin pushed past $47,000 in early Saturday trading, squeezing short-positioned traders.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2134100957273170403"
-    },
-    {
-      "title": "SEC rescinds 21-year-old Rule 611 trade-through ban",
-      "summary": "The SEC scrapped Rule 611 and Rule 610(e) for US equities, a move market participants say clears a barrier for modern and tokenized venues.",
+      "title": "Bitcoin holders realized $67B in losses over 30 days",
+      "summary": "Bitcoin holders realized $67B in losses over a 30-day span, the highest in at least six years, according to VanEck.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134144364603482465"
+      "url": "https://x.com/Cointelegraph/status/2134355708661432785"
     },
     {
-      "title": "Ethereum locks post-quantum migration EIPs into Hegota",
-      "summary": "Developers locked EIP-7851 and EIP-8151 into the Hegota upgrade so wallets can retire quantum-vulnerable keys while keeping the same address.",
+      "title": "US spot Bitcoin ETFs post $7.55B in 2026 net outflows",
+      "summary": "Spot Bitcoin ETFs have recorded $7.55B in net outflows across 7 of 12 months in 2026, with total net assets falling from $113.29B at year-end 2025 to $52.51B.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134235464924045498"
+      "url": "https://x.com/Cointelegraph/status/2134310418327748845"
     },
     {
-      "title": "SEC-registered tokenized money market funds top $3B",
-      "summary": "Tokenized money market funds registered with the SEC crossed $3B for the first time, up 20.4% in a month, with BlackRock, JPMorgan, and Fidelity involved.",
+      "title": "Franklin Templeton leads tokenized US Treasurys at $3.2B onchain",
+      "summary": "Franklin Templeton is now the largest issuer of tokenized US Treasurys with $3.2B onchain, up from about $900M at the start of 2026, per Token Terminal.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134189607054917782"
+      "url": "https://x.com/Cointelegraph/status/2134416145490825547"
     },
     {
-      "title": "Texas votes 5-0 to raise grid fees on Bitcoin miners and AI data centers",
-      "summary": "Large power users in Texas will now pay fees on at least 85% of contracted peak demand even when consuming less.",
+      "title": "Robinhood enables ChatGPT and Grok trading",
+      "summary": "Robinhood now lets ChatGPT and Grok place trades for users, with more than 250,000 customers opening AI trading accounts since May.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134265127557833164"
+      "url": "https://x.com/Cointelegraph/status/2134522582825152815"
     },
     {
-      "title": "Binance confirms CITA Lab link in $6.3B crypto theft",
-      "summary": "According to Bloomberg, Binance confirmed CITA Lab ran the fake recruitment effort that tricked an employee into installing malware in the $6.3B theft.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2134086124452876781"
+      "title": "Bitcoin miners' daily revenue drops to $20M",
+      "summary": "Daily Bitcoin miner revenue fell to $20M, its lowest level since early 2023 and above only the 2022 bear-market low of $13M, per Axel Adler Jr.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2134597368888655957"
+    },
+    {
+      "title": "Zero 2026 memecoins have reached a $1B market cap",
+      "summary": "No memecoin launched in 2026 has reached a $1B market cap, compared with ten in 2024, according to DWF Labs.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2134370885003874767"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "Dogs at Sea takeover on the Miami River",
-      "summary": "Doginal Dogs thanked @TheVesselMiami for partnering on the DDMIAMI Dogs at Sea event on the Miami River.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2134030954008072549"
+      "title": "Community members receive Doginal Dogs merch deliveries",
+      "summary": "@BooMetaX shared a merch delivery arrival and thanked the @doginaldogs team for consistent quality and follow-through.",
+      "source": "@BooMetaX",
+      "url": "https://x.com/BooMetaX/status/2134455116711309381"
     },
     {
       "tag": "DDLTCG",
-      "title": "Inaugural DDLTCG Rip & Sip tournament recap",
-      "summary": "Doginal Dogs highlighted the first-ever @DDLTCG tournament at @CollectorsClubX during DDMIAMI, where @CornKry took the crown.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2133940354688729326"
+      "title": "Collectors pull full-art cards over winter break",
+      "summary": "@Mousemeta shared kids pulling full-art @DDLTCG cards to kick off winter break, with community replies celebrating a Toot pull.",
+      "source": "@Mousemeta",
+      "url": "https://x.com/Mousemeta/status/2134325185734119685"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Victorious Gary promo deliveries arrive for collectors",
+      "summary": "@BradXmetaX showed three Victorious Gary @DDLTCG cards arriving in the mail as collectors continue stacking promos.",
+      "source": "@BradXmetaX",
+      "url": "https://x.com/BradXmetaX/status/2134456866658795721"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth and Douro Labs cheer SEC repeal of Rule 611",
-      "summary": "Douro Labs CEO @mdomcahill said repealing Rule 611 clears a roadblock for tokenized equity venues onshore, with @PythNetwork calling it the future of US equity markets.",
+      "title": "SEC Rule 611 repeal cites Douro Labs four times",
+      "summary": "@PythNetwork broke down the SEC's final rule rescinding Reg NMS Rule 611, which cites core contributor @DouroLabs and its joint comment letter with @HyperliquidPC four times.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2134217204434669861"
+      "url": "https://x.com/PythNetwork/status/2134292685037220012"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth Indices power 24/7 gold and silver RWA perps",
-      "summary": "@thePIRB highlighted that $XAU averages $4.16B and $XAG averages $1.65B in daily RWA perp volume, with Pyth Network pricing 85% of the top five assets by volume.",
-      "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2133957448738222127"
+      "title": "Pyth powers 24/7 US Treasury yield perps on Hyperliquid",
+      "summary": "@tradeparagon listed 2Y, 10Y, and 30Y US Treasury yield perps on Hyperliquid settled in USDC, using @PythNetwork yield feeds as the funding and mark-price reference.",
+      "source": "@Not_Ricard00",
+      "url": "https://x.com/Not_Ricard00/status/2134544332371693710"
     },
     {
       "tag": "Pyth",
-      "title": "Global MPC posts AMA recap with Pyth Network",
-      "summary": "Global MPC published a recap of its RWA infrastructure AMA with Pyth Head of Marketing @realpepito on reliable data and verification.",
-      "source": "@MPC_RWA_Global",
-      "url": "https://x.com/MPC_RWA_Global/status/2134189492730741012"
+      "title": "Pyth prices 84.4% of tracked RWA perp volume",
+      "summary": "Dec 14 data from @zinnresearch shows @PythNetwork priced 84.4% of tracked RWA perp volume and 91.2% of equity perp volume across 509 of 905 tracked assets.",
+      "source": "@Not_Ricard00",
+      "url": "https://x.com/Not_Ricard00/status/2134430629701849383"
     }
   ],
-  "notes": ""
+  "notes": "No new official posts from @doginaldogs or @DDLTCG over the past 24 hours; highlights above reflect community deliveries and pulls."
 }
