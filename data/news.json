@@ -1,87 +1,73 @@
 {
-  "updated_at": "2026-12-20T13:30:42Z",
-  "date_label": "Sunday, Dec 20, 2026",
+  "updated_at": "2026-12-21T13:33:53Z",
+  "date_label": "Monday, Dec 21, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin holders realized $67B in losses over 30 days",
-      "summary": "Bitcoin holders realized $67B in losses over a 30-day span, the highest in at least six years, according to VanEck.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134355708661432785"
+      "title": "Strategy buys 1,500 BTC for $68.3M, reaching 855,000 BTC",
+      "summary": "Strategy acquired 1,500 BTC for $68.3M at an average price of $45,551 between Dec 14 and Dec 20, bringing its total holdings to 855,000 BTC at an average cost of $75,340.",
+      "source": "WuBlockchain",
+      "url": "https://x.com/WuBlockchain/status/2134999169144398282"
     },
     {
-      "title": "US spot Bitcoin ETFs post $7.55B in 2026 net outflows",
-      "summary": "Spot Bitcoin ETFs have recorded $7.55B in net outflows across 7 of 12 months in 2026, with total net assets falling from $113.29B at year-end 2025 to $52.51B.",
+      "title": "Spot BTC ETFs see $902.33M weekly outflow as ETH and SOL post inflows",
+      "summary": "Last week's US spot crypto ETFs recorded $902.33M in BTC outflows and $5M in XRP outflows, while ETH saw $47.83M in inflows and SOL added $460.33K.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134310418327748845"
+      "url": "https://x.com/Cointelegraph/status/2134921974304412007"
     },
     {
-      "title": "Franklin Templeton leads tokenized US Treasurys at $3.2B onchain",
-      "summary": "Franklin Templeton is now the largest issuer of tokenized US Treasurys with $3.2B onchain, up from about $900M at the start of 2026, per Token Terminal.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134416145490825547"
+      "title": "JPMorgan brings its blockchain deposit platform to Japanese banks",
+      "summary": "JPMorgan is opening its blockchain deposit platform to Japanese banks for 24/7 cross-border payments across eight currencies, with one lender already signed up, per Nikkei.",
+      "source": "CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2134941968065028312"
     },
     {
-      "title": "Robinhood enables ChatGPT and Grok trading",
-      "summary": "Robinhood now lets ChatGPT and Grok place trades for users, with more than 250,000 customers opening AI trading accounts since May.",
+      "title": "Ethereum ICO whale moves 100,000 ETH ($152M) after six years dormant",
+      "summary": "An Ethereum ICO wallet that originally spent $31.6K for 102,000 ETH at $0.31 each moved 100,000 ETH ($152M) to 20 new wallets after six years of dormancy, per Lookonchain.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134522582825152815"
+      "url": "https://x.com/Cointelegraph/status/2134876580702716124"
     },
     {
-      "title": "Bitcoin miners' daily revenue drops to $20M",
-      "summary": "Daily Bitcoin miner revenue fell to $20M, its lowest level since early 2023 and above only the 2022 bear-market low of $13M, per Axel Adler Jr.",
+      "title": "Hyperliquid enables post-quantum signatures on HyperCore testnet",
+      "summary": "Hyperliquid activated post-quantum signatures on its HyperCore testnet, letting users attach a quantum-resistant key to their existing addresses.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134597368888655957"
+      "url": "https://x.com/Cointelegraph/status/2134938880818524228"
     },
     {
-      "title": "Zero 2026 memecoins have reached a $1B market cap",
-      "summary": "No memecoin launched in 2026 has reached a $1B market cap, compared with ten in 2024, according to DWF Labs.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2134370885003874767"
+      "title": "Bitcoin on track for its first consecutive annual loss",
+      "summary": "BTC is down roughly 50% in 2026 after a 6% drop in 2025, putting Bitcoin on pace for back-to-back down years for the first time in its 17-year history.",
+      "source": "CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2134983317162430476"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "Community members receive Doginal Dogs merch deliveries",
-      "summary": "@BooMetaX shared a merch delivery arrival and thanked the @doginaldogs team for consistent quality and follow-through.",
-      "source": "@BooMetaX",
-      "url": "https://x.com/BooMetaX/status/2134455116711309381"
+      "title": "Official DDMIAMI 2026 Dogs at Sea recap drops",
+      "summary": "@doginaldogs highlighted DDMIAMI 2026 Dogs at Sea aboard @TheVesselMiami, calling it one of the biggest moments the community has ever pulled off.",
+      "source": "@doginaldogs",
+      "url": "https://x.com/doginaldogs/status/2134666566860157139"
     },
     {
-      "tag": "DDLTCG",
-      "title": "Collectors pull full-art cards over winter break",
-      "summary": "@Mousemeta shared kids pulling full-art @DDLTCG cards to kick off winter break, with community replies celebrating a Toot pull.",
-      "source": "@Mousemeta",
-      "url": "https://x.com/Mousemeta/status/2134325185734119685"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Victorious Gary promo deliveries arrive for collectors",
-      "summary": "@BradXmetaX showed three Victorious Gary @DDLTCG cards arriving in the mail as collectors continue stacking promos.",
+      "tag": "Doginal Dogs",
+      "title": "Doginal Dogs Trails sets new daily 3-5 AM ET slot",
+      "summary": "@BradXmetaX announced a new daily 3-5 AM ET schedule for Doginal Dogs Trails live Spaces focused on welcoming new holders and community conversation.",
       "source": "@BradXmetaX",
-      "url": "https://x.com/BradXmetaX/status/2134456866658795721"
+      "url": "https://x.com/BradXmetaX/status/2134882827925598607"
     },
     {
-      "tag": "Pyth",
-      "title": "SEC Rule 611 repeal cites Douro Labs four times",
-      "summary": "@PythNetwork broke down the SEC's final rule rescinding Reg NMS Rule 611, which cites core contributor @DouroLabs and its joint comment letter with @HyperliquidPC four times.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2134292685037220012"
+      "tag": "DDLTCG",
+      "title": "DDLTCG spotlights top collectors in community thread",
+      "summary": "@DDLTCG featured @Andmetax, @BooMetaX, @Duvalx, @homeMetaX, and @akmetax sharing what they love most about collecting and playing Doginal Dogs Legends.",
+      "source": "@DDLTCG",
+      "url": "https://x.com/DDLTCG/status/2134694712707559427"
     },
     {
-      "tag": "Pyth",
-      "title": "Pyth powers 24/7 US Treasury yield perps on Hyperliquid",
-      "summary": "@tradeparagon listed 2Y, 10Y, and 30Y US Treasury yield perps on Hyperliquid settled in USDC, using @PythNetwork yield feeds as the funding and mark-price reference.",
-      "source": "@Not_Ricard00",
-      "url": "https://x.com/Not_Ricard00/status/2134544332371693710"
-    },
-    {
-      "tag": "Pyth",
-      "title": "Pyth prices 84.4% of tracked RWA perp volume",
-      "summary": "Dec 14 data from @zinnresearch shows @PythNetwork priced 84.4% of tracked RWA perp volume and 91.2% of equity perp volume across 509 of 905 tracked assets.",
-      "source": "@Not_Ricard00",
-      "url": "https://x.com/Not_Ricard00/status/2134430629701849383"
+      "tag": "DDLTCG",
+      "title": "Saturday Legends Buildup #1 sets Krysis vs Shekels final",
+      "summary": "@homeMetaX posted results from Saturday Legends Buildup #1, with @CornKry (Krysis) and @nosheks (Shekels) advancing to the finals.",
+      "source": "@homeMetaX",
+      "url": "https://x.com/homeMetaX/status/2134747165134147722"
     }
   ],
-  "notes": "No new official posts from @doginaldogs or @DDLTCG over the past 24 hours; highlights above reflect community deliveries and pulls."
+  "notes": "No new official posts from @PythNetwork over the past 24 hours."
 }
