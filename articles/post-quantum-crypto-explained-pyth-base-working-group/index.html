@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post-Quantum Security in Crypto: Why Pyth Network Joined Base&#x27;s 33-Member Working Group | Reef</title>
+<meta name="description" content="A plain-English look at post-quantum crypto security, why Pyth Network joined Base&#x27;s 33-member Post-Quantum Working Group targeting Q1 2027, what Anthropic&#x27;s 220+ cryptography notes revealed about Bitcoin and Zcash, and what holders should do today.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://reefmetax.com/articles/post-quantum-crypto-explained-pyth-base-working-group/">
+<link rel="alternate" type="application/rss+xml" title="Reef | Articles" href="/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Reef">
+<meta property="og:title" content="Post-Quantum Security in Crypto: Why Pyth Network Joined Base&#x27;s 33-Member Working Group | Reef">
+<meta property="og:description" content="A plain-English look at post-quantum crypto security, why Pyth Network joined Base&#x27;s 33-member Post-Quantum Working Group targeting Q1 2027, what Anthropic&#x27;s 220+ cryptography notes revealed about Bitcoin and Zcash, and what holders should do today.">
+<meta property="og:url" content="https://reefmetax.com/articles/post-quantum-crypto-explained-pyth-base-working-group/">
+<meta property="og:image" content="https://reefmetax.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Reefmetax">
+<meta name="twitter:creator" content="@Reefmetax">
+<meta name="twitter:title" content="Post-Quantum Security in Crypto: Why Pyth Network Joined Base&#x27;s 33-Member Working Group | Reef">
+<meta name="twitter:description" content="A plain-English look at post-quantum crypto security, why Pyth Network joined Base&#x27;s 33-member Post-Quantum Working Group targeting Q1 2027, what Anthropic&#x27;s 220+ cryptography notes revealed about Bitcoin and Zcash, and what holders should do today.">
+<meta name="twitter:image" content="https://reefmetax.com/og-image.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:author" content="https://x.com/Reefmetax">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Post-Quantum Security in Crypto: Why Pyth Network Joined Base's 33-Member Working Group", "description": "A plain-English look at post-quantum crypto security, why Pyth Network joined Base's 33-member Post-Quantum Working Group targeting Q1 2027, what Anthropic's 220+ cryptography notes revealed about Bitcoin and Zcash, and what holders should do today.", "datePublished": "2026-12-23", "mainEntityOfPage": "https://reefmetax.com/articles/post-quantum-crypto-explained-pyth-base-working-group/", "author": {"@type": "Person", "name": "Reef", "url": "https://x.com/Reefmetax"}, "image": "https://reefmetax.com/og-image.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do crypto holders need to move their funds for post-quantum security today?", "acceptedAnswer": {"@type": "Answer", "text": "No. Base states that no action is needed today, users do not need to move funds or switch wallets, and holders should ignore any site or message telling them to migrate assets now. Coinbase CEO Brian Armstrong also noted there is no immediate threat, though teams are working urgently to upgrade."}}, {"@type": "Question", "name": "Why did Pyth Network join Base's Post-Quantum Working Group?", "acceptedAnswer": {"@type": "Answer", "text": "Pyth joined as one of 33 founding members to help keep on-chain market data verifiable in a post-quantum world. Because DeFi apps rely on cryptographically signed price feeds, oracle signature verification needs to be tested and upgraded alongside wallet signatures before mainnet launch."}}, {"@type": "Question", "name": "When is Base targeting post-quantum account support?", "acceptedAnswer": {"@type": "Answer", "text": "Base is targeting Q1 2027 for post-quantum account support and H1 2027 for the full stack, with the 33-member working group kicking off in January 2027. Base notes these roadmap dates are targets and may change."}}]}</script>
+<style>
+:root{--bg:#0b0f14;--panel:#111822;--line:#1e2a38;--text:#e8eef5;--muted:#8a9bb0;--orange:#ff8a3d;--teal:#2ee6c5;--up:#2ee6c5;--down:#ff6b5e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;
+background-image:radial-gradient(900px 400px at 85% -10%,rgba(255,138,61,.14),transparent 60%),radial-gradient(700px 400px at -10% 10%,rgba(46,230,197,.10),transparent 60%);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:5;backdrop-filter:blur(10px);background:rgba(11,15,20,.8);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;height:52px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav b{color:var(--orange);margin-right:auto}
+nav a{color:var(--muted);font-size:14px}
+nav a:hover{color:var(--teal)}
+.hero{padding:56px 0 40px}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);border:1px solid rgba(46,230,197,.4);padding:4px 10px;border-radius:99px}
+h1{font-size:clamp(44px,12vw,92px);line-height:1;margin:16px 0 8px;letter-spacing:-.03em}
+h1 span{background:linear-gradient(90deg,var(--orange),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(18px,4.5vw,24px);color:var(--text)}
+.tag-line{color:var(--muted);max-width:560px;margin-top:10px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{padding:13px 22px;border-radius:12px;font-weight:600;border:1px solid var(--line);background:var(--panel);min-height:48px;display:inline-flex;align-items:center}
+.btn.primary{background:linear-gradient(90deg,var(--orange),#ffb07a);color:#1a1006;border:0}
+.btn:hover{transform:translateY(-1px)}
+section{padding:34px 0}
+h2{font-size:26px;letter-spacing:-.01em;margin-bottom:6px}
+h2::before{content:"";display:inline-block;width:8px;height:22px;background:var(--orange);border-radius:3px;margin-right:10px;vertical-align:-3px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}
+.story h3{font-size:17px;line-height:1.3;margin-bottom:6px}
+.story p{color:#b9c6d6;font-size:15px}
+.src{display:inline-block;margin-top:10px;color:var(--teal);font-size:14px;font-weight:600}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;margin-bottom:8px;background:rgba(255,138,61,.15);color:var(--orange)}
+.tag-pyth{background:rgba(46,230,197,.14);color:var(--teal)}
+.tag-ddltcg{background:rgba(255,200,61,.14);color:#ffc83d}
+.two{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:12px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding-bottom:8px}
+td{padding:10px 0;border-top:1px solid var(--line)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+th.num{text-align:right}
+.up{color:var(--up)}.down{color:var(--down)}.flat,.muted{color:var(--muted)}
+td .muted{font-size:13px;margin-left:4px}
+.chart svg{width:100%;height:180px;display:block;margin-top:10px}
+.chart-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:14px}
+.fine{font-size:12.5px;color:var(--muted);margin-top:10px}
+.notes{margin-top:14px}
+.comm{display:flex;flex-direction:column;gap:2px}
+.comm b{color:var(--orange);font-size:17px}
+.comm small{color:var(--muted)}
+.comm:hover{border-color:var(--teal)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:26px 0 44px;color:var(--muted);font-size:14px}
+footer b{color:var(--text)}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr 1.3fr}.hero{padding:90px 0 60px}}
+@media(min-width:980px){.grid.three{grid-template-columns:1fr 1fr 1fr}.comm-grid{grid-template-columns:repeat(4,1fr)}}
+.avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;border:2px solid var(--orange);background:var(--panel);image-rendering:pixelated;flex:none}
+.about{display:flex;gap:18px;align-items:center}
+.about .avatar{width:96px;height:96px}
+.about h3{font-size:19px;margin-bottom:4px}
+.about p{color:#b9c6d6}
+.about a.more{display:inline-block;margin-top:8px;color:var(--teal);font-weight:600;font-size:14px}
+.art-card{display:flex;flex-direction:column;gap:6px}
+.art-card:hover{border-color:var(--teal)}
+.art-card h3{font-size:18px;line-height:1.3}
+.art-card p{color:#b9c6d6;font-size:15px}
+.meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;flex-wrap:wrap}
+.meta .avatar{width:26px;height:26px;border-width:1px}
+.more-link{display:inline-block;margin-top:14px;color:var(--teal);font-weight:600}
+.article{max-width:720px;margin:0 auto;padding:36px 0 10px}
+.back{display:inline-block;color:var(--teal);font-size:14px;font-weight:600;margin-bottom:22px}
+.article h1{font-size:clamp(28px,6vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+.byline{display:flex;align-items:center;gap:12px;margin-bottom:26px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.byline .avatar{width:48px;height:48px;border-width:1.5px}
+.byline b{display:block}
+.byline span{color:var(--muted);font-size:14px}
+.prose p,.prose li{font-size:17.5px;line-height:1.7;color:#d3dde9}
+.prose p{margin:0 0 18px}
+.prose h2{font-size:23px;margin:34px 0 10px}
+.prose h2::before{display:none}
+.prose ul{margin:0 0 18px 22px}
+.prose li{margin-bottom:8px}
+.prose a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.prose strong{color:var(--text)}
+.disclaimer{margin:30px 0 0;padding:14px 16px;border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:10px;background:var(--panel);color:var(--muted);font-size:14px}
+.sources li{font-size:15px}
+.art-list{display:grid;gap:12px;grid-template-columns:1fr}
+.page-head{padding:44px 0 8px}
+.page-head h1{font-size:clamp(34px,8vw,56px);margin:0 0 8px}
+@media(min-width:700px){.art-list{grid-template-columns:1fr 1fr}}
+.news{background:linear-gradient(135deg,rgba(255,138,61,.12),rgba(46,230,197,.08)),var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 18px}
+.news h2{font-size:24px;margin-bottom:6px}
+.news p{color:#b9c6d6;font-size:15px;margin-bottom:14px}
+.news form{display:flex;flex-direction:column;gap:10px}
+.news label{font-size:13px;color:var(--muted);font-weight:600}
+.news input[type=email]{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:16px}
+.news input[type=email]:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:var(--teal)}
+.news input[type=submit]{min-height:48px;padding:12px 22px;border:0;border-radius:12px;background:linear-gradient(90deg,var(--orange),#ffb07a);color:#1a1006;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.news input[type=submit]:hover{transform:translateY(-1px)}
+.news .fine{margin-top:10px}
+.news.in-article{margin:34px 0 0}
+@media(min-width:700px){.news form{flex-direction:row;flex-wrap:wrap;align-items:flex-end}.news form label{flex:0 0 100%}.news input[type=email]{flex:1 1 260px;width:auto}}
+.faq{margin:34px 0 0;padding:18px 16px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.faq h2{font-size:23px;letter-spacing:-.01em;margin:0 0 14px}
+.faq h2::before{display:none}
+.faq dl{margin:0}
+.faq dt{font-weight:700;color:var(--text);font-size:16.5px;margin:16px 0 4px;line-height:1.35}
+.faq dt:first-of-type{margin-top:0}
+.faq dd{margin:0;color:#d3dde9;font-size:16px;line-height:1.65}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>REEF</b><a href="/">Home</a><a href="/#crypto">Crypto</a><a href="/#doginal">Doginal Dogs</a><a href="/articles/">Articles</a></div></nav>
+<main class="wrap"><article class="article"><a class="back" href="/articles/">&larr; All articles</a><h1>Post-Quantum Security in Crypto: Why Pyth Network Joined Base&#x27;s 33-Member Working Group</h1><div class="byline"><img class="avatar" src="/assets/reef.jpg" alt="Reef, profile picture" width="48" height="48"><div><b>By <a href="https://x.com/Reefmetax" target="_blank" rel="noopener">Reef</a></b><span>Community Builder &middot; Dec 23, 2026 &middot; 4 min read</span></div></div><div class="prose"><p>Quantum computing has been all over crypto timelines this week, and a lot of holders are asking the same two questions: is my wallet in danger today, and why are major teams suddenly talking about post-quantum upgrades?</p>
+<p>The short version is calm and practical. No quantum computer today can break Bitcoin or Ethereum wallets, but upgrading an entire crypto ecosystem takes years of coordination. That is why Base just launched a 33-member Post-Quantum Working Group with Pyth Network as a founding member, why Anthropic released more than 220 cryptography research notes on Bitcoin and Zcash, and why builders are starting the work now instead of waiting.</p>
+<h2>Why quantum computers matter to crypto wallets</h2>
+<p>Every time you send a coin, swap a token, or approve a transaction, your wallet signs that request using elliptic-curve cryptography. Today's computers cannot reverse a public signature to figure out your private key.</p>
+<p>A large enough quantum computer running Shor's algorithm could eventually break those elliptic-curve signatures. If that happened before networks upgraded, an attacker could forge signatures and spend funds from exposed accounts. Post-quantum cryptography replaces those signatures with math, such as hash-based or lattice-based schemes, designed to resist quantum attacks.</p>
+<p>Coinbase CEO Brian Armstrong summed up the timeline on <a href="https://x.com/brian_armstrong/status/2135640727719739420" target="_blank" rel="noopener">December 23</a>: "Short version: no immediate threat, but it's worth moving with urgency to upgrade, which is exactly what we're doing."</p>
+<h2>Base launches a 33-member Post-Quantum Working Group with Pyth</h2>
+<p>On <a href="https://x.com/base/status/2133623775396860330" target="_blank" rel="noopener">December 17</a>, Base introduced the <a href="https://www.base.org/blog/post-quantum-working-group" target="_blank" rel="noopener">Base Post-Quantum Working Group</a> with 33 founding members across wallets, exchanges, DeFi protocols, bridges, oracles, and infrastructure providers. Alongside Pyth Network, founding members include Coinbase, Ledger, Phantom, Rainbow, Uniswap, Aave, 1inch, Morpho, Alchemy, Fireblocks, Privy, and RedStone.</p>
+<p>The group kicks off in January 2027 with three clear goals:</p>
+<ul><li>Review integrations by the end of January to map how users sign, which smart contracts verify signatures, and how contract upgrades get approved.</li><li>Test real end-to-end flows on Base testnet once post-quantum accounts go live there, including normal checkouts, canceled approvals, and retries after dropped connections.</li><li>Support post-quantum accounts when they launch on Base mainnet, or share a clear rollout schedule.</li></ul>
+<p>Base is <a href="https://x.com/base/status/2133623778189996054" target="_blank" rel="noopener">targeting Q1 2027</a> for post-quantum account support and H1 2027 for the full stack. Participation is voluntary and non-binding, and roadmap dates are targets that may change.</p>
+<h2>Why Pyth Network is at the table</h2>
+<p>On <a href="https://x.com/PythNetwork/status/2133848669166190716" target="_blank" rel="noopener">December 18</a>, Pyth Network confirmed its seat in the working group with one line that explains why oracles matter here: "Market data you can verify has to stay verifiable, quantum or not."</p>
+<p>Price oracles sit underneath DeFi lending, perpetuals, and on-chain settlement. When Pyth delivers a price feed to a smart contract, that update is cryptographically signed so apps can verify it came from authorized data publishers. Upgrading user wallets is only half the job; if the price feeds and smart contracts underneath DeFi apps are not quantum-ready too, the stack still has a weak link. Having Pyth in the room from day one means price verification gets tested alongside wallet signatures before mainnet rollout.</p>
+<h2>What Anthropic's 220+ cryptography notes revealed</h2>
+<p>The conversation picked up even more speed on December 22 when Anthropic published a public GitHub repository with more than 220 numbered cryptography research notes drafted by Claude, highlighted by <a href="https://x.com/WuBlockchain/status/2135479597752070277" target="_blank" rel="noopener">Wu Blockchain</a> and <a href="https://cryptobriefing.com/anthropic-bitcoin-quantum-upgrade-risk/" target="_blank" rel="noopener">Crypto Briefing</a>. The repository is explicitly framed as rough research notes rather than a product launch, and two studies stood out:</p>
+<ul><li><strong>Bitcoin trade-offs:</strong> Note 000011 examines a December 7 Delving Bitcoin proposal combining standard elliptic-curve spending with a SHRINCS hash-based post-quantum backup. It highlights the block-space cost: a stateless SHRINCS signature takes 5,777 bytes, meaning a Bitcoin block that fits roughly 4,700 Taproot payments today would fit just over 300 stateless post-quantum backup transactions.</li><li><strong>Zcash privacy trade-offs:</strong> Note 000012 uses Zcash's proposed Tachyon protocol to show why privacy networks face heavier math. A lattice commitment takes 594 bytes compared to a 32-byte elliptic-curve point, and a shifted lattice key with its signature takes 2.9 kB compared to 96 bytes on a curve.</li></ul>
+<h2>What holders should do right now</h2>
+<p>Base's own guidance is clear: no action is needed today. You do not need to move funds or switch wallets, and you should ignore any site or message telling you to migrate assets right now. When upgrades roll out, follow official announcements from your wallet provider and network.</p>
+<p>Crypto moves fast, and seeing wallets, exchanges, DeFi protocols, and oracles like Pyth coordinate early is a healthy sign for the whole space. Stay sharp, stay patient, and keep building with the pack.</p>
+<p>Not financial advice. Do your own research.</p>
+<h2>Sources</h2>
+<ul class="sources"><li>Base, <a href="https://www.base.org/blog/post-quantum-working-group" target="_blank" rel="noopener">Introducing the Base Post-Quantum Working Group</a></li><li>@base on X, <a href="https://x.com/base/status/2133623775396860330" target="_blank" rel="noopener">33 founding members announcement</a></li><li>@base on X, <a href="https://x.com/base/status/2133623778189996054" target="_blank" rel="noopener">Q1 2027 and H1 2027 target timeline</a></li><li>@PythNetwork on X, <a href="https://x.com/PythNetwork/status/2133848669166190716" target="_blank" rel="noopener">Pyth joining Base's Post-Quantum Working Group</a></li><li>@brian_armstrong on X, <a href="https://x.com/brian_armstrong/status/2135640727719739420" target="_blank" rel="noopener">Coinbase CEO on quantum timeline and urgency</a></li><li>@WuBlockchain on X, <a href="https://x.com/WuBlockchain/status/2135479597752070277" target="_blank" rel="noopener">Anthropic cryptography research repository summary</a></li><li>Crypto Briefing, <a href="https://cryptobriefing.com/anthropic-bitcoin-quantum-upgrade-risk/" target="_blank" rel="noopener">Claude's research notes map post-quantum paths for Bitcoin and Zcash</a></li></ul></div><section class="faq" aria-label="Quick answers"><h2>Quick answers</h2><dl><dt>Do crypto holders need to move their funds for post-quantum security today?</dt><dd>No. Base states that no action is needed today, users do not need to move funds or switch wallets, and holders should ignore any site or message telling them to migrate assets now. Coinbase CEO Brian Armstrong also noted there is no immediate threat, though teams are working urgently to upgrade.</dd><dt>Why did Pyth Network join Base&#x27;s Post-Quantum Working Group?</dt><dd>Pyth joined as one of 33 founding members to help keep on-chain market data verifiable in a post-quantum world. Because DeFi apps rely on cryptographically signed price feeds, oracle signature verification needs to be tested and upgraded alongside wallet signatures before mainnet launch.</dd><dt>When is Base targeting post-quantum account support?</dt><dd>Base is targeting Q1 2027 for post-quantum account support and H1 2027 for the full stack, with the 33-member working group kicking off in January 2027. Base notes these roadmap dates are targets and may change.</dd></dl></section><p class="disclaimer">Not financial advice. This is general information, not a recommendation to buy or sell anything. Do your own research.</p><div class="news in-article"><h2>Join the pack</h2><p><b>Reef's Pack Report</b>: Weekly Doginal Dogs, DDLTCG and crypto news from Reef. No spam.</p><form action="https://buttondown.com/api/emails/embed-subscribe/reefmetax" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/reefmetax', 'popupwindow')" class="newsletter-form"><label for="bd-email">Enter your email</label> <input type="email" name="email" id="bd-email" required autocomplete="email" /> <input type="submit" value="Subscribe" /></form></div><a class="back" style="margin-top:26px" href="/articles/">&larr; Back to all articles</a></article></main>
+<footer><div class="wrap"><p>Not financial advice. Do your own research.</p><p><a href="/articles/">Articles</a> &middot; <a href="/feed.xml">RSS</a> &middot; <a href="https://buttondown.com/reefmetax" target="_blank" rel="noopener">Newsletter</a> &middot; <a href="/">Home</a></p><p>&copy; 2026 Reef &middot; <a href="https://x.com/Reefmetax" target="_blank" rel="noopener">@Reefmetax</a></p></div></footer>
+<script data-goatcounter="https://reefmetax.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
