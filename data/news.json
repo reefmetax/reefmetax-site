@@ -1,80 +1,87 @@
 {
-  "updated_at": "2026-12-23T13:36:05Z",
-  "date_label": "Wednesday, Dec 23, 2026",
+  "updated_at": "2026-12-24T13:28:19Z",
+  "date_label": "Thursday, Dec 24, 2026",
   "crypto_headlines": [
     {
-      "title": "BTC tops $49,000 as $180M in leveraged positions liquidate in an hour",
-      "summary": "Bitcoin rose to $49,000 alongside ETH ($1,570), SOL ($62), and ZEC ($850), triggering $180M in leveraged crypto liquidations over 60 minutes.",
-      "source": "WatcherGuru",
-      "url": "https://x.com/WatcherGuru/status/2135502918480490983"
-    },
-    {
-      "title": "US spot BTC and ETH ETFs post net outflows on Dec. 22",
-      "summary": "Spot Bitcoin ETFs recorded -$77.3M in net outflows (led by BITB at -$45M and ARKB at -$30.5M, while IBIT added $8.3M), and spot ETH ETFs posted -$32.5M from ETHA.",
+      "title": "US spot BTC ETFs flip back to inflows (+$19.8M) on Dec. 23",
+      "summary": "Spot Bitcoin ETFs posted $19.8M in net inflows led by BlackRock's IBIT (+$58.7M), BTC (+$5.2M), FBTC (+$5.1M), and BITB (+$3.3M), offsetting GBTC (-$39.2M), ARKB (-$8.6M), and BTCO (-$4.7M), while spot ETH ETFs saw -$13.7M from ETHA.",
       "source": "Farside Investors",
-      "url": "https://x.com/FarsideUK/status/2135601464256905699"
+      "url": "https://x.com/FarsideUK/status/2135963644890423399"
     },
     {
-      "title": "Dogecoin warns of hacked third-party bridge DOGE(.)GAY",
-      "summary": "Dogecoin alerted users to a compromised third-party bridge and urged holders not to send funds to unofficial services, noting Dogecoin has no official Ethereum bridge.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2135669483721089117"
-    },
-    {
-      "title": "Anthropic releases 200+ cryptography notes on Bitcoin and post-quantum security",
-      "summary": "Anthropic published a GitHub repository with over 200 cryptography research notes covering Bitcoin, Zcash, and post-quantum upgrades; Coinbase CEO Brian Armstrong urged moving with urgency to upgrade.",
+      "title": "Sberbank officially launches BTC and ETH trading for all clients",
+      "summary": "Russia's largest bank opened crypto wallet applications and ruble-based BTC and ETH trading on Dec. 24 via its Android app and web portal after a mandatory test, with over 40,000 wallet applications submitted and USDT plus external transfers planned for early 2027.",
       "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2135479597752070277"
+      "url": "https://x.com/WuBlockchain/status/2136022170644123768"
     },
     {
-      "title": "Uniswap processed over $690B in 2026 spot trading volume",
-      "summary": "Uniswap founder Hayden Adams reported in his 2026 year-in-review that the protocol handled more than $690B in annual spot volume, second only to Binance.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2135602291688517849"
-    },
-    {
-      "title": "Turkish exchange Paribu pauses deposits and withdrawals after wallet incident",
-      "summary": "Turkish crypto exchange Paribu temporarily halted deposits and withdrawals following a hot wallet security incident, stating that user funds remain safe.",
+      "title": "Ukraine's Zelenskyy signs crypto holding law",
+      "summary": "President Volodymyr Zelenskyy signed legislation allowing Ukrainians to hold Bitcoin and other cryptocurrencies without declaring them unless they earn income.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2135616621922205817"
+      "url": "https://x.com/Cointelegraph/status/2135737565055492292"
+    },
+    {
+      "title": "Ethereum Foundation launches EthBench AI benchmark",
+      "summary": "The Ethereum Foundation released EthBench, testing 17 AI models across 195 custom protocol tasks spanning five major clients including Geth and Prysm, with plans to expand into post-quantum cryptography and formal verification.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2135978799690813599"
+    },
+    {
+      "title": "Zcash activates Bonsai post-quantum signatures on mainnet",
+      "summary": "Zcash activated ZakuraZcash's Bonsai signatures on mainnet ahead of schedule, giving holders of the 71% of ZEC in transparent addresses a migration path alongside a planned January post-quantum upgrade for Ironwood.",
+      "source": "CoinDesk",
+      "url": "https://x.com/CoinDesk/status/2135831559479460039"
+    },
+    {
+      "title": "Two-thirds of US crypto ETFs earn under $300K in estimated annual fees",
+      "summary": "Bloomberg Intelligence reported that IBIT and GBTC generate nearly half of the estimated $347M in US crypto ETF annual fees, while roughly two-thirds of about 170 funds fall below the $300,000 estimated break-even level.",
+      "source": "Wu Blockchain",
+      "url": "https://x.com/WuBlockchain/status/2135912499753165169"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "@doginaldogs shares holiday stocking post",
-      "summary": "@doginaldogs wished the community happy holidays with a festive stocking post, while community members kept up global outreach across the Doginal Dogs, Dogwarts, and DDLTCG ecosystem.",
+      "title": "@doginaldogs teases 2027 plans in holiday post",
+      "summary": "@doginaldogs teased what is ahead for 2027 in a holiday post to holders, calling being a Doginal Dog a gift that keeps on giving.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2135389920093245548"
+      "url": "https://x.com/doginaldogs/status/2135765416710693343"
     },
     {
       "tag": "DDLTCG",
-      "title": "@DDLTCG interviews first champion @CornKry on all 5 classes",
-      "summary": "@DDLTCG published a breakdown with inaugural champion @CornKry covering all five classes — naming Bows his favorite alongside strategy takes on Zombies, Wizards, Pirates, and Crowns.",
+      "title": "Free-to-play DDLTCG digital beta opens for 5 days",
+      "summary": "@DDLTCG officially opened its free-to-play online digital beta for 5 days, letting players test new cards and climb the ranked ladder in their browser.",
       "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2135390835030270346"
+      "url": "https://x.com/DDLTCG/status/2135875835882266627"
     },
     {
       "tag": "DDLTCG",
-      "title": "Community shares 2027 timeline for Set 2 'Revenge of the Pack'",
-      "summary": "Doginal Dogs Legends collectors discussed Set 2, Revenge of the Pack, noting presales targeted for Spring 2027 ahead of a Summer 2027 release.",
-      "source": "@akmetax",
-      "url": "https://x.com/akmetax/status/2135448352149905659"
+      "title": "Community shares Set 2 'Revenge of the Pack' beta card breakdown",
+      "summary": "@NebMeta published a guide covering 27 standout cards, synergies, counters, and all 10 revealed Full Arts in the Set 2 beta ahead of Spring 2027 pre-orders and Summer 2027 launch.",
+      "source": "@NebMeta",
+      "url": "https://x.com/NebMeta/status/2135954047370764639"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Free Saturday Legends Buildup #2 tournament set for Dec. 26",
+      "summary": "@homeMetaX opened free registration for Saturday Legends Buildup #2, a single-elimination Doginal Dogs Legends TCG tournament starting Dec. 26 at 9:00 PM ET (8:00 PM CT).",
+      "source": "@homeMetaX",
+      "url": "https://x.com/homeMetaX/status/2135828740085043426"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth joins Base's 33-member Post-Quantum Working Group",
-      "summary": "Community updates highlighted @PythNetwork joining as one of 33 founding members of Base's Post-Quantum Working Group preparing infrastructure for quantum-resistant accounts in 2027.",
-      "source": "@stuckincircles",
-      "url": "https://x.com/stuckincircles/status/2135386472542810552"
+      "title": "@PythNetwork crosses 100+ indices across five asset classes",
+      "summary": "@PythNetwork highlighted its expanded Pyth Indices lineup, now covering more than 100 indices across five asset classes with 24/7 market data.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2135754709239804213"
     },
     {
       "tag": "Pyth",
-      "title": "ORYN adds @PythNetwork to its RWA roadmap as @PythFeeds teases codes",
-      "summary": "@oryn_io named @PythNetwork in its RWA intelligence integration roadmap, while @PythFeeds teased upcoming access code drops and @thePIRB promoted Pyth for Individuals.",
-      "source": "@oryn_io",
-      "url": "https://x.com/oryn_io/status/2135484250720026830"
+      "title": "@thePIRB shares 24/7 Pyth holiday post as Parabola spotlights Pyth feeds",
+      "summary": "@thePIRB wished the community happy holidays while highlighting 24/7 Pyth pricing, and @UseParabola showcased its crypto, stock, and ETF markets powered by @PythNetwork feeds.",
+      "source": "@thePIRB",
+      "url": "https://x.com/thePIRB/status/2135755397457973321"
     }
   ],
-  "notes": "No major verified Doginal Dogs floor sales or new standalone @PythNetwork posts in the past 24 hours."
+  "notes": "No major verified Doginal Dogs floor sales or new Toot, Atlas, or Boogie card listings spotted in the past 24 hours."
 }
