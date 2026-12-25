@@ -1,87 +1,67 @@
 {
-  "updated_at": "2026-12-24T13:28:19Z",
-  "date_label": "Thursday, Dec 24, 2026",
+  "updated_at": "2026-12-25T13:33:58Z",
+  "date_label": "Friday, Dec 25, 2026",
   "crypto_headlines": [
     {
-      "title": "US spot BTC ETFs flip back to inflows (+$19.8M) on Dec. 23",
-      "summary": "Spot Bitcoin ETFs posted $19.8M in net inflows led by BlackRock's IBIT (+$58.7M), BTC (+$5.2M), FBTC (+$5.1M), and BITB (+$3.3M), offsetting GBTC (-$39.2M), ARKB (-$8.6M), and BTCO (-$4.7M), while spot ETH ETFs saw -$13.7M from ETHA.",
+      "title": "Bitcoin reclaims $50,000 on Christmas Day",
+      "summary": "Bitcoin pushed back above the $50,000 mark on Dec. 25 as holiday momentum lifted major crypto assets.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2136370230561779856"
+    },
+    {
+      "title": "Coinbase confirms $80M corporate cash stolen via patched bug",
+      "summary": "Coinbase confirmed $80M in corporate cash was stolen through a now-patched platform bug, saying its systems, accounts, and customer funds were not breached or affected.",
+      "source": "Wu Blockchain",
+      "url": "https://x.com/WuBlockchain/status/2136442422242799797"
+    },
+    {
+      "title": "US spot BTC ETFs pull in $281.7M on Christmas Eve; ETH ETFs add $36.4M",
+      "summary": "Spot Bitcoin ETFs logged $281.7M in net inflows on Dec. 24, led by Fidelity's FBTC (+$140.8M), BlackRock's IBIT (+$135.7M), and Bitwise's BITB (+$5.2M), while spot ETH ETFs added $36.4M via Grayscale's ETH.",
       "source": "Farside Investors",
-      "url": "https://x.com/FarsideUK/status/2135963644890423399"
+      "url": "https://x.com/FarsideUK/status/2136325859149816142"
     },
     {
-      "title": "Sberbank officially launches BTC and ETH trading for all clients",
-      "summary": "Russia's largest bank opened crypto wallet applications and ruble-based BTC and ETH trading on Dec. 24 via its Android app and web portal after a mandatory test, with over 40,000 wallet applications submitted and USDT plus external transfers planned for early 2027.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2136022170644123768"
-    },
-    {
-      "title": "Ukraine's Zelenskyy signs crypto holding law",
-      "summary": "President Volodymyr Zelenskyy signed legislation allowing Ukrainians to hold Bitcoin and other cryptocurrencies without declaring them unless they earn income.",
+      "title": "$10.83B in BTC and ETH options expire in 2026's final quarterly expiry",
+      "summary": "A total of $10.83 billion in Bitcoin and Ethereum options contracts expired on Dec. 25 at 08:00 UTC in the last quarterly expiry of 2026.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2135737565055492292"
+      "url": "https://x.com/Cointelegraph/status/2136326286641381686"
     },
     {
-      "title": "Ethereum Foundation launches EthBench AI benchmark",
-      "summary": "The Ethereum Foundation released EthBench, testing 17 AI models across 195 custom protocol tasks spanning five major clients including Geth and Prysm, with plans to expand into post-quantum cryptography and formal verification.",
+      "title": "Ireland taps Ripple, BlackRock, and Kraken execs for crypto panel",
+      "summary": "Ireland appointed executives from Ripple, BlackRock, and Kraken to a 15-member advisory panel guiding the government on crypto and tokenization.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2135978799690813599"
-    },
-    {
-      "title": "Zcash activates Bonsai post-quantum signatures on mainnet",
-      "summary": "Zcash activated ZakuraZcash's Bonsai signatures on mainnet ahead of schedule, giving holders of the 71% of ZEC in transparent addresses a migration path alongside a planned January post-quantum upgrade for Ironwood.",
-      "source": "CoinDesk",
-      "url": "https://x.com/CoinDesk/status/2135831559479460039"
-    },
-    {
-      "title": "Two-thirds of US crypto ETFs earn under $300K in estimated annual fees",
-      "summary": "Bloomberg Intelligence reported that IBIT and GBTC generate nearly half of the estimated $347M in US crypto ETF annual fees, while roughly two-thirds of about 170 funds fall below the $300,000 estimated break-even level.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2135912499753165169"
+      "url": "https://x.com/Cointelegraph/status/2136432052039770198"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "@doginaldogs teases 2027 plans in holiday post",
-      "summary": "@doginaldogs teased what is ahead for 2027 in a holiday post to holders, calling being a Doginal Dog a gift that keeps on giving.",
+      "title": "@doginaldogs shares Christmas Eve Spaces message for the pack",
+      "summary": "The official Doginal Dogs account wished the community a Merry Christmas Eve and encouraged holders to spend the day with the people that matter, including each other on Spaces.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2135765416710693343"
+      "url": "https://x.com/doginaldogs/status/2136114982588723574"
     },
     {
       "tag": "DDLTCG",
-      "title": "Free-to-play DDLTCG digital beta opens for 5 days",
-      "summary": "@DDLTCG officially opened its free-to-play online digital beta for 5 days, letting players test new cards and climb the ranked ladder in their browser.",
-      "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2135875835882266627"
+      "title": "Community runs Christmas beta testing and late-night @DDLTCG trap walkthroughs",
+      "summary": "Holders spent Christmas Eve and Christmas morning beta-testing the free, mobile-friendly @DDLTCG game, with Bark still walking players through trap mechanics on Spaces past 3:30 AM ET.",
+      "source": "@Rollmeta",
+      "url": "https://x.com/Rollmeta/status/2136380519843844302"
     },
     {
       "tag": "DDLTCG",
-      "title": "Community shares Set 2 'Revenge of the Pack' beta card breakdown",
-      "summary": "@NebMeta published a guide covering 27 standout cards, synergies, counters, and all 10 revealed Full Arts in the Set 2 beta ahead of Spring 2027 pre-orders and Summer 2027 launch.",
-      "source": "@NebMeta",
-      "url": "https://x.com/NebMeta/status/2135954047370764639"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Free Saturday Legends Buildup #2 tournament set for Dec. 26",
-      "summary": "@homeMetaX opened free registration for Saturday Legends Buildup #2, a single-elimination Doginal Dogs Legends TCG tournament starting Dec. 26 at 9:00 PM ET (8:00 PM CT).",
-      "source": "@homeMetaX",
-      "url": "https://x.com/homeMetaX/status/2135828740085043426"
+      "title": "@BoxMetaAlt points newcomers to daily Legends updates at DDL.NEWS",
+      "summary": "Community host @BoxMetaAlt reminded new Legends players that daily ecosystem briefings are posted at DDL.NEWS to help catch up on ongoing updates.",
+      "source": "@BoxMetaAlt",
+      "url": "https://x.com/BoxMetaAlt/status/2136281878567190917"
     },
     {
       "tag": "Pyth",
-      "title": "@PythNetwork crosses 100+ indices across five asset classes",
-      "summary": "@PythNetwork highlighted its expanded Pyth Indices lineup, now covering more than 100 indices across five asset classes with 24/7 market data.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2135754709239804213"
-    },
-    {
-      "tag": "Pyth",
-      "title": "@thePIRB shares 24/7 Pyth holiday post as Parabola spotlights Pyth feeds",
-      "summary": "@thePIRB wished the community happy holidays while highlighting 24/7 Pyth pricing, and @UseParabola showcased its crypto, stock, and ETF markets powered by @PythNetwork feeds.",
+      "title": "@thePIRB wishes Pythians Merry Christmas on quiet holiday for @PythNetwork",
+      "summary": "With no new original posts from @PythNetwork over the past 24 hours, @thePIRB posted a Christmas greeting to Pythians and everyone running on institutional-grade Pyth data.",
       "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2135755397457973321"
+      "url": "https://x.com/thePIRB/status/2136137684972355831"
     }
   ],
-  "notes": "No major verified Doginal Dogs floor sales or new Toot, Atlas, or Boogie card listings spotted in the past 24 hours."
+  "notes": "No major verified Doginal Dogs floor sales, new @DDLTCG drops or restocks, or Toot, Atlas, and Boogie card listings spotted in the past 24 hours."
 }
