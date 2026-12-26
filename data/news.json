@@ -1,66 +1,72 @@
 {
-  "updated_at": "2026-12-25T13:33:58Z",
-  "date_label": "Friday, Dec 25, 2026",
+  "updated_at": "2026-12-26T13:28:16Z",
+  "date_label": "Saturday, Dec 26, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin reclaims $50,000 on Christmas Day",
-      "summary": "Bitcoin pushed back above the $50,000 mark on Dec. 25 as holiday momentum lifted major crypto assets.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2136370230561779856"
-    },
-    {
-      "title": "Coinbase confirms $80M corporate cash stolen via patched bug",
-      "summary": "Coinbase confirmed $80M in corporate cash was stolen through a now-patched platform bug, saying its systems, accounts, and customer funds were not breached or affected.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2136442422242799797"
-    },
-    {
-      "title": "US spot BTC ETFs pull in $281.7M on Christmas Eve; ETH ETFs add $36.4M",
-      "summary": "Spot Bitcoin ETFs logged $281.7M in net inflows on Dec. 24, led by Fidelity's FBTC (+$140.8M), BlackRock's IBIT (+$135.7M), and Bitwise's BITB (+$5.2M), while spot ETH ETFs added $36.4M via Grayscale's ETH.",
-      "source": "Farside Investors",
-      "url": "https://x.com/FarsideUK/status/2136325859149816142"
-    },
-    {
-      "title": "$10.83B in BTC and ETH options expire in 2026's final quarterly expiry",
-      "summary": "A total of $10.83 billion in Bitcoin and Ethereum options contracts expired on Dec. 25 at 08:00 UTC in the last quarterly expiry of 2026.",
+      "title": "Bitcoin slips back below $49,000 after Christmas Day pop",
+      "summary": "Bitcoin pulled back below $49,000 early on Dec. 26 after briefly trading above $50,000 during the Christmas Day bounce.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136326286641381686"
+      "url": "https://x.com/Cointelegraph/status/2136710827256193160"
     },
     {
-      "title": "Ireland taps Ripple, BlackRock, and Kraken execs for crypto panel",
-      "summary": "Ireland appointed executives from Ripple, BlackRock, and Kraken to a 15-member advisory panel guiding the government on crypto and tokenization.",
+      "title": "$270M in crypto positions liquidated in 24 hours",
+      "summary": "Roughly $270 million in leveraged crypto positions were wiped out over 24 hours, with shorts taking $182 million of the liquidations and longs $88 million.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136432052039770198"
+      "url": "https://x.com/Cointelegraph/status/2136628270191796237"
+    },
+    {
+      "title": "WSJ: North Korean hackers used AI models in $400M+ crypto theft scheme",
+      "summary": "The Wall Street Journal reported that North Korean hackers used Gemini, Claude, ChatGPT, and Grok in a crypto theft operation topping $400 million.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2136696213651014089"
+    },
+    {
+      "title": "El Salvador adds another Bitcoin, reaching 31 BTC in 30 days",
+      "summary": "El Salvador purchased another 1 BTC, bringing its 30-day total to 31 BTC and pushing its overall holdings past 7,876 BTC.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2136726413130559656"
+    },
+    {
+      "title": "Tether and Circle meet Thailand's central bank and SEC on stablecoin rules",
+      "summary": "Tether and Circle met with Thailand's central bank and SEC, with discussions pointing toward softening a proposed restriction on wallet-to-wallet stablecoin transfers.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2136741513908367632"
+    },
+    {
+      "title": "South Korea plans cross-border stablecoin FX law for late 2027",
+      "summary": "South Korea outlined plans to write cross-border stablecoin payments into its foreign exchange law in late 2027 alongside dedicated AML rules for issuers.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2136681112751477218"
     }
   ],
   "doginal_news": [
     {
       "tag": "Doginal Dogs",
-      "title": "@doginaldogs shares Christmas Eve Spaces message for the pack",
-      "summary": "The official Doginal Dogs account wished the community a Merry Christmas Eve and encouraged holders to spend the day with the people that matter, including each other on Spaces.",
+      "title": "@doginaldogs posts Christmas Day Santa Gary greeting for the pack",
+      "summary": "The official Doginal Dogs account wished the community a Merry Christmas, joking that Santa Gary has been delivering all year and is not stopping on Christmas Day.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2136114982588723574"
+      "url": "https://x.com/doginaldogs/status/2136516165757517852"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "DDMIAMI Dog-Pod Part 12/18 drops with Scad and Humble",
+      "summary": "Community creator @Humble_Reminder released Part 12/18 of the DDMIAMI Dog-Pod featuring Scad, covering jersey patches, field sponsorships, and Litecoin NFL ticket payments.",
+      "source": "@Humble_Reminder",
+      "url": "https://x.com/Humble_Reminder/status/2136627299827007604"
     },
     {
       "tag": "DDLTCG",
-      "title": "Community runs Christmas beta testing and late-night @DDLTCG trap walkthroughs",
-      "summary": "Holders spent Christmas Eve and Christmas morning beta-testing the free, mobile-friendly @DDLTCG game, with Bark still walking players through trap mechanics on Spaces past 3:30 AM ET.",
-      "source": "@Rollmeta",
-      "url": "https://x.com/Rollmeta/status/2136380519843844302"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "@BoxMetaAlt points newcomers to daily Legends updates at DDL.NEWS",
-      "summary": "Community host @BoxMetaAlt reminded new Legends players that daily ecosystem briefings are posted at DDL.NEWS to help catch up on ongoing updates.",
-      "source": "@BoxMetaAlt",
-      "url": "https://x.com/BoxMetaAlt/status/2136281878567190917"
+      "title": "Holiday @DDLTCG beta play continues as players climb Ranked Matches",
+      "summary": "Community players kept the free-to-play @DDLTCG beta busy through Christmas and Boxing Day, with @Wookimeta hitting Gold in Ranked Matches and holders sharing comeback clips.",
+      "source": "@Wookimeta",
+      "url": "https://x.com/Wookimeta/status/2136795652612829376"
     },
     {
       "tag": "Pyth",
-      "title": "@thePIRB wishes Pythians Merry Christmas on quiet holiday for @PythNetwork",
-      "summary": "With no new original posts from @PythNetwork over the past 24 hours, @thePIRB posted a Christmas greeting to Pythians and everyone running on institutional-grade Pyth data.",
-      "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2136137684972355831"
+      "title": "@PythNetwork sends holiday greeting as community highlights Pyth Pro growth",
+      "summary": "@PythNetwork shared a holiday message across global markets while community posts highlighted Pyth Pro metrics including $14M+ active ARR and 330+ paying accounts.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2136461976293523719"
     }
   ],
   "notes": "No major verified Doginal Dogs floor sales, new @DDLTCG drops or restocks, or Toot, Atlas, and Boogie card listings spotted in the past 24 hours."
