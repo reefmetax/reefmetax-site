@@ -1,72 +1,79 @@
 {
-  "updated_at": "2026-12-26T13:28:16Z",
-  "date_label": "Saturday, Dec 26, 2026",
+  "updated_at": "2026-12-27T13:28:30Z",
+  "date_label": "Sunday, Dec 27, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin slips back below $49,000 after Christmas Day pop",
-      "summary": "Bitcoin pulled back below $49,000 early on Dec. 26 after briefly trading above $50,000 during the Christmas Day bounce.",
+      "title": "US Bitcoin ETFs head for their first losing year ever",
+      "summary": "US spot Bitcoin ETFs are on track for 2026 net outflows of $7.45B after inflows of $35.25B in 2024 and $21.35B in 2025; November alone lost $6.2B, the worst month on record.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136710827256193160"
+      "url": "https://x.com/Cointelegraph/status/2137118998386868234"
     },
     {
-      "title": "$270M in crypto positions liquidated in 24 hours",
-      "summary": "Roughly $270 million in leveraged crypto positions were wiped out over 24 hours, with shorts taking $182 million of the liquidations and longs $88 million.",
+      "title": "Bitcoin on track for its first back-to-back losing years",
+      "summary": "BTC slipped about 6% in 2025 and is down about 44% in 2026, putting it on course to lose two years in a row for the first time.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136628270191796237"
+      "url": "https://x.com/Cointelegraph/status/2137013301280223559"
     },
     {
-      "title": "WSJ: North Korean hackers used AI models in $400M+ crypto theft scheme",
-      "summary": "The Wall Street Journal reported that North Korean hackers used Gemini, Claude, ChatGPT, and Grok in a crypto theft operation topping $400 million.",
+      "title": "Crypto hacks top $10B in 2026, a record",
+      "summary": "Hackers stole over $10B in crypto this year, more than double 2025's $4.34B, with suspected North Korean hackers behind nearly $8B of it.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136696213651014089"
+      "url": "https://x.com/Cointelegraph/status/2137043501137240098"
     },
     {
-      "title": "El Salvador adds another Bitcoin, reaching 31 BTC in 30 days",
-      "summary": "El Salvador purchased another 1 BTC, bringing its 30-day total to 31 BTC and pushing its overall holdings past 7,876 BTC.",
+      "title": "ETH unstaking queue is nearly 8x the staking queue",
+      "summary": "Almost 8x more ETH is waiting to leave staking than to enter; exits take over 22 days while entries take under 3.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136726413130559656"
+      "url": "https://x.com/Cointelegraph/status/2136851335228092846"
     },
     {
-      "title": "Tether and Circle meet Thailand's central bank and SEC on stablecoin rules",
-      "summary": "Tether and Circle met with Thailand's central bank and SEC, with discussions pointing toward softening a proposed restriction on wallet-to-wallet stablecoin transfers.",
+      "title": "Circle mints 250M USDC on Solana",
+      "summary": "Circle minted 250 million USDC on Solana on Dec. 26.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136741513908367632"
+      "url": "https://x.com/Cointelegraph/status/2136907604735451192"
     },
     {
-      "title": "South Korea plans cross-border stablecoin FX law for late 2027",
-      "summary": "South Korea outlined plans to write cross-border stablecoin payments into its foreign exchange law in late 2027 alongside dedicated AML rules for issuers.",
+      "title": "Ghana's central bank makes crypto licensing a 2027 priority",
+      "summary": "Crypto firms in Ghana will be licensed and supervised under a law passed in 2025, with the central bank prioritizing rollout in 2027.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136681112751477218"
+      "url": "https://x.com/Cointelegraph/status/2136968007666512221"
     }
   ],
   "doginal_news": [
     {
-      "tag": "Doginal Dogs",
-      "title": "@doginaldogs posts Christmas Day Santa Gary greeting for the pack",
-      "summary": "The official Doginal Dogs account wished the community a Merry Christmas, joking that Santa Gary has been delivering all year and is not stopping on Christmas Day.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2136516165757517852"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "DDMIAMI Dog-Pod Part 12/18 drops with Scad and Humble",
-      "summary": "Community creator @Humble_Reminder released Part 12/18 of the DDMIAMI Dog-Pod featuring Scad, covering jersey patches, field sponsorships, and Litecoin NFL ticket payments.",
-      "source": "@Humble_Reminder",
-      "url": "https://x.com/Humble_Reminder/status/2136627299827007604"
+      "tag": "DDLTCG",
+      "title": "First Doginal Dogs Legends Beta Cup goes live today",
+      "summary": "16 players from the ranked ladder compete for 10 SOL in the first Legends Beta Cup, starting Dec. 27 at 5:30 PM ET, as @DDLTCG kicks off \"the final climb.\"",
+      "source": "@RusMetaX",
+      "url": "https://x.com/RusMetaX/status/2137076701884526803"
     },
     {
       "tag": "DDLTCG",
-      "title": "Holiday @DDLTCG beta play continues as players climb Ranked Matches",
-      "summary": "Community players kept the free-to-play @DDLTCG beta busy through Christmas and Boxing Day, with @Wookimeta hitting Gold in Ranked Matches and holders sharing comeback clips.",
-      "source": "@Wookimeta",
-      "url": "https://x.com/Wookimeta/status/2136795652612829376"
+      "title": "@DDLTCG: \"The final climb starts now\"",
+      "summary": "The official Legends TCG account signaled the last push on the beta ranked ladder ahead of the Beta Cup.",
+      "source": "@DDLTCG",
+      "url": "https://x.com/DDLTCG/status/2137059339152290106"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "@doginaldogs looks ahead to 2027",
+      "summary": "The official account joked that Christmas dinner won this round, but the Doginal Dogs will be winning all 2027.",
+      "source": "@doginaldogs",
+      "url": "https://x.com/doginaldogs/status/2136839452899086751"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "DDMIAMI Dog-Pod Part 13/18 with Scad",
+      "summary": "Part 13 of @Humble_Reminder's DDMIAMI Dog-Pod covers on-chain ID as a \"Carfax for collectibles\" that makes purchases verifiable.",
+      "source": "@Humble_Reminder",
+      "url": "https://x.com/Humble_Reminder/status/2137053631916781719"
     },
     {
       "tag": "Pyth",
-      "title": "@PythNetwork sends holiday greeting as community highlights Pyth Pro growth",
-      "summary": "@PythNetwork shared a holiday message across global markets while community posts highlighted Pyth Pro metrics including $14M+ active ARR and 330+ paying accounts.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2136461976293523719"
+      "title": "Pyth Connect Q4 set for January 26, live from Davos",
+      "summary": "Community post: the 2026 Business & Market Review will cover Q4 and full-year performance, new partnerships, and Pyth Pro, Data Marketplace and Pyth Indices updates.",
+      "source": "@KeithbmBG",
+      "url": "https://x.com/KeithbmBG/status/2137151915053941111"
     }
   ],
   "notes": "No major verified Doginal Dogs floor sales, new @DDLTCG drops or restocks, or Toot, Atlas, and Boogie card listings spotted in the past 24 hours."
