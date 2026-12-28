@@ -1,80 +1,80 @@
 {
-  "updated_at": "2026-12-27T13:28:30Z",
-  "date_label": "Sunday, Dec 27, 2026",
+  "updated_at": "2026-12-28T13:37:42Z",
+  "date_label": "Monday, Dec 28, 2026",
   "crypto_headlines": [
     {
-      "title": "US Bitcoin ETFs head for their first losing year ever",
-      "summary": "US spot Bitcoin ETFs are on track for 2026 net outflows of $7.45B after inflows of $35.25B in 2024 and $21.35B in 2025; November alone lost $6.2B, the worst month on record.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137118998386868234"
+      "title": "Bitcoin drops under $48,000 after US strike on Cuba",
+      "summary": "BTC fell below $48,000 after President Trump announced a US military strike on Cuba; Bloomberg reports it fell as much as 4% to $47,678 after reaching $50,290 late Sunday.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2137448618206310877"
     },
     {
-      "title": "Bitcoin on track for its first back-to-back losing years",
-      "summary": "BTC slipped about 6% in 2025 and is down about 44% in 2026, putting it on course to lose two years in a row for the first time.",
+      "title": "$319.46M in crypto liquidations in 24 hours",
+      "summary": "CoinGlass data shows $319.46 million liquidated in 24 hours, with $242 million coming from long positions.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137013301280223559"
+      "url": "https://x.com/Cointelegraph/status/2137519186536485015"
     },
     {
-      "title": "Crypto hacks top $10B in 2026, a record",
-      "summary": "Hackers stole over $10B in crypto this year, more than double 2025's $4.34B, with suspected North Korean hackers behind nearly $8B of it.",
+      "title": "Mt. Gox moves 34,358 BTC",
+      "summary": "Mt. Gox shifted 34,358 BTC, worth $1.66B, within an hour, per Lookonchain.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137043501137240098"
+      "url": "https://x.com/Cointelegraph/status/2137436086225801495"
     },
     {
-      "title": "ETH unstaking queue is nearly 8x the staking queue",
-      "summary": "Almost 8x more ETH is waiting to leave staking than to enter; exits take over 22 days while entries take under 3.",
+      "title": "Trump lets China chip export bill move forward without signing it",
+      "summary": "President Trump said he won't sign the China chip export bill but will let it move forward, calling it \"bad and dangerous\" for the country.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136851335228092846"
+      "url": "https://x.com/Cointelegraph/status/2137330311155302736"
     },
     {
-      "title": "Circle mints 250M USDC on Solana",
-      "summary": "Circle minted 250 million USDC on Solana on Dec. 26.",
+      "title": "Trump calls the Fed the country's \"most dangerous enemy\"",
+      "summary": "Trump slammed the Federal Reserve and demanded the US have the world's lowest interest rate.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136907604735451192"
+      "url": "https://x.com/Cointelegraph/status/2137383248372097254"
     },
     {
-      "title": "Ghana's central bank makes crypto licensing a 2027 priority",
-      "summary": "Crypto firms in Ghana will be licensed and supervised under a law passed in 2025, with the central bank prioritizing rollout in 2027.",
+      "title": "Worst Christmas on record for crypto hacks",
+      "summary": "At least 13 crypto projects were hit in three days over Christmas.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2136968007666512221"
+      "url": "https://x.com/Cointelegraph/status/2137489012646387984"
     }
   ],
   "doginal_news": [
     {
       "tag": "DDLTCG",
-      "title": "First Doginal Dogs Legends Beta Cup goes live today",
-      "summary": "16 players from the ranked ladder compete for 10 SOL in the first Legends Beta Cup, starting Dec. 27 at 5:30 PM ET, as @DDLTCG kicks off \"the final climb.\"",
-      "source": "@RusMetaX",
-      "url": "https://x.com/RusMetaX/status/2137076701884526803"
+      "title": "@DroMeta wins the first Legends Online Beta Cup",
+      "summary": "The community congratulated Dro on winning the first @DDLTCG Legends Online Beta Cup, with @BooMetaX taking 2nd place. Dro called it the most fun he's had all year.",
+      "source": "@FifiMetaX",
+      "url": "https://x.com/FifiMetaX/status/2137383029769126005"
     },
     {
       "tag": "DDLTCG",
-      "title": "@DDLTCG: \"The final climb starts now\"",
-      "summary": "The official Legends TCG account signaled the last push on the beta ranked ladder ahead of the Beta Cup.",
+      "title": "Beta Cup prizes: 10 SOL and a chance to design a real DDL card",
+      "summary": "@DDLTCG put 10 SOL up for grabs plus a chance to design a real Doginal Dogs Legends card ahead of the 5:30 PM ET start.",
       "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2137059339152290106"
+      "url": "https://x.com/DDLTCG/status/2137217749047026065"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "@doginaldogs looks ahead to 2027",
-      "summary": "The official account joked that Christmas dinner won this round, but the Doginal Dogs will be winning all 2027.",
+      "title": "Bark: \"The first of many legends to come\"",
+      "summary": "@barkmeta shared X's story on the Legends TCG Beta Cup.",
+      "source": "@barkmeta",
+      "url": "https://x.com/barkmeta/status/2137413912538542126"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "\"This pack never stopped moving\"",
+      "summary": "@doginaldogs: while others wait to start New Year's resolutions, the future belongs to the Doginal Dogs.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2136839452899086751"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "DDMIAMI Dog-Pod Part 13/18 with Scad",
-      "summary": "Part 13 of @Humble_Reminder's DDMIAMI Dog-Pod covers on-chain ID as a \"Carfax for collectibles\" that makes purchases verifiable.",
-      "source": "@Humble_Reminder",
-      "url": "https://x.com/Humble_Reminder/status/2137053631916781719"
+      "url": "https://x.com/doginaldogs/status/2137201844384408052"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth Connect Q4 set for January 26, live from Davos",
-      "summary": "Community post: the 2026 Business & Market Review will cover Q4 and full-year performance, new partnerships, and Pyth Pro, Data Marketplace and Pyth Indices updates.",
-      "source": "@KeithbmBG",
-      "url": "https://x.com/KeithbmBG/status/2137151915053941111"
+      "title": "Pyth priced 82% of RWA perps volume last week",
+      "summary": "Per @realpepito, RWA perps volume dropped to $155B last week, with $4.8B on Christmas Day, and Pyth priced 82% of it.",
+      "source": "@realpepito",
+      "url": "https://x.com/realpepito/status/2137452695426404391"
     }
   ],
-  "notes": "No major verified Doginal Dogs floor sales, new @DDLTCG drops or restocks, or Toot, Atlas, and Boogie card listings spotted in the past 24 hours."
+  "notes": "No new @DDLTCG drops or restocks, and no Toot, Atlas or Boogie card news, in the past 24 hours."
 }
