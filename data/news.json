@@ -1,80 +1,73 @@
 {
-  "updated_at": "2026-12-28T13:37:42Z",
-  "date_label": "Monday, Dec 28, 2026",
+  "updated_at": "2026-12-29T13:36:25Z",
+  "date_label": "Tuesday, Dec 29, 2026",
   "crypto_headlines": [
     {
-      "title": "Bitcoin drops under $48,000 after US strike on Cuba",
-      "summary": "BTC fell below $48,000 after President Trump announced a US military strike on Cuba; Bloomberg reports it fell as much as 4% to $47,678 after reaching $50,290 late Sunday.",
+      "title": "South Korea to ease rules for blockchain adoption by financial institutions",
+      "summary": "South Korea plans to ease regulations to boost blockchain adoption by financial institutions.",
       "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2137448618206310877"
+      "url": "https://x.com/WatcherGuru/status/2137881203411976203"
     },
     {
-      "title": "$319.46M in crypto liquidations in 24 hours",
-      "summary": "CoinGlass data shows $319.46 million liquidated in 24 hours, with $242 million coming from long positions.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137519186536485015"
+      "title": "US spot Bitcoin ETFs take in $148M; Ether ETFs shed $9.68M",
+      "summary": "Spot bitcoin ETFs saw $148 million in net inflows on Dec. 28 per SoSoValue, led by BlackRock's IBIT with $78.11 million, while spot ether ETFs lost $9.68 million.",
+      "source": "Wu Blockchain",
+      "url": "https://x.com/WuBlockchain/status/2137805183228825991"
     },
     {
-      "title": "Mt. Gox moves 34,358 BTC",
-      "summary": "Mt. Gox shifted 34,358 BTC, worth $1.66B, within an hour, per Lookonchain.",
+      "title": "Robinhood CEO: \"The tokenization supercycle is picking up speed\"",
+      "summary": "Vlad Tenev said tokenization is accelerating.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137436086225801495"
+      "url": "https://x.com/Cointelegraph/status/2137745549738606766"
     },
     {
-      "title": "Trump lets China chip export bill move forward without signing it",
-      "summary": "President Trump said he won't sign the China chip export bill but will let it move forward, calling it \"bad and dangerous\" for the country.",
+      "title": "SEC stands by scrapping the 2005 trade-through rule",
+      "summary": "The SEC is sticking with its decision to scrap the rule, a move that could boost tokenized stocks, as Citadel Securities sues to block it.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137330311155302736"
+      "url": "https://x.com/Cointelegraph/status/2137700308201414742"
     },
     {
-      "title": "Trump calls the Fed the country's \"most dangerous enemy\"",
-      "summary": "Trump slammed the Federal Reserve and demanded the US have the world's lowest interest rate.",
+      "title": "Solana captures over 90% of stablecoin borrowing",
+      "summary": "Solana took over 90% of stablecoin borrowing last week as 30-day volume hit a record $21.87 billion.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137383248372097254"
+      "url": "https://x.com/Cointelegraph/status/2137836185997164995"
     },
     {
-      "title": "Worst Christmas on record for crypto hacks",
-      "summary": "At least 13 crypto projects were hit in three days over Christmas.",
+      "title": "Putin signs law making illegal crypto mining punishable by up to 5 years in prison",
+      "summary": "Russia's new law sets prison terms of up to five years for illegal crypto mining.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137489012646387984"
+      "url": "https://x.com/Cointelegraph/status/2137760648050201079"
     }
   ],
   "doginal_news": [
     {
-      "tag": "DDLTCG",
-      "title": "@DroMeta wins the first Legends Online Beta Cup",
-      "summary": "The community congratulated Dro on winning the first @DDLTCG Legends Online Beta Cup, with @BooMetaX taking 2nd place. Dro called it the most fun he's had all year.",
-      "source": "@FifiMetaX",
-      "url": "https://x.com/FifiMetaX/status/2137383029769126005"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Beta Cup prizes: 10 SOL and a chance to design a real DDL card",
-      "summary": "@DDLTCG put 10 SOL up for grabs plus a chance to design a real Doginal Dogs Legends card ahead of the 5:30 PM ET start.",
-      "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2137217749047026065"
-    },
-    {
       "tag": "Doginal Dogs",
-      "title": "Bark: \"The first of many legends to come\"",
-      "summary": "@barkmeta shared X's story on the Legends TCG Beta Cup.",
-      "source": "@barkmeta",
-      "url": "https://x.com/barkmeta/status/2137413912538542126"
-    },
-    {
-      "tag": "Doginal Dogs",
-      "title": "\"This pack never stopped moving\"",
-      "summary": "@doginaldogs: while others wait to start New Year's resolutions, the future belongs to the Doginal Dogs.",
+      "title": "\"The Doginal Dogs stay locked in no matter what\"",
+      "summary": "@doginaldogs: everyone else is checked out until January, the pack is not.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2137201844384408052"
+      "url": "https://x.com/doginaldogs/status/2137564550706905323"
     },
     {
-      "tag": "Pyth",
-      "title": "Pyth priced 82% of RWA perps volume last week",
-      "summary": "Per @realpepito, RWA perps volume dropped to $155B last week, with $4.8B on Christmas Day, and Pyth priced 82% of it.",
-      "source": "@realpepito",
-      "url": "https://x.com/realpepito/status/2137452695426404391"
+      "tag": "Doginal Dogs",
+      "title": "\"Dream big... going global\"",
+      "summary": "Community members shared the same rallying post: the Doginal Dogs are ready to take over the world and go global.",
+      "source": "@Hofers",
+      "url": "https://x.com/Hofers/status/2137592545169592685"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Legends Monday Cup streamed live on X",
+      "summary": "@orderup streamed the Doginal Dogs Legends Monday Cup in the online beta on Monday night.",
+      "source": "@orderup",
+      "url": "https://x.com/orderup/status/2137727356160680355"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "Holiday week, card-game cup",
+      "summary": "@poxmetax on the Doginal Dogs crowd spending Monday night at the Legends cup, hours after a CSN room on the game's Top 16.",
+      "source": "@poxmetax",
+      "url": "https://x.com/poxmetax/status/2137730915707031607"
     }
   ],
-  "notes": "No new @DDLTCG drops or restocks, and no Toot, Atlas or Boogie card news, in the past 24 hours."
+  "notes": "No new @PythNetwork or @thePIRB posts, no @DDLTCG drops or restocks, and no Toot, Atlas or Boogie card news in the past 24 hours."
 }
