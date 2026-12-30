@@ -1,73 +1,87 @@
 {
-  "updated_at": "2026-12-29T13:36:25Z",
-  "date_label": "Tuesday, Dec 29, 2026",
+  "updated_at": "2026-12-30T13:35:15Z",
+  "date_label": "Wednesday, Dec 30, 2026",
   "crypto_headlines": [
     {
-      "title": "South Korea to ease rules for blockchain adoption by financial institutions",
-      "summary": "South Korea plans to ease regulations to boost blockchain adoption by financial institutions.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2137881203411976203"
+      "title": "Bittensor halts block production amid suspected exploit",
+      "summary": "229,000 TAO worth $39 million left five accounts; Upbit suspended TAO deposits and withdrawals, per Cointelegraph and Wu Blockchain.",
+      "source": "Cointelegraph",
+      "url": "https://x.com/Cointelegraph/status/2138228846663012473"
     },
     {
-      "title": "US spot Bitcoin ETFs take in $148M; Ether ETFs shed $9.68M",
-      "summary": "Spot bitcoin ETFs saw $148 million in net inflows on Dec. 28 per SoSoValue, led by BlackRock's IBIT with $78.11 million, while spot ether ETFs lost $9.68 million.",
+      "title": "Spot Bitcoin ETFs see $12.62M net outflows on Dec. 29",
+      "summary": "BlackRock's IBIT led with $14.09M out, per SoSoValue; spot Ether ETFs lost $20.03M, led by ETHA with $24.94M.",
       "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2137805183228825991"
+      "url": "https://x.com/WuBlockchain/status/2138183601959420318"
     },
     {
-      "title": "Robinhood CEO: \"The tokenization supercycle is picking up speed\"",
-      "summary": "Vlad Tenev said tokenization is accelerating.",
+      "title": "21Shares to shut its US ETH staking, SOL staking and DOGE ETFs",
+      "summary": "TETH, TSOL and TDOG have their last trading day set for Jan. 28.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137745549738606766"
+      "url": "https://x.com/Cointelegraph/status/2138108002280329494"
     },
     {
-      "title": "SEC stands by scrapping the 2005 trade-through rule",
-      "summary": "The SEC is sticking with its decision to scrap the rule, a move that could boost tokenized stocks, as Citadel Securities sues to block it.",
+      "title": "Coinbase puts Christmas Day exploit losses at about $87.5M",
+      "summary": "Coinbase says it caught the fraudulent deposits from the Solana deposit bug within eight minutes.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137700308201414742"
+      "url": "https://x.com/Cointelegraph/status/2138124682012541382"
     },
     {
-      "title": "Solana captures over 90% of stablecoin borrowing",
-      "summary": "Solana took over 90% of stablecoin borrowing last week as 30-day volume hit a record $21.87 billion.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137836185997164995"
+      "title": "Vietnam approves its first-ever crypto exchange",
+      "summary": "Vietnam officially approved its first crypto exchange.",
+      "source": "Watcher.Guru",
+      "url": "https://x.com/WatcherGuru/status/2138197792317170087"
     },
     {
-      "title": "Putin signs law making illegal crypto mining punishable by up to 5 years in prison",
-      "summary": "Russia's new law sets prison terms of up to five years for illegal crypto mining.",
+      "title": "SoFi and Paxos apply to the OCC to issue stablecoins",
+      "summary": "Both applied for approval under the GENIUS Act, which takes effect Jan. 18.",
       "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2137760648050201079"
+      "url": "https://x.com/Cointelegraph/status/2138123093671317593"
     }
   ],
   "doginal_news": [
     {
+      "tag": "DDLTCG",
+      "title": "Legends Cup Week: 3 nights, 30 SOL",
+      "summary": "Cups run Wednesday, Friday and Sunday at 7:30 PM ET, with 30 SOL on the line and a Creature card for every winner to design. Entry is free.",
+      "source": "@DDLTCG",
+      "url": "https://x.com/DDLTCG/status/2137953116201042400"
+    },
+    {
+      "tag": "DDLTCG",
+      "title": "168 live players online at 3:26 AM",
+      "summary": "@Rollmeta on the Legends online beta still running all night, more than a week in.",
+      "source": "@Rollmeta",
+      "url": "https://x.com/Rollmeta/status/2138192689396912381"
+    },
+    {
       "tag": "Doginal Dogs",
-      "title": "\"The Doginal Dogs stay locked in no matter what\"",
-      "summary": "@doginaldogs: everyone else is checked out until January, the pack is not.",
+      "title": "\"The Doginal Dogs are a rocket ship\"",
+      "summary": "@doginaldogs: get on before 2027 starts.",
       "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2137564550706905323"
+      "url": "https://x.com/doginaldogs/status/2137927633841078677"
     },
     {
-      "tag": "Doginal Dogs",
-      "title": "\"Dream big... going global\"",
-      "summary": "Community members shared the same rallying post: the Doginal Dogs are ready to take over the world and go global.",
-      "source": "@Hofers",
-      "url": "https://x.com/Hofers/status/2137592545169592685"
+      "tag": "Pyth",
+      "title": "Pyth's 2026 in review",
+      "summary": "From Pyth's first 24/7 index to real-time equity data from Nasdaq and NYSE, a look back at the year's milestones.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2137926633554170185"
     },
     {
-      "tag": "DDLTCG",
-      "title": "Legends Monday Cup streamed live on X",
-      "summary": "@orderup streamed the Doginal Dogs Legends Monday Cup in the online beta on Monday night.",
-      "source": "@orderup",
-      "url": "https://x.com/orderup/status/2137727356160680355"
+      "tag": "Pyth",
+      "title": "The Data Diaries, Ep. 01",
+      "summary": "Pyth's new series opens with 1929, when markets moved hours ahead of the prices traders could see.",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2138009663270793640"
     },
     {
-      "tag": "DDLTCG",
-      "title": "Holiday week, card-game cup",
-      "summary": "@poxmetax on the Doginal Dogs crowd spending Monday night at the Legends cup, hours after a CSN room on the game's Top 16.",
-      "source": "@poxmetax",
-      "url": "https://x.com/poxmetax/status/2137730915707031607"
+      "tag": "Pyth",
+      "title": "\"@PythNetwork is the moat\"",
+      "summary": "@thePIRB shared a video on Pyth.",
+      "source": "@thePIRB",
+      "url": "https://x.com/thePIRB/status/2138070876922994851"
     }
   ],
-  "notes": "No new @PythNetwork or @thePIRB posts, no @DDLTCG drops or restocks, and no Toot, Atlas or Boogie card news in the past 24 hours."
+  "notes": "No @DDLTCG drops or restocks, and no Toot, Atlas or Boogie card news in the past 24 hours."
 }
