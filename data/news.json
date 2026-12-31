@@ -1,87 +1,80 @@
 {
-  "updated_at": "2026-12-30T13:35:15Z",
-  "date_label": "Wednesday, Dec 30, 2026",
+  "updated_at": "2026-12-31T13:34:11Z",
+  "date_label": "Thursday, Dec 31, 2026",
   "crypto_headlines": [
     {
-      "title": "Bittensor halts block production amid suspected exploit",
-      "summary": "229,000 TAO worth $39 million left five accounts; Upbit suspended TAO deposits and withdrawals, per Cointelegraph and Wu Blockchain.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2138228846663012473"
+      "title": "Bitcoin breaks $51,000 on the final day of 2026",
+      "summary": "BTC hit $51,692 overnight and ETH climbed above $1,650, triggering hundreds of millions in short liquidations; Bitcoin is still down 42% from its $87,500 start to the year.",
+      "source": "X News",
+      "url": "https://x.com/i/trending/2138610997468520652"
     },
     {
-      "title": "Spot Bitcoin ETFs see $12.62M net outflows on Dec. 29",
-      "summary": "BlackRock's IBIT led with $14.09M out, per SoSoValue; spot Ether ETFs lost $20.03M, led by ETHA with $24.94M.",
-      "source": "Wu Blockchain",
-      "url": "https://x.com/WuBlockchain/status/2138183601959420318"
+      "title": "US spot crypto ETFs take in $113.92M on Dec. 30",
+      "summary": "Bitcoin ETFs added $53.2M, led by Fidelity's $56.7M, and Ethereum ETFs added $21.9M, mostly into BlackRock's ETHA.",
+      "source": "X News",
+      "url": "https://x.com/i/trending/2138626898674749662"
     },
     {
-      "title": "21Shares to shut its US ETH staking, SOL staking and DOGE ETFs",
-      "summary": "TETH, TSOL and TDOG have their last trading day set for Jan. 28.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2138108002280329494"
+      "title": "Bitcoin network processes a record 1,007,961 transactions in one day",
+      "summary": "That beat the previous record of 966,414 from Nov. 15; about 75% involved the Runes protocol, and total fees were 2.16 BTC.",
+      "source": "X News",
+      "url": "https://x.com/i/trending/2137902239049986559"
     },
     {
-      "title": "Coinbase puts Christmas Day exploit losses at about $87.5M",
-      "summary": "Coinbase says it caught the fraudulent deposits from the Solana deposit bug within eight minutes.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2138124682012541382"
+      "title": "Crypto.com discloses a third-party data breach",
+      "summary": "Hackers accessed transaction data for some Exchange customers at provider ScyllaDB between Dec. 16 and 19; Crypto.com says passwords, cards and funds were unaffected.",
+      "source": "X News",
+      "url": "https://x.com/i/trending/2138564664724213941"
     },
     {
-      "title": "Vietnam approves its first-ever crypto exchange",
-      "summary": "Vietnam officially approved its first crypto exchange.",
-      "source": "Watcher.Guru",
-      "url": "https://x.com/WatcherGuru/status/2138197792317170087"
+      "title": "South Korea blocks Naver's $11.4B takeover of Upbit operator Dunamu",
+      "summary": "The Fair Trade Commission rejected the all-stock deal after more than a year of review; Upbit handles 70% of the country's crypto trading.",
+      "source": "X News",
+      "url": "https://x.com/i/trending/2138122121050210410"
     },
     {
-      "title": "SoFi and Paxos apply to the OCC to issue stablecoins",
-      "summary": "Both applied for approval under the GENIUS Act, which takes effect Jan. 18.",
-      "source": "Cointelegraph",
-      "url": "https://x.com/Cointelegraph/status/2138123093671317593"
+      "title": "Hong Kong starts annual crypto transaction reporting in 2027",
+      "summary": "Platforms with a Hong Kong connection must register, verify customers and report crypto-fiat trades, swaps and external transfers under the OECD framework.",
+      "source": "X News",
+      "url": "https://x.com/i/trending/2138586364799246475"
     }
   ],
   "doginal_news": [
     {
       "tag": "DDLTCG",
-      "title": "Legends Cup Week: 3 nights, 30 SOL",
-      "summary": "Cups run Wednesday, Friday and Sunday at 7:30 PM ET, with 30 SOL on the line and a Creature card for every winner to design. Entry is free.",
+      "title": "Cup Week kicks off",
+      "summary": "\"8 players, only 1 crown\": the first Legends cup ran Wednesday at 7:30 PM ET, free to play.",
       "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2137953116201042400"
+      "url": "https://x.com/DDLTCG/status/2138340534900896225"
     },
     {
       "tag": "DDLTCG",
-      "title": "168 live players online at 3:26 AM",
-      "summary": "@Rollmeta on the Legends online beta still running all night, more than a week in.",
-      "source": "@Rollmeta",
-      "url": "https://x.com/Rollmeta/status/2138192689396912381"
+      "title": "Hofers wins the first Legends cup",
+      "summary": "\"First Doginal Dogs Legends Tourney Dub. Many more to come.\"",
+      "source": "@Hofers",
+      "url": "https://x.com/Hofers/status/2138504532741292296"
     },
     {
-      "tag": "Doginal Dogs",
-      "title": "\"The Doginal Dogs are a rocket ship\"",
-      "summary": "@doginaldogs: get on before 2027 starts.",
-      "source": "@doginaldogs",
-      "url": "https://x.com/doginaldogs/status/2137927633841078677"
+      "tag": "DDLTCG",
+      "title": "Record 195 damage in one round",
+      "summary": "@Shock_dogx says @Rockmetax hit 195 damage in a single round, the highest yet.",
+      "source": "@Shock_dogx",
+      "url": "https://x.com/Shock_dogx/status/2138520599525765560"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth's 2026 in review",
-      "summary": "From Pyth's first 24/7 index to real-time equity data from Nasdaq and NYSE, a look back at the year's milestones.",
+      "title": "Pyth looks back on 2026",
+      "summary": "\"2026 was the year Pyth grew into a global market data platform\": more asset classes, longer market hours and new institutional relationships.",
       "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2137926633554170185"
+      "url": "https://x.com/PythNetwork/status/2138350749658784132"
     },
     {
       "tag": "Pyth",
-      "title": "The Data Diaries, Ep. 01",
-      "summary": "Pyth's new series opens with 1929, when markets moved hours ahead of the prices traders could see.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2138009663270793640"
-    },
-    {
-      "tag": "Pyth",
-      "title": "\"@PythNetwork is the moat\"",
-      "summary": "@thePIRB shared a video on Pyth.",
+      "title": "PIRB: 2026 was the year of Pyth",
+      "summary": "\"2027 is just the continuation of this dominance.\"",
       "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2138070876922994851"
+      "url": "https://x.com/thePIRB/status/2138279650937745494"
     }
   ],
-  "notes": "No @DDLTCG drops or restocks, and no Toot, Atlas or Boogie card news in the past 24 hours."
+  "notes": "No new announcements from @doginaldogs in the last 24 hours beyond replies; the pack's attention was on the Legends Cup."
 }
