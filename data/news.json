@@ -1,80 +1,81 @@
 {
-  "updated_at": "2026-12-31T13:34:11Z",
-  "date_label": "Thursday, Dec 31, 2026",
+  "updated_at": "2027-01-01T13:36:24Z",
+  "date_label": "Friday, Jan 1, 2027",
   "crypto_headlines": [
     {
-      "title": "Bitcoin breaks $51,000 on the final day of 2026",
-      "summary": "BTC hit $51,692 overnight and ETH climbed above $1,650, triggering hundreds of millions in short liquidations; Bitcoin is still down 42% from its $87,500 start to the year.",
+      "title": "Bittensor exploit drains $36M in TAO",
+      "summary": "Attackers used a flaw in a new quantum-resistant wallet migration feature to take 229,000 TAO; the team halted the network and co-founder Jacob Steeves pledged to cover remaining losses with his own TAO.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138610997468520652"
+      "url": "https://x.com/i/trending/2138153309634748456"
     },
     {
-      "title": "US spot crypto ETFs take in $113.92M on Dec. 30",
-      "summary": "Bitcoin ETFs added $53.2M, led by Fidelity's $56.7M, and Ethereum ETFs added $21.9M, mostly into BlackRock's ETHA.",
+      "title": "Ghana rolls out new crypto rules",
+      "summary": "Guidelines released Dec. 31 require custodians to keep at least 70% of client crypto in cold storage, back holdings one-for-one and hold a 10% liquidity reserve.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138626898674749662"
+      "url": "https://x.com/i/trending/2138948966989582696"
     },
     {
-      "title": "Bitcoin network processes a record 1,007,961 transactions in one day",
-      "summary": "That beat the previous record of 966,414 from Nov. 15; about 75% involved the Runes protocol, and total fees were 2.16 BTC.",
+      "title": "XRP's monthly escrow release takes over 10 hours",
+      "summary": "Ripple's release of up to 1 billion XRP on Jan. 1 took hours instead of seconds; Wells Fargo and Visa patent applications published Dec. 31 reference Ripple.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2137902239049986559"
+      "url": "https://x.com/i/trending/2138893592315711851"
     },
     {
-      "title": "Crypto.com discloses a third-party data breach",
-      "summary": "Hackers accessed transaction data for some Exchange customers at provider ScyllaDB between Dec. 16 and 19; Crypto.com says passwords, cards and funds were unaffected.",
+      "title": "CryptoPunks sell well above floor on New Year's Eve",
+      "summary": "#1358 sold for 72 ETH ($113,930) and #2473 for 52 ETH ($83,181) against a floor of about 28.8 ETH.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138564664724213941"
+      "url": "https://x.com/i/trending/2138442824131432824"
     },
     {
-      "title": "South Korea blocks Naver's $11.4B takeover of Upbit operator Dunamu",
-      "summary": "The Fair Trade Commission rejected the all-stock deal after more than a year of review; Upbit handles 70% of the country's crypto trading.",
+      "title": "Upbit lists USDGO stablecoin plus POPCAT and TURBO",
+      "summary": "Anchorage Digital Bank's dollar-pegged USDGO started trading Dec. 31 against KRW, BTC and USDT, with POPCAT and TURBO following.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138122121050210410"
-    },
-    {
-      "title": "Hong Kong starts annual crypto transaction reporting in 2027",
-      "summary": "Platforms with a Hong Kong connection must register, verify customers and report crypto-fiat trades, swaps and external transfers under the OECD framework.",
-      "source": "X News",
-      "url": "https://x.com/i/trending/2138586364799246475"
+      "url": "https://x.com/i/trending/2138502806395093389"
     }
   ],
   "doginal_news": [
     {
       "tag": "DDLTCG",
-      "title": "Cup Week kicks off",
-      "summary": "\"8 players, only 1 crown\": the first Legends cup ran Wednesday at 7:30 PM ET, free to play.",
-      "source": "@DDLTCG",
-      "url": "https://x.com/DDLTCG/status/2138340534900896225"
+      "title": "New Year's Cup tonight",
+      "summary": "Cup Week continues: New Year's Cup (Top 16) Friday Jan 1 and Sunday Cup (Top 32) Jan 3, both 7:30 PM ET, free to enter.",
+      "source": "@realmjmetax",
+      "url": "https://x.com/realmjmetax/status/2138759506171461674"
     },
     {
       "tag": "DDLTCG",
-      "title": "Hofers wins the first Legends cup",
-      "summary": "\"First Doginal Dogs Legends Tourney Dub. Many more to come.\"",
-      "source": "@Hofers",
-      "url": "https://x.com/Hofers/status/2138504532741292296"
+      "title": "Prize pools set for the weekend cups",
+      "summary": "Hofers beat Dro 3-1 in Wednesday's final; the New Year's Cup pays 10 SOL and the Sunday Cup 15 SOL.",
+      "source": "@emeta777",
+      "url": "https://x.com/emeta777/status/2138668434149777545"
     },
     {
       "tag": "DDLTCG",
-      "title": "Record 195 damage in one round",
-      "summary": "@Shock_dogx says @Rockmetax hit 195 damage in a single round, the highest yet.",
-      "source": "@Shock_dogx",
-      "url": "https://x.com/Shock_dogx/status/2138520599525765560"
+      "title": "Doginal Dogs Legends in 3D?",
+      "summary": "\"Doginal Dogs Legends fully in 3d. Who is ready for 3D?\"",
+      "source": "@LuxVibing",
+      "url": "https://x.com/LuxVibing/status/2138709932342165554"
+    },
+    {
+      "tag": "Doginal Dogs",
+      "title": "The pack closes 2026 \"on top\"",
+      "summary": "\"Doginal Dogs start and end the year the same: on top.\"",
+      "source": "@Lxpold",
+      "url": "https://x.com/Lxpold/status/2138720908378607992"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth looks back on 2026",
-      "summary": "\"2026 was the year Pyth grew into a global market data platform\": more asset classes, longer market hours and new institutional relationships.",
-      "source": "@PythNetwork",
-      "url": "https://x.com/PythNetwork/status/2138350749658784132"
+      "title": "Pyth priced 68.9% of copper perp volume on Dec. 31",
+      "summary": "Copper perps did $449M in volume on Dec. 31, up from $18.5M the day before, while open interest held at $21.8M.",
+      "source": "@that_defi_boy",
+      "url": "https://x.com/that_defi_boy/status/2138876961514484061"
     },
     {
       "tag": "Pyth",
-      "title": "PIRB: 2026 was the year of Pyth",
-      "summary": "\"2027 is just the continuation of this dominance.\"",
-      "source": "@thePIRB",
-      "url": "https://x.com/thePIRB/status/2138279650937745494"
+      "title": "Pyth Pulse community tool launches",
+      "summary": "A community-built tool that shows a handle's Pyth posts, impressions, badges and a Pulse score, with a leaderboard.",
+      "source": "@jack__400",
+      "url": "https://x.com/jack__400/status/2138902112092537145"
     }
   ],
-  "notes": "No new announcements from @doginaldogs in the last 24 hours beyond replies; the pack's attention was on the Legends Cup."
+  "notes": "@doginaldogs posted only replies in the last 24 hours; the community carried New Year's Eve."
 }
