@@ -1,81 +1,74 @@
 {
-  "updated_at": "2027-01-01T13:36:24Z",
-  "date_label": "Friday, Jan 1, 2027",
+  "updated_at": "2027-01-02T13:37:02Z",
+  "date_label": "Saturday, Jan 2, 2027",
   "crypto_headlines": [
     {
-      "title": "Bittensor exploit drains $36M in TAO",
-      "summary": "Attackers used a flaw in a new quantum-resistant wallet migration feature to take 229,000 TAO; the team halted the network and co-founder Jacob Steeves pledged to cover remaining losses with his own TAO.",
+      "title": "Bitcoin drops below $48,000 after U.S. strikes on Iran",
+      "summary": "BTC fell under $48,000 and ETH under $1,600 on Jan. 1, with over $100 million in long positions liquidated in minutes; Trump later confirmed U.S. strikes on Iranian military sites.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138153309634748456"
+      "url": "https://x.com/i/trending/2139128224894369945"
     },
     {
-      "title": "Ghana rolls out new crypto rules",
-      "summary": "Guidelines released Dec. 31 require custodians to keep at least 70% of client crypto in cold storage, back holdings one-for-one and hold a 10% liquidity reserve.",
+      "title": "Metaplanet drops its 100,000 BTC target",
+      "summary": "Japan's largest corporate bitcoin holder now holds 44,000 BTC and revised its policy in December to allow selling up to 15% of holdings for buybacks or redemptions.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138948966989582696"
+      "url": "https://x.com/i/trending/2139238416151879758"
     },
     {
-      "title": "XRP's monthly escrow release takes over 10 hours",
-      "summary": "Ripple's release of up to 1 billion XRP on Jan. 1 took hours instead of seconds; Wells Fargo and Visa patent applications published Dec. 31 reference Ripple.",
+      "title": "El Salvador bought one bitcoin every day of 2026",
+      "summary": "The country added 365 BTC in 2026 and now holds 7,883 BTC; officials say the daily buys continue into 2027.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138893592315711851"
+      "url": "https://x.com/i/trending/2138842346632417625"
     },
     {
-      "title": "CryptoPunks sell well above floor on New Year's Eve",
-      "summary": "#1358 sold for 72 ETH ($113,930) and #2473 for 52 ETH ($83,181) against a floor of about 28.8 ETH.",
+      "title": "Grayscale's DOGE ETF logs first inflow since October",
+      "summary": "The fund took in $107,000 while 21Shares plans to shut down its Dogecoin ETF by early February.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138442824131432824"
+      "url": "https://x.com/i/trending/2139348425263190258"
     },
     {
-      "title": "Upbit lists USDGO stablecoin plus POPCAT and TURBO",
-      "summary": "Anchorage Digital Bank's dollar-pegged USDGO started trading Dec. 31 against KRW, BTC and USDT, with POPCAT and TURBO following.",
+      "title": "U.S. agencies push post-quantum shift; Bitcoin devs propose upgrades",
+      "summary": "NSA, CISA and NIST urged moving off vulnerable algorithms by late 2027; Bitcoin developers proposed upgrades such as Waystone and Hashstone.",
       "source": "X News",
-      "url": "https://x.com/i/trending/2138502806395093389"
+      "url": "https://x.com/i/trending/2138394633222668298"
     }
   ],
   "doginal_news": [
     {
       "tag": "DDLTCG",
-      "title": "New Year's Cup tonight",
-      "summary": "Cup Week continues: New Year's Cup (Top 16) Friday Jan 1 and Sunday Cup (Top 32) Jan 3, both 7:30 PM ET, free to enter.",
-      "source": "@realmjmetax",
-      "url": "https://x.com/realmjmetax/status/2138759506171461674"
+      "title": "Kidleotcg wins the New Year's Cup",
+      "summary": "@kidleotcg took the 10 SOL New Year's Cup and the right to design a card; @ScarlettMetaX notes the champ is a Yu-Gi-Oh! regionals player.",
+      "source": "@Duvalx",
+      "url": "https://x.com/Duvalx/status/2139201093792112864"
     },
     {
       "tag": "DDLTCG",
-      "title": "Prize pools set for the weekend cups",
-      "summary": "Hofers beat Dro 3-1 in Wednesday's final; the New Year's Cup pays 10 SOL and the Sunday Cup 15 SOL.",
-      "source": "@emeta777",
-      "url": "https://x.com/emeta777/status/2138668434149777545"
-    },
-    {
-      "tag": "DDLTCG",
-      "title": "Doginal Dogs Legends in 3D?",
-      "summary": "\"Doginal Dogs Legends fully in 3d. Who is ready for 3D?\"",
-      "source": "@LuxVibing",
-      "url": "https://x.com/LuxVibing/status/2138709932342165554"
+      "title": "Two cups down, one to go",
+      "summary": "The final Cup Week event, the Sunday Cup (Top 32, 15 SOL), runs Sunday Jan 3 at 7:30 PM ET.",
+      "source": "@Snipemetax",
+      "url": "https://x.com/Snipemetax/status/2139231720989725122"
     },
     {
       "tag": "Doginal Dogs",
-      "title": "The pack closes 2026 \"on top\"",
-      "summary": "\"Doginal Dogs start and end the year the same: on top.\"",
-      "source": "@Lxpold",
-      "url": "https://x.com/Lxpold/status/2138720908378607992"
+      "title": "\"2027 belongs to the Doginal Dogs\"",
+      "summary": "The pack opened the new year with a wave of \"2027 belongs to the Doginal Dogs\" posts.",
+      "source": "@JagOBX",
+      "url": "https://x.com/JagOBX/status/2139179211667513659"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth priced 68.9% of copper perp volume on Dec. 31",
-      "summary": "Copper perps did $449M in volume on Dec. 31, up from $18.5M the day before, while open interest held at $21.8M.",
-      "source": "@that_defi_boy",
-      "url": "https://x.com/that_defi_boy/status/2138876961514484061"
+      "title": "Pyth rings in 2027",
+      "summary": "\"A new year for a world that never stops moving.\"",
+      "source": "@PythNetwork",
+      "url": "https://x.com/PythNetwork/status/2139048067504705956"
     },
     {
       "tag": "Pyth",
-      "title": "Pyth Pulse community tool launches",
-      "summary": "A community-built tool that shows a handle's Pyth posts, impressions, badges and a Pulse score, with a leaderboard.",
-      "source": "@jack__400",
-      "url": "https://x.com/jack__400/status/2138902112092537145"
+      "title": "Pyth as a market data company",
+      "summary": "@hammertime_one recaps Pyth at the end of November 2026: $14.38M ARR, 345 paying accounts and 4,000+ symbols through one API.",
+      "source": "@hammertime_one",
+      "url": "https://x.com/hammertime_one/status/2139280613261603292"
     }
   ],
-  "notes": "@doginaldogs posted only replies in the last 24 hours; the community carried New Year's Eve."
+  "notes": "@doginaldogs posted no original updates in the last 24 hours; the community and Cup Week carried the news."
 }
